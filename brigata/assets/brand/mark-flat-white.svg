@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none" role="img" aria-label="Brigata flat white mark">
+  <!-- Flat single-colour Chorus B: pure evenodd paths, cohesive B silhouette, zero masks/filters -->
+  <!-- Bubble 1: Left thread spine with bottom-left tail -->
+  <path fill="#FFFFFF" d="M108 42 C136 42 154 64 154 94 V404 C154 434 136 456 108 456 H98 C84 456 68 466 58 468 C52 469 50 464 53 457 C60 442 62 424 62 404 V94 C62 64 80 42 108 42 Z"/>
+
+  <!-- Bubble 2: Upper chat bowl with two bold knocked-out message pills -->
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M254 42 H334 C388 42 426 80 426 132 C426 168 408 196 392 208 C398 220 408 228 416 232 C396 234 374 228 356 218 H254 C202 218 168 180 168 132 C168 80 202 42 254 42 Z M234 90 H350 C360 90 368 98 368 108 C368 118 360 126 350 126 H234 C224 126 216 118 216 108 C216 98 224 90 234 90 Z M234 146 H314 C324 146 332 154 332 164 C332 174 324 182 314 182 H234 C224 182 216 174 216 164 C216 154 224 146 234 146 Z"/>
+
+  <!-- Bubble 3: Lower chat bowl with three crisply spaced knocked-out crew beads -->
+  <path fill="#FFFFFF" fill-rule="evenodd" d="M258 240 H356 C414 240 454 284 454 346 C454 386 436 418 422 430 C430 446 446 458 462 466 C436 470 404 462 378 448 H258 C202 448 168 404 168 346 C168 284 202 240 258 240 Z M234 322 A24 24 0 1 0 234 370 A24 24 0 1 0 234 322 Z M312 322 A24 24 0 1 0 312 370 A24 24 0 1 0 312 322 Z M390 322 A24 24 0 1 0 390 370 A24 24 0 1 0 390 322 Z"/>
+</svg>

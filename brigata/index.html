@@ -1,0 +1,1059 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XG0JQC6P51"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XG0JQC6P51');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brigata — Early Access Windows Command Deck for Coding Agents | XniperBuilds</title>
+<meta name="description" content="Request early access to Brigata (bri-GAA-ta) — a local-first Windows command deck and E2EE phone companion for Claude Code, Codex, and Gemini CLI.">
+<link rel="canonical" href="https://xniperbuilds.com/brigata/">
+<link rel="icon" href="assets/brand/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<meta name="theme-color" content="#0A0A0C" id="meta-theme-color">
+<script>
+(function(){try{var s=localStorage.getItem('brigata-theme'),v={obsidian:1,daylight:1,aurora:1,ember:1,nord:1};document.documentElement.dataset.theme=s&&v[s]?s:matchMedia&&matchMedia('(prefers-color-scheme:light)').matches?'daylight':'obsidian'}catch(e){document.documentElement.dataset.theme='obsidian'}})();
+</script>
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="XniperBuilds">
+<meta property="og:url" content="https://xniperbuilds.com/brigata/">
+<meta property="og:title" content="Brigata (Early Access) — Your crew. Your notes. One command deck.">
+<meta property="og:description" content="Request early access to Brigata — local-first Windows command deck and E2EE phone companion for Claude Code, Codex, Gemini CLI, and more. Open source coming soon.">
+<meta property="og:image" content="https://xniperbuilds.com/brigata/assets/brand/og-1200x630.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Brigata — Your crew. Your notes. One command deck.">
+
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Brigata (Early Access) — Windows Command Deck for Coding Agents">
+<meta name="twitter:description" content="Request early access to Brigata — run Claude Code, Codex, Gemini CLI, and custom CLIs from one local Windows deck with plan-first gates, isolated copies, and E2EE phone control.">
+<meta name="twitter:image" content="https://xniperbuilds.com/brigata/assets/brand/og-1200x630.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/brigata.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Brigata",
+      "alternateName": "Brigata Command Deck",
+      "description": "Early access local-first Windows desktop command deck and end-to-end encrypted Android/web phone companion for locally installed coding agents including Claude Code, OpenAI Codex, Gemini CLI, Cursor CLI, and custom CLIs. Open source coming soon.",
+      "url": "https://xniperbuilds.com/brigata/",
+      "image": "https://xniperbuilds.com/brigata/assets/brand/og-1200x630.png",
+      "operatingSystem": "Windows 10, Windows 11, Android",
+      "applicationCategory": "DeveloperApplication",
+      "author": {
+        "@type": "Organization",
+        "name": "XniperBuilds",
+        "url": "https://xniperbuilds.com/",
+        "sameAs": ["https://github.com/xniperbuilds"]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do you pronounce Brigata?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "bri-GAA-ta — Italian for a band of companions working together."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does Brigata require a new subscription or my account passwords?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Brigata spawns the coding CLIs already installed and signed in on your PC, such as Claude Code, OpenAI Codex, Gemini CLI, Cursor CLI, or local Ollama models. It never asks for your passwords or proxies your logins."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the Windows app only around 6.8 MB?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Brigata is built with Rust and Tauri v2 using Windows WebView2 instead of bundling Chromium or gigabytes of speech weights. Optional offline voice packs download on demand with SHA-256 verification."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does Windows SmartScreen show an Unknown publisher warning?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Early access builds are unsigned while code signing is being set up. Click More info and Run anyway, and verify the SHA-256 checksum included with your private early access download link."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does the phone companion work if Brigata is local-first?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pairing exchanges a 32-byte encryption key directly over QR code. Messages travel through a stateless Cloudflare Worker relay encrypted with AES-256-GCM so the relay only sees ciphertext, and you can self-host the relay in minutes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can coding agents read my private notes or saved keys?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Private desk notes stay behind a hard database wall unreachable by agents, the Assistant, or add-ons unless you explicitly share a note. Connection tokens are encrypted with Windows DPAPI and never handed to child CLIs in raw form."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will Brigata modify my existing .claude, .codex, or .gemini folders?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Brigata passes per-run configuration without overwriting your existing CLI folders or global Windows environment variables."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is macOS or Linux supported?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Early access targets Windows 10 and 11 (including WSL agents) plus an Android phone companion and cross-platform web PWA. Community interest guides future macOS and Linux ports."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="grain-overlay" aria-hidden="true"></div>
+<div class="pointer-halo" id="pointer-halo" aria-hidden="true"></div>
+
+<!-- TOP INSTRUMENT RAIL -->
+<header class="deck-nav" id="deck-nav">
+  <div class="wrap deck-nav-inner">
+    <div class="nav-left">
+      <a class="studio-back" href="/" aria-label="Back to XniperBuilds homepage">
+        <span aria-hidden="true">←</span> XniperBuilds
+      </a>
+      <a class="brand-lockup" href="#top" aria-label="Brigata home">
+        <svg class="brand-mark-svg" viewBox="0 0 512 512" width="28" height="28" fill="none" aria-hidden="true">
+          <defs>
+            <linearGradient id="bm-g1" x1="60" y1="36" x2="180" y2="476" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" class="bm-s1"/><stop offset="48%" class="bm-s2"/><stop offset="100%" class="bm-s3"/>
+            </linearGradient>
+            <linearGradient id="bm-g2" x1="160" y1="36" x2="400" y2="236" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" class="bm-u1"/><stop offset="42%" class="bm-u2"/><stop offset="100%" class="bm-u3"/>
+            </linearGradient>
+            <linearGradient id="bm-g3" x1="160" y1="236" x2="430" y2="466" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" class="bm-l1"/><stop offset="68%" class="bm-l2"/><stop offset="100%" class="bm-l3"/>
+            </linearGradient>
+          </defs>
+          <path d="M126 32C164 32 192 60 192 98V402C192 440 164 468 126 468H104C84 468 64 478 52 480C44 481 42 475 46 466C54 450 56 432 56 402V98C56 60 88 32 126 32Z" fill="url(#bm-g1)" class="bm-spine" stroke-width="14" stroke-linejoin="round"/>
+          <path d="M230 32H332C388 32 428 74 428 132C428 176 406 208 390 220C396 232 406 240 414 244C394 246 372 240 352 230H230C174 230 134 188 134 132C134 74 174 32 230 32Z" fill="url(#bm-g2)" class="bm-upper" stroke-width="14" stroke-linejoin="round"/>
+          <rect x="196" y="88" width="166" height="36" rx="18" class="bm-pill-1"/>
+          <rect x="196" y="144" width="118" height="36" rx="18" class="bm-pill-2"/>
+          <path d="M236 234H348C410 234 454 280 454 344C454 388 436 420 422 434C430 450 448 462 464 472C436 476 402 468 374 452H236C174 452 130 406 130 344C130 280 174 234 236 234Z" fill="url(#bm-g3)" class="bm-lower" stroke-width="16" stroke-linejoin="round"/>
+          <circle cx="220" cy="344" r="34" class="bm-bead-1"/>
+          <circle cx="296" cy="344" r="34" class="bm-bead-2"/>
+          <circle cx="372" cy="344" r="34" class="bm-bead-3"/>
+        </svg>
+        <span class="brand-wordmark">Brigata</span>
+      </a>
+    </div>
+
+    <nav class="nav-links" aria-label="Brigata page sections">
+      <a href="#workflow">How it works</a>
+      <a href="#deck-lab">Try the deck</a>
+      <a href="#capabilities">Features</a>
+      <a href="#agents">Agents</a>
+      <a href="#phone">Phone</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+
+    <div class="nav-actions">
+      <div class="theme-switcher">
+        <div class="theme-group" role="radiogroup" aria-label="Color theme — Same themes as the app">
+          <button type="button" class="theme-swatch-btn" role="radio" data-theme-pick="obsidian" data-theme-label="Obsidian" aria-checked="true" aria-label="Obsidian theme (default)" title="Obsidian" tabindex="0">
+            <span class="theme-dot dot-obsidian" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="theme-swatch-btn" role="radio" data-theme-pick="daylight" data-theme-label="Daylight" aria-checked="false" aria-label="Daylight theme" title="Daylight" tabindex="-1">
+            <span class="theme-dot dot-daylight" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="theme-swatch-btn" role="radio" data-theme-pick="aurora" data-theme-label="Aurora" aria-checked="false" aria-label="Aurora theme" title="Aurora" tabindex="-1">
+            <span class="theme-dot dot-aurora" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="theme-swatch-btn" role="radio" data-theme-pick="ember" data-theme-label="Ember" aria-checked="false" aria-label="Ember theme" title="Ember" tabindex="-1">
+            <span class="theme-dot dot-ember" aria-hidden="true"></span>
+          </button>
+          <button type="button" class="theme-swatch-btn" role="radio" data-theme-pick="nord" data-theme-label="Nord" aria-checked="false" aria-label="Nord theme" title="Nord" tabindex="-1">
+            <span class="theme-dot dot-nord" aria-hidden="true"></span>
+          </button>
+        </div>
+        <span class="theme-hint">Same themes as the app</span>
+        <span class="sr-only" id="theme-live" aria-live="polite"></span>
+      </div>
+      <a class="btn btn-primary btn-compact" href="#early-access">
+        Get early access
+      </a>
+      <button type="button" class="nav-menu-btn" id="nav-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- MOBILE DRAWER -->
+<div class="mobile-drawer" id="mobile-drawer" hidden>
+  <a href="/">← XniperBuilds Studio</a>
+  <a href="#workflow">How it works</a>
+  <a href="#deck-lab">Try the deck</a>
+  <a href="#capabilities">Features</a>
+  <a href="#agents">Agents</a>
+  <a href="#phone">Phone companion</a>
+  <a href="#privacy">Local-first privacy</a>
+  <a href="#faq">FAQ</a>
+  <div class="drawer-ctas">
+    <a class="btn btn-primary" href="#early-access">Get early access</a>
+    <span class="early-status-pill mono"><span class="status-dot-subtle" aria-hidden="true"></span>Open source — coming soon</span>
+  </div>
+</div>
+
+<main id="main">
+  <!-- ======================================================================
+       ACT I — MONUMENTAL CENTERED 3D FORMATION STAGE HERO
+       ====================================================================== -->
+  <section class="hero-stage" id="top" aria-label="Brigata Hero">
+    <div class="wrap">
+      <div class="hero-telemetry-top mono">
+        <span class="telemetry-live">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          BRIGATA · EARLY ACCESS · OPEN SOURCE COMING SOON
+        </span>
+        <span>WINDOWS 10/11 (~6.8 MB) · ANDROID (~305 KB) · LOCAL-FIRST</span>
+      </div>
+
+      <!-- Real WebGL2 3D Chorus B Mark + Orbiting Agent Formation -->
+      <div class="hero-canvas-frame" id="hero-canvas-frame">
+        <div class="hero-fallback">
+          <picture>
+            <source srcset="assets/brand/mark-3d-512.webp" type="image/webp">
+            <img src="assets/brand/mark-3d-512.png" alt="Brigata sculpted 3D Chorus B mark" width="310" height="310" fetchpriority="high" decoding="async">
+          </picture>
+        </div>
+        <canvas id="hero-webgl" aria-label="Interactive 3D Brigata Chorus B mark surrounded by orbiting coding agent nodes"></canvas>
+      </div>
+
+      <!-- Exposed 1px Formation Control Rail -->
+      <div class="hero-inspect-rail">
+        <div class="inspect-readout mono">
+          <strong>DECK TELEMETRY</strong>
+          <span id="hero-inspect-label">Drag or hover the 3D mark &amp; agent nodes — scroll snaps crew into formation</span>
+        </div>
+        <div class="formation-controls" role="group" aria-label="3D Agent Formation Mode">
+          <button type="button" class="formation-btn" data-formation="orbit" aria-pressed="true">Orbit</button>
+          <button type="button" class="formation-btn" data-formation="formation" aria-pressed="false">Formation</button>
+          <button type="button" class="formation-btn" data-formation="isolated" aria-pressed="false">Isolated</button>
+          <button type="button" class="formation-btn" data-formation="calm" aria-pressed="false">Calm</button>
+        </div>
+      </div>
+
+      <!-- Monumental Display Statement + Primary Actions -->
+      <div class="hero-monument">
+        <p class="hero-pronounce mono">bri-GAA-ta · Italian for a band of companions working together</p>
+        <h1>
+          Your crew. Your notes.<br>
+          <span class="hero-accent-line">One command deck.</span>
+        </h1>
+        <p class="hero-pitch">Local-first Windows desktop app and encrypted phone companion for the coding agents already on your PC — now in private early access.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary" data-magnetic href="#early-access">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+            Get early access
+          </a>
+          <span class="early-status-pill mono">
+            <span class="status-dot-subtle" aria-hidden="true"></span>
+            Open source — coming soon
+          </span>
+        </div>
+        <p class="hero-meta-line mono">Rust + Tauri v2 · Private Early Access · Works with Claude Code, Codex, Gemini CLI &amp; more · Zero telemetry</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       ACT II — SCROLL STORYTELLING: TASK -> PLAN -> APPROVE -> ISOLATED -> RESULT
+       ====================================================================== -->
+  <section class="band band-dusk" id="workflow">
+    <div class="wrap">
+      <div class="section-intro reveal-up">
+        <div>
+          <span class="coord-tag">01 / WORKFLOW CHOREOGRAPHY</span>
+          <h2>From task to verified merge without leaving control behind.</h2>
+        </div>
+        <p>Five clear stages turn scattered terminal tabs into one calm deck — plan first, isolate in parallel, merge safely.</p>
+      </div>
+
+      <div class="workflow-grid">
+        <div class="workflow-steps" role="list">
+          <button type="button" class="wf-step" data-wf-step="1" aria-current="step">
+            <span class="wf-num">01</span>
+            <span>
+              <h3>Give a task from anywhere</h3>
+              <p>Press Ctrl+N in the Command Deck, speak offline, or turn a phone quick note straight into a tracked task row.</p>
+              <span class="wf-tag">Agent task · Private note · @ mentions</span>
+            </span>
+          </button>
+
+          <button type="button" class="wf-step" data-wf-step="2" aria-current="false">
+            <span class="wf-num">02</span>
+            <span>
+              <h3>Plan-first read-only review</h3>
+              <p>Turn on Plan-First or type /plan. Your agent inspects the repo read-only and writes a clear plan before editing a single file.</p>
+              <span class="wf-tag">Approve · Revise · Reject</span>
+            </span>
+          </button>
+
+          <button type="button" class="wf-step" data-wf-step="3" aria-current="false">
+            <span class="wf-num">03</span>
+            <span>
+              <h3>Approve risky commands</h3>
+              <p>Pushes, deploys, deletes, and outside-folder writes pause automatically in the top bar and on your paired phone.</p>
+              <span class="wf-tag">Per-task permissions · Hard caps</span>
+            </span>
+          </button>
+
+          <button type="button" class="wf-step" data-wf-step="4" aria-current="false">
+            <span class="wf-num">04</span>
+            <span>
+              <h3>Agents run in isolated copies</h3>
+              <p>Parallel tasks each receive their own git worktree copy. Conflict radar flags overlapping files before merge.</p>
+              <span class="wf-tag">Auto · Isolated · Main only</span>
+            </span>
+          </button>
+
+          <button type="button" class="wf-step" data-wf-step="5" aria-current="false">
+            <span class="wf-num">05</span>
+            <span>
+              <h3>3-way Bring In &amp; instant Undo</h3>
+              <p>Review every changed line, revert one file or a whole turn (with Undo the undo), and merge with an automatic backup.</p>
+              <span class="wf-tag">/undo file · /undo turn · 3-way merge</span>
+            </span>
+          </button>
+        </div>
+
+        <div class="workflow-sticky">
+          <div class="stage-frame">
+            <div class="stage-bar mono">
+              <span class="stage-bar-left" id="wf-bar-title">STEP 01 / 05 · Command Deck Dispatch</span>
+              <span class="stage-bar-right" id="wf-bar-state">Ctrl+N · BG001</span>
+            </div>
+            <div class="stage-viewport">
+              <div class="stage-plate is-active" data-wf-plate="1">
+                <picture>
+                  <source srcset="assets/screenshots/command-deck.webp" type="image/webp">
+                  <img src="assets/screenshots/command-deck.png" alt="Brigata Command Deck showing orbiting agent core, live departures board, and top approval bar" width="1280" height="800" loading="lazy">
+                </picture>
+              </div>
+              <div class="stage-plate" data-wf-plate="2">
+                <picture>
+                  <source srcset="assets/screenshots/group-chat.webp" type="image/webp">
+                  <img src="assets/screenshots/group-chat.png" alt="Brigata read-only Group Chat room where Claude Code, OpenAI Codex, and Gemini CLI review plans before editing files" width="1280" height="800" loading="lazy">
+                </picture>
+              </div>
+              <div class="stage-plate" data-wf-plate="3">
+                <picture>
+                  <source srcset="assets/screenshots/phone-companion.webp" type="image/webp">
+                  <img src="assets/screenshots/phone-companion.png" alt="Brigata phone companion showing live risky command approval gate, offline quick notes queue, and PC health controls" width="1280" height="800" loading="lazy">
+                </picture>
+              </div>
+              <div class="stage-plate" data-wf-plate="4">
+                <picture>
+                  <source srcset="assets/screenshots/canvas-vault.webp" type="image/webp">
+                  <img src="assets/screenshots/canvas-vault.png" alt="Brigata visual Canvas showing grouped sprint tasks, arrows, and isolated local private notes" width="1280" height="800" loading="lazy">
+                </picture>
+              </div>
+              <div class="stage-plate" data-wf-plate="5">
+                <picture>
+                  <source srcset="assets/screenshots/browser-picker.webp" type="image/webp">
+                  <img src="assets/screenshots/browser-picker.png" alt="Brigata Command Deck with built-in Browser Preview inspecting localhost and capturing an element to attach to a task" width="1280" height="800" loading="lazy">
+                </picture>
+              </div>
+            </div>
+            <div class="stage-caption">
+              <span id="wf-caption-text">Type a task, speak offline, or convert a phone quick note on one calm departures board.</span>
+              <span class="mono">App preview · Obsidian</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       ACT III — INTERACTIVE COMMAND LAB (MINI DECK + GROUP CHAT + VOICE/PICKER)
+       ====================================================================== -->
+  <section class="band band-obsidian" id="deck-lab">
+    <div class="wrap">
+      <div class="section-intro reveal-up">
+        <div>
+          <span class="coord-tag">02 / LIVE DECK INTERACTION</span>
+          <h2>Test the command deck right on this page.</h2>
+        </div>
+        <p>Assign a task, approve its plan, run a read-only agent group chat, or try offline voice and element picking.</p>
+      </div>
+
+      <!-- INTERACTIVE MOMENT 1: Mini Command Deck Simulator -->
+      <div class="lab-deck reveal-up">
+        <div class="lab-island" id="lab-island" role="status" aria-live="polite">
+          <div class="lab-island-status">
+            <span class="pulse-dot" id="lab-island-dot" aria-hidden="true"></span>
+            <span id="lab-island-text">Command Deck ready — pick a prompt below and dispatch a task or private note</span>
+          </div>
+          <div class="lab-island-actions">
+            <button type="button" class="mini-btn mini-btn-danger" id="island-deny-btn" hidden>Deny</button>
+            <button type="button" class="mini-btn mini-btn-approve" id="island-approve-btn" hidden>Approve</button>
+          </div>
+        </div>
+
+        <div class="lab-body">
+          <form class="lab-composer" id="lab-form">
+            <div>
+              <span class="lab-label">QUICK PROMPTS</span>
+              <div class="lab-presets">
+                <button type="button" class="preset-chip" data-preset-task="Fix session refresh race in auth.ts">Fix auth race</button>
+                <button type="button" class="preset-chip" data-preset-task="Write backoff retry tests for webhooks">Webhook retry tests</button>
+                <button type="button" class="preset-chip" data-preset-task="Audit mobile overflow on settings table">Audit table overflow</button>
+              </div>
+            </div>
+
+            <div>
+              <label class="lab-label" for="lab-task-input">COMMAND BAR (CTRL+N)</label>
+              <div class="lab-input-row">
+                <input class="lab-input" id="lab-task-input" type="text" value="Fix session refresh race in auth.ts" placeholder="Describe a task or private note…">
+                <button type="submit" class="btn btn-primary btn-compact" id="lab-dispatch-btn">Dispatch</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="lab-label">MODE · PRIVATE NOTES NEVER REACH AGENTS</span>
+              <div class="seg-group" role="group" aria-label="Task or private note mode">
+                <button type="button" class="seg-btn" data-deck-kind="agent" aria-pressed="true">Agent task</button>
+                <button type="button" class="seg-btn" data-deck-kind="private" aria-pressed="false">Private note</button>
+              </div>
+            </div>
+
+            <div>
+              <span class="lab-label">ASSIGN AGENT · INSTALLED CLI</span>
+              <div class="seg-group" role="group" aria-label="Select coding agent">
+                <button type="button" class="seg-btn" data-deck-agent="Claude Code" aria-pressed="true">Claude Code</button>
+                <button type="button" class="seg-btn" data-deck-agent="OpenAI Codex" aria-pressed="false">Codex</button>
+                <button type="button" class="seg-btn" data-deck-agent="Gemini CLI" aria-pressed="false">Gemini CLI</button>
+                <button type="button" class="seg-btn" data-deck-agent="Cursor CLI" aria-pressed="false">Cursor CLI</button>
+              </div>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:18px;">
+              <div>
+                <span class="lab-label">PLAN FIRST GATE</span>
+                <div class="seg-group" role="group" aria-label="Plan first toggle">
+                  <button type="button" class="seg-btn" data-deck-plan="on" aria-pressed="true">ON</button>
+                  <button type="button" class="seg-btn" data-deck-plan="off" aria-pressed="false">OFF</button>
+                </div>
+              </div>
+              <div>
+                <span class="lab-label">COPY MODE</span>
+                <div class="seg-group" role="group" aria-label="Worktree copy mode">
+                  <button type="button" class="seg-btn" data-deck-copy="isolated" aria-pressed="true">Isolated copy</button>
+                  <button type="button" class="seg-btn" data-deck-copy="auto" aria-pressed="false">Auto</button>
+                </div>
+              </div>
+            </div>
+          </form>
+
+          <div class="lab-board">
+            <div class="board-header-row">
+              <span>CODE</span>
+              <span>TASK &amp; COPY STATE</span>
+              <span>AGENT</span>
+              <span>STATUS</span>
+            </div>
+            <div class="board-rows" id="lab-board-rows">
+              <div class="board-row">
+                <span class="mono">BG001</span>
+                <div><span class="board-title">Refactor webhook backoff jitter</span><span class="board-sub">acme-api · .brigata/task-1 · 3 files</span></div>
+                <span class="mono">Claude Code</span>
+                <span class="status-pill st-run">RUNNING</span>
+              </div>
+              <div class="board-row">
+                <span class="mono">BG002</span>
+                <div><span class="board-title">Add keyboard shortcut palette</span><span class="board-sub">taskflow-web · From Phone quick note</span></div>
+                <span class="mono">Codex</span>
+                <span class="status-pill st-done">3-WAY READY</span>
+              </div>
+              <div class="board-row">
+                <span class="mono">BG003</span>
+                <div><span class="board-title">Release checklist &amp; notes</span><span class="board-sub">Private desk · Hard SQLite wall</span></div>
+                <span class="mono">Local only</span>
+                <span class="status-pill st-priv">PRIVATE</span>
+              </div>
+            </div>
+            <div class="lab-trace">
+              <span id="lab-trace-text">Dispatch a task on the left to step through Plan → Approve → 3-Way Bring In / Undo.</span>
+              <div class="lab-island-actions">
+                <button type="button" class="mini-btn" id="trace-undo-btn" hidden>Undo whole turn</button>
+                <button type="button" class="mini-btn mini-btn-primary" id="trace-bringin-btn" hidden>Bring in (3-way)</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- INTERACTIVE MOMENTS 2 & 3: Agent Group Chat + Offline Voice & Element Picker -->
+      <div class="lab-duo reveal-up">
+        <div class="lab-chat-col">
+          <div class="lab-head-inline">
+            <div>
+              <span class="coord-tag">GROUP CHAT · READ-ONLY</span>
+              <h3>Put 2 to 5 agents in one thread</h3>
+            </div>
+            <span class="status-pill st-priv">0 FILE EDITS</span>
+          </div>
+
+          <div class="seg-group" role="group" aria-label="Group chat debate topic">
+            <button type="button" class="seg-btn" data-chat-topic="wal" aria-pressed="true">SQLite WAL locks</button>
+            <button type="button" class="seg-btn" data-chat-topic="worktree" aria-pressed="false">Worktree conflicts</button>
+            <button type="button" class="seg-btn" data-chat-topic="voice" aria-pressed="false">Offline voice packs</button>
+          </div>
+
+          <div class="seg-group" role="group" aria-label="Toggle participating agents">
+            <button type="button" class="seg-btn" data-chat-agent="claude" aria-pressed="true">Claude Code</button>
+            <button type="button" class="seg-btn" data-chat-agent="codex" aria-pressed="true">OpenAI Codex</button>
+            <button type="button" class="seg-btn" data-chat-agent="gemini" aria-pressed="true">Gemini CLI</button>
+          </div>
+
+          <div class="chat-feed" id="chat-feed" aria-live="polite">
+            <div class="chat-msg from-claude">
+              <div class="chat-msg-head"><span>Claude Code</span><span>Round 1 · Read-only</span></div>
+              <div>Keep SQLite in WAL mode with busy_timeout=5000 and route writes through one serialized writer so parallel worktrees never collide.</div>
+            </div>
+            <div class="chat-msg from-codex">
+              <div class="chat-msg-head"><span>OpenAI Codex</span><span>Round 1 · Read-only</span></div>
+              <div>Pair that with wal_autocheckpoint=1000 and an idle passive checkpoint so the WAL stays compact during multi-agent bursts.</div>
+            </div>
+          </div>
+
+          <div class="lab-island-actions">
+            <button type="button" class="mini-btn mini-btn-primary" id="chat-run-btn">Run round</button>
+            <button type="button" class="mini-btn" id="chat-pause-btn">Pause</button>
+            <button type="button" class="mini-btn" id="chat-to-task-btn">Turn into task ↑</button>
+          </div>
+        </div>
+
+        <div class="lab-tools-col">
+          <!-- Offline Voice Typing Waveform -->
+          <div class="lab-subblock">
+            <div class="lab-head-inline">
+              <div>
+                <span class="coord-tag">OFFLINE VOICE TYPING</span>
+                <h3>Speak tasks — audio never leaves PC</h3>
+              </div>
+            </div>
+
+            <div class="voice-wave-box">
+              <button type="button" class="mic-btn" id="voice-mic-btn" aria-label="Start offline voice typing demo" aria-pressed="false">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0M12 19v3"/></svg>
+              </button>
+              <div class="wave-bars" id="voice-wave-bars" aria-hidden="true">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+            </div>
+
+            <div class="voice-transcript" id="voice-transcript" role="status" aria-live="polite">
+              Click the mic button to preview local offline transcription (Standard ~190 MB).
+            </div>
+
+            <div class="seg-group" role="group" aria-label="Offline voice pack size">
+              <button type="button" class="seg-btn" data-voice-pack="Light (~60 MB)" aria-pressed="false">Light ~60 MB</button>
+              <button type="button" class="seg-btn" data-voice-pack="Standard (~190 MB)" aria-pressed="true">Standard ~190 MB</button>
+              <button type="button" class="seg-btn" data-voice-pack="High (~574 MB)" aria-pressed="false">High ~574 MB</button>
+              <button type="button" class="seg-btn" data-voice-pack="Windows Built-in (Win+H)" aria-pressed="false">Win+H (0 MB)</button>
+            </div>
+          </div>
+
+          <!-- Built-In Browser Element Picker Mini Demo -->
+          <div class="lab-subblock">
+            <div class="lab-head-inline">
+              <div>
+                <span class="coord-tag">BROWSER PREVIEW · PICK ELEMENT</span>
+                <h3>Click any UI part to attach context</h3>
+              </div>
+            </div>
+
+            <div class="mini-browser">
+              <div class="mini-browser-bar">
+                <span>localhost:3000/billing</span>
+                <span>Isolated cookies</span>
+              </div>
+              <div class="mini-browser-stage" role="group" aria-label="Pickable preview elements">
+                <button type="button" class="pickable-node is-wide" data-pick-node="header.app-topbar (1280×64)" aria-pressed="false">header.app-topbar · Navigation bar</button>
+                <button type="button" class="pickable-node" data-pick-node="section.billing-table (412×228)" aria-pressed="true">section.billing-table · Invoices</button>
+                <button type="button" class="pickable-node" data-pick-node="button.export-csv (136×42)" aria-pressed="false">button.export-csv · Action</button>
+              </div>
+              <div class="picker-output">
+                <span id="picker-readout">Picked: section.billing-table (412×228)</span>
+                <button type="button" class="mini-btn mini-btn-primary" id="picker-attach-btn">Attach ↑</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       ACT IV — T06 SIGNATURE: TYPOGRAPHIC INDEX & HOVER-REVEAL STAGE (MINERAL PAPER)
+       ====================================================================== -->
+  <section class="band band-light" id="capabilities">
+    <div class="wrap">
+      <div class="section-intro reveal-up">
+        <div>
+          <span class="coord-tag">03 / WORKSPACE INDEX</span>
+          <h2>Every surface of the desk, built to stay fast.</h2>
+        </div>
+        <p>Hover, focus, or tap any row to inspect the surface — from Canvas and Local Vault to GitHub sign-in and PC Health.</p>
+      </div>
+
+      <div class="t06-stage">
+        <div class="index-list" role="tablist" aria-label="Brigata feature index">
+          <button type="button" class="index-row" role="tab" data-index-item="canvas" aria-selected="true">
+            <span class="idx-num">01</span>
+            <span>
+              <span class="idx-title">Canvas &amp; Focus Mode</span>
+              <span class="idx-brief">Free-form visual board with arrows, Ctrl+G groups, standard .canvas files, and saved multi-pane layouts.</span>
+            </span>
+            <span class="idx-arrow" aria-hidden="true">→</span>
+          </button>
+
+          <button type="button" class="index-row" role="tab" data-index-item="vault" aria-selected="false">
+            <span class="idx-num">02</span>
+            <span>
+              <span class="idx-title">Local Vault, Markdown &amp; Diagrams</span>
+              <span class="idx-brief">Opt-in plain Markdown Vault for Obsidian, [[wikilinks]], offline Mermaid &amp; .excalidraw, and 72-hour Trash restore.</span>
+            </span>
+            <span class="idx-arrow" aria-hidden="true">→</span>
+          </button>
+
+          <button type="button" class="index-row" role="tab" data-index-item="browser" aria-selected="false">
+            <span class="idx-num">03</span>
+            <span>
+              <span class="idx-title">Built-In Browser &amp; Element Picker</span>
+              <span class="idx-brief">Preview local web apps in isolated storage with desktop/mobile presets and 1-click DOM context attachment.</span>
+            </span>
+            <span class="idx-arrow" aria-hidden="true">→</span>
+          </button>
+
+          <button type="button" class="index-row" role="tab" data-index-item="connections" aria-selected="false">
+            <span class="idx-num">04</span>
+            <span>
+              <span class="idx-title">One-Click GitHub &amp; Connections</span>
+              <span class="idx-brief">Connect GitHub via a quick browser code using the built-in public app ID, with Ask-before-write safety by default.</span>
+            </span>
+            <span class="idx-arrow" aria-hidden="true">→</span>
+          </button>
+
+          <button type="button" class="index-row" role="tab" data-index-item="routines" aria-selected="false">
+            <span class="idx-num">05</span>
+            <span>
+              <span class="idx-title">Routines, Slash Commands &amp; bg-ctl</span>
+              <span class="idx-brief">Scheduled local rules with quiet hours, 16 slash shortcuts (/plan, /fanout, /undo), and terminal control via bg-ctl.</span>
+            </span>
+            <span class="idx-arrow" aria-hidden="true">→</span>
+          </button>
+
+          <button type="button" class="index-row" role="tab" data-index-item="health" aria-selected="false">
+            <span class="idx-num">06</span>
+            <span>
+              <span class="idx-title">14 Themes &amp; Laptop PC Health</span>
+              <span class="idx-brief">Obsidian default, VS Code / Obsidian theme importer with contrast guard, Battery Saver caps, and safe cache cleanup.</span>
+            </span>
+            <span class="idx-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+
+        <div class="index-preview-sticky">
+          <div class="index-plate">
+            <div class="index-plate-media">
+              <picture>
+                <source srcset="assets/screenshots/canvas-vault.webp" type="image/webp">
+                <img class="index-plate-img is-active" data-index-img="canvas" src="assets/screenshots/canvas-vault.png" alt="Brigata visual Canvas board connected to Local Vault and PC Health" width="1280" height="800" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/screenshots/canvas-vault.webp" type="image/webp">
+                <img class="index-plate-img" data-index-img="vault" src="assets/screenshots/canvas-vault.png" alt="Brigata Local Vault Markdown and Obsidian-compatible files" width="1280" height="800" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/screenshots/browser-picker.webp" type="image/webp">
+                <img class="index-plate-img" data-index-img="browser" src="assets/screenshots/browser-picker.png" alt="Brigata built-in Browser Preview highlighting a picked DOM element" width="1280" height="800" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/screenshots/voice-connections.webp" type="image/webp">
+                <img class="index-plate-img" data-index-img="connections" src="assets/screenshots/voice-connections.png" alt="Brigata one-click GitHub connection with write safety and offline voice packs" width="1280" height="800" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/screenshots/group-chat.webp" type="image/webp">
+                <img class="index-plate-img" data-index-img="routines" src="assets/screenshots/group-chat.png" alt="Brigata multi-agent group chat and command-line workspace helpers" width="1280" height="800" loading="lazy">
+              </picture>
+              <picture>
+                <source srcset="assets/screenshots/command-deck.webp" type="image/webp">
+                <img class="index-plate-img" data-index-img="health" src="assets/screenshots/command-deck.png" alt="Brigata Obsidian Command Deck theme and live laptop telemetry" width="1280" height="800" loading="lazy">
+              </picture>
+            </div>
+            <div class="index-plate-meta">
+              <h3 id="index-plate-title">Canvas &amp; Focus Mode</h3>
+              <p id="index-plate-desc">Arrange notes, tasks, and cards on a zoomable board with arrows, Ctrl+G groups, .canvas files, and Focus layouts.</p>
+              <div class="index-plate-facts" id="index-plate-facts">
+                <span class="fact-pill">Ctrl+G grouping</span>
+                <span class="fact-pill">Standard .canvas</span>
+                <span class="fact-pill">Saved Focus layouts</span>
+                <span class="fact-pill">Ctrl+Z / Ctrl+Y</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       ACT V — AGENTS ROSTER (EXPOSED 1PX LEDGER RAILS)
+       ====================================================================== -->
+  <section class="band band-light-alt" id="agents">
+    <div class="wrap">
+      <div class="agents-layout reveal-up">
+        <div>
+          <span class="coord-tag">04 / YOUR AGENTS STAY YOURS</span>
+          <h2>Runs the coding CLIs already signed in on your PC.</h2>
+          <p style="margin-top:16px;color:var(--ink-muted)">Brigata never asks for account passwords or overwrites your existing .claude, .codex, or .gemini folders.</p>
+        </div>
+
+        <div class="agents-ledger">
+          <div class="ledger-row">
+            <span class="ledger-key">BUILT-IN PRESETS</span>
+            <div>
+              <div class="agent-tags">
+                <span class="agent-name">Claude Code</span>
+                <span class="agent-name">OpenAI Codex</span>
+                <span class="agent-name">Gemini CLI</span>
+                <span class="agent-name">Cursor CLI</span>
+                <span class="agent-name">Antigravity</span>
+              </div>
+              <p class="agent-note">Auto-detected on launch. Click any agent orb on the Command Deck to filter the board.</p>
+            </div>
+          </div>
+
+          <div class="ledger-row">
+            <span class="ledger-key">1-CLICK TEMPLATES</span>
+            <div>
+              <div class="agent-tags">
+                <span class="agent-name">OpenCode</span>
+                <span class="agent-name">GitHub Copilot CLI</span>
+                <span class="agent-name">Grok CLI</span>
+                <span class="agent-name">Junie</span>
+                <span class="agent-name">Hermes</span>
+              </div>
+              <p class="agent-note">Ready-to-use CLI templates with zero vendor lock-in.</p>
+            </div>
+          </div>
+
+          <div class="ledger-row">
+            <span class="ledger-key">LOCAL &amp; CUSTOM</span>
+            <div>
+              <div class="agent-tags">
+                <span class="agent-name">WSL Agents</span>
+                <span class="agent-name">Local Ollama</span>
+                <span class="agent-name">Any Custom CLI</span>
+              </div>
+              <p class="agent-note">Point Brigata at local models or custom command-line runners on Windows or WSL.</p>
+            </div>
+          </div>
+
+          <div class="ledger-row">
+            <span class="ledger-key">FAILOVER &amp; STOP</span>
+            <div>
+              <div class="agent-tags">
+                <span class="agent-name">Automatic Backup Order</span>
+                <span class="agent-name">Instant Stop All Agents</span>
+              </div>
+              <p class="agent-note">Hand off cleanly if one tool hits a usage limit, or halt every running process tree immediately.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       ACT VI — PHONE COMPANION & QUICK NOTES (E2EE DUSK PLATE)
+       ====================================================================== -->
+  <section class="band band-dusk" id="phone">
+    <div class="wrap">
+      <div class="phone-layout reveal-up">
+        <div class="phone-device-col">
+          <div class="phone-bezel">
+            <div class="phone-screen">
+              <picture>
+                <source srcset="assets/screenshots/phone-companion.webp" type="image/webp">
+                <img src="assets/screenshots/phone-companion.png" alt="Brigata Android phone companion showing offline Quick Notes queue, live E2EE command approvals, and PC health controls" width="1280" height="800" loading="lazy">
+              </picture>
+              <div class="phone-overlay-note" id="phone-notes-overlay" aria-hidden="true">
+                <div>
+                  <span class="coord-tag">OFFLINE QUICK NOTES QUEUE</span>
+                  <h3 style="font-size:22px;margin-top:4px">PC switched off? Keep capturing.</h3>
+                  <p style="font-size:14px;color:var(--text-muted);margin-top:10px">Notes encrypt on your phone with your 32-byte QR key and wait up to 7 days in the stateless relay.</p>
+                </div>
+                <div style="display:flex;flex-direction:column;gap:10px">
+                  <div style="padding:12px;border-radius:10px;border:1px solid var(--rail-dark-strong);background:var(--surface)">
+                    <div class="mono" style="font-size:11px;color:var(--cyan-soft)">QUEUED · ENCRYPTED</div>
+                    <div style="font-size:13.5px;margin-top:4px">Fix mobile padding on invoice export modal</div>
+                  </div>
+                  <div style="padding:12px;border-radius:10px;border:1px solid var(--rail-dark);background:var(--surface)">
+                    <div class="mono" style="font-size:11px;color:var(--lime)">DELIVERED TO PC INBOX</div>
+                    <div style="font-size:13.5px;margin-top:4px">Convert straight into a task from dock or CLI</div>
+                  </div>
+                </div>
+                <div class="mono" style="font-size:11px;color:var(--text-muted)">Never auto-runs until you decide on PC.</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="seg-group" role="group" aria-label="Phone preview screen">
+            <button type="button" class="seg-btn" data-phone-view="approvals" aria-pressed="true">Remote Approvals</button>
+            <button type="button" class="seg-btn" data-phone-view="notes" aria-pressed="false">Offline Quick Notes</button>
+          </div>
+        </div>
+
+        <div>
+          <span class="coord-tag">05 / ANDROID &amp; WEB PWA COMPANION</span>
+          <h2 style="font-size:clamp(2rem,4vw,3.2rem);line-height:1.08;letter-spacing:-0.03em">Walk away from your laptop without stalling your runs.</h2>
+          <p style="margin-top:18px;color:var(--text-muted);max-width:54ch">Pair once by QR code (32-byte key). Approve commands remotely or capture Quick Notes — encrypted end-to-end with AES-256-GCM.</p>
+
+          <div class="phone-specs">
+            <div class="phone-spec-cell">
+              <span class="phone-spec-val num">~305 KB</span>
+              <span class="phone-spec-lbl">Android companion APK + web PWA</span>
+            </div>
+            <div class="phone-spec-cell">
+              <span class="phone-spec-val">AES-256-GCM</span>
+              <span class="phone-spec-lbl">Relay sees ciphertext only</span>
+            </div>
+            <div class="phone-spec-cell">
+              <span class="phone-spec-val num">7-Day Queue</span>
+              <span class="phone-spec-lbl">Send notes even when PC is off</span>
+            </div>
+            <div class="phone-spec-cell">
+              <span class="phone-spec-val">Self-Hostable</span>
+              <span class="phone-spec-lbl">Deploy your own relay/ Worker</span>
+            </div>
+          </div>
+
+          <div class="cli-snippet">
+            brigata.exe --notes list --status unread &nbsp;·&nbsp; brigata.exe --notes task 12 --agent claude
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       ACT VII — LOCAL-FIRST PRIVACY & SECURITY LEDGER (MINERAL PAPER)
+       ====================================================================== -->
+  <section class="band band-light" id="privacy">
+    <div class="wrap">
+      <div class="section-intro reveal-up">
+        <div>
+          <span class="coord-tag">06 / PRIVACY &amp; ARCHITECTURE</span>
+          <h2>Local-first down to the database and credential store.</h2>
+        </div>
+        <p>No Brigata account, no cloud database, and zero telemetry. Built to be audited — open-source repo coming soon.</p>
+      </div>
+
+      <div class="privacy-matrix reveal-up">
+        <div class="privacy-cell">
+          <span class="cell-idx">01 / LOCAL STORAGE</span>
+          <h3>Everything stays on your Windows PC</h3>
+          <p>Tasks, logs, and daily backups live in <code>%APPDATA%\com.xniperbuilds.brigata\brigata.db</code> — strictly local by default.</p>
+        </div>
+
+        <div class="privacy-cell">
+          <span class="cell-idx">02 / HARD BOUNDARY</span>
+          <h3>Private desk stays invisible to agents</h3>
+          <p>Private desk notes never reach coding agents, the Assistant, or add-ons unless you explicitly share a note yourself.</p>
+        </div>
+
+        <div class="privacy-cell">
+          <span class="cell-idx">03 / WINDOWS DPAPI</span>
+          <h3>Encrypted tokens, zero raw keys to CLIs</h3>
+          <p>Connector tokens encrypt under Windows DPAPI and swap via per-run ephemeral localhost tokens — zero raw keys to CLIs.</p>
+        </div>
+
+        <div class="privacy-cell">
+          <span class="cell-idx">04 / STRICT SANDBOX</span>
+          <h3>Sandboxed add-ons &amp; Browser Preview</h3>
+          <p>Add-ons show plain permissions and cannot read private notes, keys, internet, or shell. Browser Preview isolates cookies.</p>
+        </div>
+
+        <div class="privacy-cell">
+          <span class="cell-idx">05 / LAPTOP ENGINEERING</span>
+          <h3>~6.8 MB Rust + Tauri v2 footprint</h3>
+          <p>Zero Electron bloat. Includes Battery Saver parallel caps, free-memory pause guards, and Brigata-only process cleanup.</p>
+        </div>
+
+        <div class="privacy-cell">
+          <span class="cell-idx">06 / EARLY ACCESS NOTE</span>
+          <h3>Windows SmartScreen on Early Access builds</h3>
+          <p>Early access builds are unsigned while code signing lands. Click More info → Run anyway and verify the SHA-256 checksum sent with your private link.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       ACT VIII — FREQUENTLY ASKED QUESTIONS
+       ====================================================================== -->
+  <section class="band band-light-alt" id="faq">
+    <div class="wrap">
+      <div class="faq-layout reveal-up">
+        <div>
+          <span class="coord-tag">07 / QUESTIONS</span>
+          <h2>Plain answers before you install.</h2>
+          <p style="margin-top:14px;color:var(--ink-muted)">No pricing tiers, no account walls, and no hidden telemetry.</p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>How do you pronounce Brigata?</summary>
+            <p>bri-GAA-ta — Italian for a band of companions working together.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does Brigata require its own subscription or my passwords?</summary>
+            <p>No. Brigata runs the CLIs already installed on your PC (Claude Code, Codex, Gemini CLI, Cursor, Ollama, or custom CLIs).</p>
+          </details>
+          <details class="faq-item">
+            <summary>Why is the Windows app only ~6.8 MB?</summary>
+            <p>Built with Rust, Tauri v2, and WebView2 instead of bundling Chromium. Optional offline voice packs download on demand.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Why does Windows SmartScreen show "Unknown publisher"?</summary>
+            <p>Early access builds are unsigned while code signing is set up. Click More info → Run anyway, and verify the SHA-256 checksum included with your private download link.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How does the phone companion work if Brigata is local-first?</summary>
+            <p>QR pairing exchanges a 32-byte key. Messages use AES-256-GCM over a stateless relay you can self-host from relay/ in minutes.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can coding agents read my private notes or saved API keys?</summary>
+            <p>No. Private notes sit behind a hard database wall. Tokens encrypt in Windows DPAPI and never reach CLIs in raw form.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Will Brigata touch my existing .claude, .codex, or .gemini folders?</summary>
+            <p>No. Brigata injects per-run settings without altering your existing CLI folders or Windows environment variables.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is macOS or Linux supported?</summary>
+            <p>Early access targets Windows 10/11 (with WSL agents) plus the Android companion and web PWA. Community interest guides macOS and Linux ports.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       ACT IX — EARLY ACCESS FORM & CREDITS FOOTER
+       ====================================================================== -->
+  <section class="closing-band" id="early-access" aria-labelledby="early-access-heading">
+    <div class="wrap">
+      <div class="closing-inner reveal-up">
+        <span class="coord-tag">08 / EARLY ACCESS · PRIVATE BUILD</span>
+        <h2 id="early-access-heading">Get early access to Brigata.</h2>
+        <p class="early-lead">We will email you a private download link.</p>
+
+        <div class="early-card">
+          <div class="ea-bar mono">
+            <span class="ea-bar-left">EARLY ACCESS REQUEST</span>
+            <span class="ea-bar-right">WINDOWS 10/11 · ANDROID</span>
+          </div>
+          <form class="ea-form" id="early-access-form" novalidate>
+            <div class="ea-row">
+              <div class="ea-field">
+                <label class="ea-label" for="ea-email">Email <span class="ea-req" aria-hidden="true">*</span><span class="sr-only"> (required)</span></label>
+                <input class="ea-input" id="ea-email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="you@domain.com" aria-describedby="ea-email-err">
+                <span class="ea-field-err" id="ea-email-err" role="alert" hidden></span>
+              </div>
+              <div class="ea-field">
+                <label class="ea-label" for="ea-name">Name <span class="ea-opt">optional</span></label>
+                <input class="ea-input" id="ea-name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="Your name">
+              </div>
+            </div>
+
+            <div class="ea-field">
+              <label class="ea-label" for="ea-use">What will you use it for? <span class="ea-opt">optional</span></label>
+              <textarea class="ea-input ea-textarea" id="ea-use" name="use_case" rows="2" maxlength="280" placeholder="e.g. Running coding CLIs in parallel worktrees, or approving tasks from phone"></textarea>
+            </div>
+
+            <input type="checkbox" id="ea-bot" name="botcheck" class="ea-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="ea-actions">
+              <button type="submit" class="btn btn-primary ea-submit" id="ea-submit">
+                Get early access
+              </button>
+              <span class="ea-note mono">Private invite · No spam</span>
+            </div>
+
+            <div class="ea-status" id="ea-status" role="status" aria-live="polite" hidden>
+              <span class="ea-status-text" id="ea-status-text"></span>
+              <button type="button" class="mini-btn ea-retry" id="ea-retry" hidden>Try again</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="issue-links ea-footer-meta">
+          <span class="early-status-pill mono">
+            <span class="status-dot-subtle" aria-hidden="true"></span>
+            Open source — coming soon
+          </span>
+          <span class="ea-feedback-note">Have a feature idea or feedback? Include it in the form above.</span>
+        </div>
+      </div>
+
+      <footer class="credits-footer">
+        <div class="credits-line">Brigata by XniperBuilds — Owner: Muhammad Nazim, Head of Growth: Muhammad Kamran Bashir</div>
+        <nav class="footer-nav" aria-label="XniperBuilds studio links">
+          <a href="/">XniperBuilds</a>
+          <a href="/open-source/">Open Source</a>
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+        </nav>
+      </footer>
+    </div>
+  </section>
+</main>
+
+<script type="module" src="js/hero-3d.js" defer></script>
+<script src="js/brigata.js" defer></script>
+</body>
+</html>

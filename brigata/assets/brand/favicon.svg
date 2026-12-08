@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none" role="img" aria-label="Brigata small-size mark">
+  <defs>
+    <!-- Optical-size 16-32px version: zero blur filters, bold contrast edges for both dark & light taskbars -->
+    <linearGradient id="bg-ms-b1" x1="60" y1="36" x2="180" y2="476" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6B5CF0"/>
+      <stop offset="48%" stop-color="#3E33A6"/>
+      <stop offset="100%" stop-color="#221C63"/>
+    </linearGradient>
+    <linearGradient id="bg-ms-b2" x1="160" y1="36" x2="400" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A598FF"/>
+      <stop offset="42%" stop-color="#5B4BE0"/>
+      <stop offset="100%" stop-color="#3E33A6"/>
+    </linearGradient>
+    <linearGradient id="bg-ms-b3" x1="160" y1="236" x2="430" y2="466" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="68%" stop-color="#F2EFFC"/>
+      <stop offset="100%" stop-color="#D4CCF2"/>
+    </linearGradient>
+
+    <path id="bg-ms-p1" d="M126 32 C164 32 192 60 192 98 V402 C192 440 164 468 126 468 H104 C84 468 64 478 52 480 C44 481 42 475 46 466 C54 450 56 432 56 402 V98 C56 60 88 32 126 32 Z"/>
+    <path id="bg-ms-p2" d="M230 32 H332 C388 32 428 74 428 132 C428 176 406 208 390 220 C396 232 406 240 414 244 C394 246 372 240 352 230 H230 C174 230 134 188 134 132 C134 74 174 32 230 32 Z"/>
+    <path id="bg-ms-p3" d="M236 234 H348 C410 234 454 280 454 344 C454 388 436 420 422 434 C430 450 448 462 464 472 C436 476 402 468 374 452 H236 C174 452 130 406 130 344 C130 280 174 234 236 234 Z"/>
+  </defs>
+
+  <!-- Left spine with crisp violet rim so it stays clear on #0A0A0C dark backgrounds -->
+  <use href="#bg-ms-p1" fill="url(#bg-ms-b1)" stroke="#8B7BF7" stroke-width="14" stroke-linejoin="round"/>
+
+  <!-- Upper bubble with deep indigo separation & chunky high-contrast message pills -->
+  <use href="#bg-ms-p2" fill="url(#bg-ms-b2)" stroke="#221C63" stroke-width="14" stroke-linejoin="round"/>
+  <rect x="196" y="88" width="166" height="36" rx="18" fill="#FFFFFF"/>
+  <rect x="196" y="144" width="118" height="36" rx="18" fill="#7DD3FC"/>
+
+  <!-- Lower ceramic bubble with bold indigo contour so it pops clearly on light #F6F5FA backgrounds -->
+  <use href="#bg-ms-p3" fill="url(#bg-ms-b3)" stroke="#3E33A6" stroke-width="16" stroke-linejoin="round"/>
+
+  <!-- Three enlarged, crisp crew beads -->
+  <circle cx="220" cy="344" r="34" fill="#38BDF8"/>
+  <circle cx="296" cy="344" r="34" fill="#5B4BE0"/>
+  <circle cx="372" cy="344" r="34" fill="#221C63"/>
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none" role="img" aria-label="Brigata mark">
+  <defs>
+    <!-- Soft grounded drop shadow strictly inside canvas (zero edge clipping) -->
+    <filter id="bg-m3d-drop" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="2" dy="10" stdDeviation="9" flood-color="#0A0A0C" flood-opacity="0.44"/>
+    </filter>
+    <filter id="bg-m3d-bshadow" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="-8" dy="10" stdDeviation="8.5" flood-color="#0A0A0C" flood-opacity="0.46"/>
+    </filter>
+    <filter id="bg-m3d-ao" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+    <filter id="bg-m3d-spec" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="3.5"/>
+    </filter>
+    <filter id="bg-m3d-glow" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+
+    <radialGradient id="bg-m3d-b1-fill" cx="0.30" cy="0.22" r="0.82">
+      <stop offset="0%" stop-color="#5B4BE0"/>
+      <stop offset="32%" stop-color="#3E33A6"/>
+      <stop offset="68%" stop-color="#221C63"/>
+      <stop offset="100%" stop-color="#16181D"/>
+    </radialGradient>
+
+    <radialGradient id="bg-m3d-b2-fill" cx="0.32" cy="0.24" r="0.80">
+      <stop offset="0%" stop-color="#B0A4FF"/>
+      <stop offset="28%" stop-color="#7664F4"/>
+      <stop offset="64%" stop-color="#5B4BE0"/>
+      <stop offset="92%" stop-color="#3E33A6"/>
+      <stop offset="100%" stop-color="#221C63"/>
+    </radialGradient>
+
+    <radialGradient id="bg-m3d-b3-fill" cx="0.32" cy="0.24" r="0.82">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="44%" stop-color="#F6F5FA"/>
+      <stop offset="78%" stop-color="#DDD9F4"/>
+      <stop offset="100%" stop-color="#B6ADE8"/>
+    </radialGradient>
+
+    <radialGradient id="bg-m3d-dot-cyan" cx="0.32" cy="0.28" r="0.7">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="24%" stop-color="#7DD3FC"/>
+      <stop offset="62%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#1D74B3"/>
+    </radialGradient>
+    <radialGradient id="bg-m3d-dot-violet" cx="0.32" cy="0.28" r="0.7">
+      <stop offset="0%" stop-color="#F6F5FA"/>
+      <stop offset="28%" stop-color="#8B7BF7"/>
+      <stop offset="68%" stop-color="#5B4BE0"/>
+      <stop offset="100%" stop-color="#221C63"/>
+    </radialGradient>
+    <radialGradient id="bg-m3d-dot-ink" cx="0.32" cy="0.28" r="0.7">
+      <stop offset="0%" stop-color="#8B7BF7"/>
+      <stop offset="32%" stop-color="#3E33A6"/>
+      <stop offset="72%" stop-color="#221C63"/>
+      <stop offset="100%" stop-color="#0A0A0C"/>
+    </radialGradient>
+
+    <!-- Shared sculpted bubble silhouettes -->
+    <path id="bg-m3d-p1" d="M132 42 C168 42 196 70 196 106 V392 C196 428 168 456 132 456 H112 C94 456 76 466 64 468 C58 469 56 464 59 457 C66 442 68 424 68 392 V106 C68 70 96 42 132 42 Z"/>
+    <path id="bg-m3d-p2" d="M230 42 H324 C376 42 414 82 414 136 C414 176 394 206 378 218 C384 230 394 238 400 242 C384 244 362 238 344 228 H230 C178 228 140 188 140 136 C140 82 178 42 230 42 Z"/>
+    <path id="bg-m3d-p3" d="M236 236 H342 C400 236 442 280 442 342 C442 384 424 416 410 428 C418 444 434 456 448 464 C422 468 390 460 364 446 H236 C178 446 136 402 136 342 C136 280 178 236 236 236 Z"/>
+
+    <clipPath id="bg-m3d-clip-b1"><use href="#bg-m3d-p1"/></clipPath>
+    <clipPath id="bg-m3d-clip-b2"><use href="#bg-m3d-p2"/></clipPath>
+    <clipPath id="bg-m3d-clip-b3"><use href="#bg-m3d-p3"/></clipPath>
+  </defs>
+
+  <g filter="url(#bg-m3d-drop)" transform="translate(256 250) scale(0.96) translate(-254 -258)">
+    <!-- BUBBLE 1: Left thread column (spine of B) -->
+    <use href="#bg-m3d-p1" transform="translate(4 10)" fill="#0A0A0C"/>
+    <use href="#bg-m3d-p1" fill="url(#bg-m3d-b1-fill)"/>
+    <g clip-path="url(#bg-m3d-clip-b1)">
+      <ellipse cx="102" cy="132" rx="24" ry="80" fill="#FFFFFF" fill-opacity="0.22" filter="url(#bg-m3d-ao)"/>
+      <path d="M84 114 C84 78 104 58 134 58" fill="none" stroke="#FFFFFF" stroke-opacity="0.56" stroke-width="7" stroke-linecap="round" filter="url(#bg-m3d-spec)"/>
+      <ellipse cx="164" cy="240" rx="44" ry="52" fill="#38BDF8" fill-opacity="0.28" filter="url(#bg-m3d-glow)"/>
+      <use href="#bg-m3d-p1" fill="none" stroke="#8B7BF7" stroke-opacity="0.64" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+
+    <!-- BUBBLE 2: Upper bowl chat bubble -->
+    <g filter="url(#bg-m3d-bshadow)">
+      <use href="#bg-m3d-p2" transform="translate(4 10)" fill="#221C63"/>
+      <use href="#bg-m3d-p2" fill="url(#bg-m3d-b2-fill)"/>
+      <g clip-path="url(#bg-m3d-clip-b2)">
+        <ellipse cx="268" cy="76" rx="92" ry="26" fill="#FFFFFF" fill-opacity="0.24" filter="url(#bg-m3d-ao)"/>
+        <path d="M188 70 C204 58 226 54 256 54 H322 C350 54 374 66 388 86" fill="none" stroke="#FFFFFF" stroke-opacity="0.64" stroke-width="7" stroke-linecap="round" filter="url(#bg-m3d-spec)"/>
+        <ellipse cx="290" cy="222" rx="90" ry="28" fill="#7DD3FC" fill-opacity="0.36" filter="url(#bg-m3d-glow)"/>
+        <use href="#bg-m3d-p2" fill="none" stroke="#FFFFFF" stroke-opacity="0.54" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+      <!-- Sculpted 3D message pill bars -->
+      <rect x="204" y="106" width="144" height="22" rx="11" fill="#16181D" fill-opacity="0.24"/>
+      <rect x="204" y="102" width="144" height="22" rx="11" fill="#F6F5FA"/>
+      <rect x="210" y="105" width="132" height="5" rx="2.5" fill="#FFFFFF"/>
+
+      <rect x="204" y="148" width="98" height="22" rx="11" fill="#16181D" fill-opacity="0.24"/>
+      <rect x="204" y="144" width="98" height="22" rx="11" fill="#7DD3FC"/>
+      <rect x="210" y="147" width="86" height="5" rx="2.5" fill="#FFFFFF" fill-opacity="0.82"/>
+    </g>
+
+    <!-- BUBBLE 3: Front lower bowl chat bubble -->
+    <g filter="url(#bg-m3d-bshadow)">
+      <use href="#bg-m3d-p3" transform="translate(4 12)" fill="#5B4BE0"/>
+      <use href="#bg-m3d-p3" fill="url(#bg-m3d-b3-fill)"/>
+      <g clip-path="url(#bg-m3d-clip-b3)">
+        <ellipse cx="272" cy="272" rx="108" ry="30" fill="#FFFFFF" fill-opacity="0.92" filter="url(#bg-m3d-ao)"/>
+        <path d="M186 268 C202 254 224 248 254 248 H340 C374 248 402 262 418 286" fill="none" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="8" stroke-linecap="round" filter="url(#bg-m3d-spec)"/>
+        <path d="M168 424 C192 438 220 442 254 442 H368" fill="none" stroke="#5B4BE0" stroke-opacity="0.28" stroke-width="18" stroke-linecap="round" filter="url(#bg-m3d-ao)"/>
+        <circle cx="224" cy="342" r="46" fill="#7DD3FC" fill-opacity="0.34" filter="url(#bg-m3d-glow)"/>
+        <use href="#bg-m3d-p3" fill="none" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+      </g>
+
+      <!-- Three sculpted 3D crew conversation beads -->
+      <circle cx="226" cy="350" r="24" fill="#221C63" fill-opacity="0.22" filter="url(#bg-m3d-ao)"/>
+      <circle cx="224" cy="342" r="24" fill="url(#bg-m3d-dot-cyan)"/>
+      <ellipse cx="216" cy="334" rx="8" ry="5" transform="rotate(-28 216 334)" fill="#FFFFFF" fill-opacity="0.92"/>
+
+      <circle cx="292" cy="350" r="24" fill="#221C63" fill-opacity="0.22" filter="url(#bg-m3d-ao)"/>
+      <circle cx="290" cy="342" r="24" fill="url(#bg-m3d-dot-violet)"/>
+      <ellipse cx="282" cy="334" rx="8" ry="5" transform="rotate(-28 282 334)" fill="#FFFFFF" fill-opacity="0.86"/>
+
+      <circle cx="358" cy="350" r="24" fill="#221C63" fill-opacity="0.22" filter="url(#bg-m3d-ao)"/>
+      <circle cx="356" cy="342" r="24" fill="url(#bg-m3d-dot-ink)"/>
+      <ellipse cx="348" cy="334" rx="8" ry="5" transform="rotate(-28 348 334)" fill="#FFFFFF" fill-opacity="0.72"/>
+    </g>
+  </g>
+</svg>
