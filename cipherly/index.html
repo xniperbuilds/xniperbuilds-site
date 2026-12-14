@@ -7,210 +7,552 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-XG0JQC6P51');
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Cipherly — Encrypt, disguise &amp; hide messages on Android | XniperBuilds</title>
-<meta name="description" content="Cipherly is an offline Android encryption app — AES-256 text encryption, emoji cipher, invisible ink, QR, a fingerprint-locked vault and file locker. No ads, 100% on-device.">
+<title>Cipherly — Encrypt Messages Android App | XniperBuilds</title>
+<meta name="description" content="Encrypt messages offline on Android with AES-256-GCM, emoji cipher, invisible ink, QR codes, fingerprint vault and file locker. Free, no ads. Get on Play.">
 <link rel="canonical" href="https://xniperbuilds.com/cipherly/">
-<link rel="icon" href="/favicon/favicon.ico" sizes="any">
-<link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
-<link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
+<link rel="icon" href="../favicon/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon/favicon.svg">
+<link rel="apple-touch-icon" href="../favicon/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#3E33A6">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="XniperBuilds">
 <meta property="og:url" content="https://xniperbuilds.com/cipherly/">
-<meta property="og:title" content="Cipherly — Encrypt, disguise & hide messages">
-<meta property="og:description" content="Offline Android encryption — AES-256, emoji cipher, invisible ink, fingerprint vault, file locker.">
-<meta property="og:image" content="/png/og-1200x630.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="/png/og-1200x630.png">
+<meta property="og:title" content="Cipherly — Encrypt Messages Android App | XniperBuilds">
+<meta property="og:description" content="Encrypt, disguise and hide messages 100% offline on Android — AES-256-GCM, emoji cipher, invisible ink, biometric vault and file locker. Free, no ads.">
+<meta property="og:image" content="https://xniperbuilds.com/logos/cipherly.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:image:alt" content="Cipherly Android app icon">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Cipherly — Encrypt Messages Android App | XniperBuilds">
+<meta name="twitter:description" content="100% offline Android encryption — AES-256-GCM text lock, emoji cipher, invisible ink, QR, biometric vault and file locker. Free on Google Play.">
+<meta name="twitter:image" content="https://xniperbuilds.com/logos/cipherly.png">
+<meta name="twitter:image:alt" content="Cipherly Android app icon">
+<script>
+(function(){try{var s=localStorage.getItem('xb-theme')||localStorage.getItem('xb-c5-theme'),v={nebula:1,crystal:1,biolum:1,dusk:1,alabaster:1};document.documentElement.dataset.theme=s&&v[s]?s:'nebula'}catch(e){document.documentElement.dataset.theme='nebula'}})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
+  "@type": "MobileApplication",
   "name": "Cipherly",
+  "alternateName": "Cipherly: Encrypt & Hide",
   "applicationCategory": "SecurityApplication",
-  "operatingSystem": "Android",
+  "operatingSystem": "Android 8.0+",
   "softwareVersion": "1.1.0",
   "url": "https://xniperbuilds.com/cipherly/",
-  "downloadUrl": "https://github.com/xniperbuilds/cipherly/releases/latest",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.xniperbuilds.cipherly",
   "installUrl": "https://play.google.com/store/apps/details?id=com.xniperbuilds.cipherly",
   "codeRepository": "https://github.com/xniperbuilds/cipherly",
   "license": "https://www.gnu.org/licenses/gpl-3.0.html",
-  "description": "Cipherly is an offline Android encryption app — AES-256 text encryption, emoji cipher, invisible ink, QR, a fingerprint-locked vault and file locker. No ads, nothing leaves the device.",
+  "image": "https://xniperbuilds.com/logos/cipherly.png",
+  "screenshot": [
+    "https://raw.githubusercontent.com/xniperbuilds/cipherly/main/docs/screens/encrypt.png",
+    "https://raw.githubusercontent.com/xniperbuilds/cipherly/main/docs/screens/emoji.png",
+    "https://raw.githubusercontent.com/xniperbuilds/cipherly/main/docs/screens/autodetect.png",
+    "https://raw.githubusercontent.com/xniperbuilds/cipherly/main/docs/screens/vault.png"
+  ],
+  "description": "Cipherly is a free, open-source, 100% offline Android app to encrypt, disguise, and hide messages with AES-256-GCM, emoji cipher, invisible ink, QR codes, a biometric vault, and an Argon2id file locker. No ads, no accounts, zero data collected.",
   "offers": {
     "@type": "Offer",
     "price": "0",
     "priceCurrency": "USD"
   },
-  "author": {
+  "publisher": {
     "@type": "Organization",
     "name": "XniperBuilds",
-    "url": "https://xniperbuilds.com"
+    "url": "https://xniperbuilds.com/",
+    "logo": "https://xniperbuilds.com/png/app-icon-512.png"
   }
 }
 </script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Cipherly work completely offline without internet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Every tool inside Cipherly — AES-256-GCM text encryption, emoji disguise, invisible ink, QR scanning, the Private Vault, and the File Locker — runs 100% on your Android phone, even in airplane mode. There are no servers, no cloud sync, and no accounts."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What encryption standard does Cipherly use?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Text password locks use AES-256-GCM with PBKDF2 (150,000 iterations). The Private Vault and v1.1.0 File Locker (.cfl containers) use Argon2id key derivation (64 MiB memory-hard, 3 passes) paired with AES-256-GCM authenticated encryption."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can someone decrypt my Cipherly message without installing the Android app?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Cipherly message encryption uses the same format as the free Encrypto web tool at xnipertools.com/encrypto/, so recipients on any phone or computer can decrypt and reply in a browser."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What happens if I forget my encryption password?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Forgotten passwords cannot be recovered because Cipherly stores no keys on any server and has no backdoor. Keep critical passwords safely stored, such as inside your fingerprint-protected Private Vault."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does the File Locker protect filenames and file sizes?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The v1.1.0 CFL2 container encrypts the original filename inside the payload, writes outputs under a generic locked-xxxx.cfl name, binds the header as authenticated data, and applies size-bucket padding so inspecting the file does not reveal what is inside."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Cipherly free, and does it show ads or collect data?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Cipherly is completely free and open source under GPL-3.0, with zero ads, zero analytics, and zero trackers. Its Google Play Data Safety listing declares no data collected and no data shared with third parties."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What Android permissions does Cipherly request?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only two optional device permissions: Camera (only when you choose to scan a QR code, processed strictly on-device) and Biometric/Fingerprint (handled by Android's secure hardware to unlock the app or Vault)."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://xniperbuilds.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Software",
+      "item": "https://xniperbuilds.com/#zone-software"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Cipherly",
+      "item": "https://xniperbuilds.com/cipherly/"
+    }
+  ]
+}
+</script>
 </head>
-<body>
+<body data-canvas-mode="inner">
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<header class="site-head">
-  <div class="wrap nav">
-    <a class="brand" href="/">
-      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="72" r="6" fill="currentColor"/><circle cx="50" cy="76" r="6" fill="currentColor"/><circle cx="68" cy="72" r="6" fill="currentColor"/></svg>
-      <span><b>Xniper</b><span>Builds</span></span>
-    </a>
-    <nav class="nav-links" id="nav">
-      <a href="/#products">Products</a>
-      <a href="/#about">About</a>
-      <a href="/#contact">Contact</a>
-      <a class="btn btn-primary nav-cta" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.cipherly" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>Google Play</a>
-    </nav>
-    <button class="menu-btn" aria-label="Menu" aria-controls="nav">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-  </div>
-</header>
+<div class="living-stage-fixed" id="living-stage" aria-hidden="true">
+  <canvas id="living-field-canvas"></canvas>
+  <img class="living-stage-fallback" id="living-field-fallback" src="../assets/field-fallback.svg" alt="" width="1440" height="900" decoding="async">
+</div>
+<div class="glass-cursor-glow" id="glass-cursor-glow" aria-hidden="true"></div>
+<div class="mesh-reveal-layer" id="mesh-reveal-layer" aria-hidden="true">
+  <svg class="mesh-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+    <g stroke-width="1.5">
+      <polygon points="150,115 470,76 385,335"/>
+      <polygon points="865,162 1285,105 1092,368"/>
+      <polygon points="385,335 720,515 442,780"/>
+      <polygon points="720,515 1092,368 1292,742"/>
+      <line x1="120" y1="0" x2="120" y2="900" stroke-dasharray="4 8"/>
+      <line x1="1320" y1="0" x2="1320" y2="900" stroke-dasharray="4 8"/>
+      <circle cx="720" cy="430" r="190" stroke-dasharray="6 6"/>
+    </g>
+    <text x="164" y="102">CIPHERLY // OFFLINE AES-256 ENCRYPTION</text>
+  </svg>
+</div>
 
-<main>
-  <section class="phero">
-    <div class="hero-orbs"><span class="orb a"></span><span class="orb b"></span></div>
+<div class="glass-shell">
+  <header class="lc-header">
     <div class="wrap">
-      <div>
-        <div class="crumbs"><a href="/">Home</a> / <a href="/#products">Products</a> / <span style="color:var(--indigo)">Cipherly</span></div>
-        <span class="eyebrow" style="margin-top:14px">Android app · now on Google Play</span>
-        <h1>Your words,<br>for their eyes only.</h1>
-        <p class="lead">Cipherly encrypts, disguises and hides messages right on your phone — AES-256 under the hood, emoji ciphers and invisible ink on top. Everything runs offline; nothing leaves your device.</p>
-        <div class="phero-cta">
-          <a class="btn btn-primary btn-lg" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.cipherly" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>Get it on Google Play</a>
-          <a class="btn btn-ghost btn-lg" href="https://github.com/xniperbuilds/cipherly/releases/latest" target="_blank" rel="noopener">Download APK</a>
-        </div>
-        <p class="muted" style="margin-top:14px;font-size:.92rem">Free · Android · Open source · 100% offline · <a href="https://github.com/xniperbuilds/cipherly" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">GitHub</a> · <a href="/cipherly/privacy/" style="color:inherit;text-decoration:underline">Privacy policy</a></p>
-      </div>
-      <div class="pvisual">
-        <div class="big-emblem"><img src="/logos/cipherly.png" alt="Cipherly logo"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:40px">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2>Privacy you can hold</h2>
-        <p>Strong encryption wrapped in things that are actually fun to use — all on-device.</p>
-      </div>
-      <div class="feat-grid">
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
-          <h4>AES-256 lock</h4>
-          <p>Password-lock any text with AES-256-GCM. Only the right password opens it.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><path d="M4 4l16 16"/></svg></div>
-          <h4>Disguise &amp; hide</h4>
-          <p>Turn secrets into innocent emojis, or hide them in invisible ink no one can see.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-          <h4>Fingerprint vault</h4>
-          <p>Keep encrypted notes behind biometrics or a PIN — locked and out of sight.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg></div>
-          <h4>File locker</h4>
-          <p>Wrap whole files in an encrypted container you can store or share safely.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 21v.01M17 21h.01M21 17v.01"/></svg></div>
-          <h4>QR &amp; decode</h4>
-          <p>Generate and scan QR codes, Morse and binary — paste anything and it auto-decodes.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/><path d="M2 2l20 20"/></svg></div>
-          <h4>100% offline</h4>
-          <p>No accounts, no analytics, no network. Everything happens on your phone.</p>
-        </div>
-      </div>
-      <div class="chips reveal">
-        <span class="chip">Android</span><span class="chip">AES-256</span><span class="chip">Emoji cipher</span>
-        <span class="chip">Invisible ink</span><span class="chip">Fingerprint vault</span><span class="chip">File locker</span><span class="chip">Offline</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="cta-band">
-    <div class="wrap">
-      <div class="cta-inner reveal">
-        <h2>Get Cipherly on your phone</h2>
-        <p>Install it from Google Play in one tap, or take the APK. Free, open source, no account.</p>
-        <a class="btn btn-ondark btn-lg" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.cipherly" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>Get it on Google Play</a>
-        <a class="btn btn-ondark-ghost btn-lg" href="https://github.com/xniperbuilds/cipherly/releases/latest" target="_blank" rel="noopener">Download the APK</a>
-        <p class="muted" style="margin-top:16px;font-size:.85rem;opacity:.8">The Play listing carries an early access label while the app is still new — it installs and updates like any other app. The APK on GitHub is there if you would rather sideload it.</p>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-foot">
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <a class="brand" href="/">
-          <svg class="mark" viewBox="0 0 100 100" aria-hidden="true" style="color:#8B7BF7"><path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="72" r="6" fill="currentColor"/><circle cx="50" cy="76" r="6" fill="currentColor"/><circle cx="68" cy="72" r="6" fill="currentColor"/></svg>
+      <div class="lc-nav-bar">
+        <a class="brand-link" href="/">
+          <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+            <line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="32" cy="72" r="6" fill="currentColor"/>
+            <circle cx="50" cy="76" r="6" fill="currentColor"/>
+            <circle cx="68" cy="72" r="6" fill="currentColor"/>
+          </svg>
           <span><b>Xniper</b><span>Builds</span></span>
         </a>
-        <p>An independent studio building free web tools, browser games, Android apps and business desktop software.</p>
-      </div>
-      <div class="foot-cols">
-        <div class="foot-col">
-          <h5>Products</h5>
-          <a href="/xnipertools/">Xnipertools</a>
-          <a href="/xniperarcade/">XniperArcade</a>
-          <a href="/xniper-social-studio/">Xniper Social Studio</a>
-          <a href="/riplox/">Riplox</a>
-          <a href="/riplox-desktop/">Riplox Desktop</a>
-          <a href="/riplox-android/">Riplox for Android</a>
-          <a href="/riplox-tt/">Riplox TT</a>
-          <a href="/riplox-ig/">Riplox IG</a>
-          <a href="/cipherly/">Cipherly</a>
-          <a href="/jff/">JFF Stylish Name</a>
-          <a href="/jff-crosshair/">JFF Crosshair Pro</a>
-          <a href="/clutch/">Clutch</a>
-          <a href="/transport-ledger/">Transport Ledger</a>
-          <a href="/rent-ledger/">Rent Ledger</a>
-        </div>
-        <div class="foot-col">
-          <h5>Studio</h5>
+        <nav class="lc-links" aria-label="Primary navigation">
+          <a href="/#zone-software" aria-current="page">Software</a>
+          <a href="/#zone-tools">Tools</a>
+          <a href="/#zone-games">Games</a>
           <a href="/custom-software/">Custom Software</a>
           <a href="/open-source/">Open Source</a>
-          <a href="/#about">About</a>
+          <a href="/app-testing/">App Testing</a>
           <a href="/#contact">Contact</a>
-          <a href="/app-testing/">App testing</a>
-          <a href="/app-testing/#report">Report a bug</a>
-          <a href="/privacy/">Privacy</a>
-          <a href="/terms/">Terms</a>
-          <a href="https://github.com/xniperbuilds" target="_blank" rel="noopener">GitHub</a>
-        </div>
-        <div class="foot-col">
-          <h5>Live</h5>
-          <a href="https://xnipertools.com" target="_blank" rel="noopener">xnipertools.com</a>
-          <a href="https://xniperarcade.me" target="_blank" rel="noopener">xniperarcade.me</a>
+        </nav>
+        <div class="lc-header-right">
+          <div class="lc-theme-switcher" role="group" aria-label="Living Canvas theme">
+            <button type="button" class="lc-theme-btn" data-theme-pick="nebula" aria-pressed="true">Nebula</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="crystal" aria-pressed="false">Crystal</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="biolum" aria-pressed="false">Tide</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="dusk" aria-pressed="false">Dusk</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="alabaster" aria-pressed="false">Light</button>
+          </div>
+          <button type="button" class="lc-menu-btn" id="lc-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="lc-mobile-drawer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
         </div>
       </div>
     </div>
-    <div class="foot-bottom">
-      <span>© 2026 XniperBuilds. All rights reserved.</span>
-      <span><a href="/cipherly/privacy/" style="color:inherit">Privacy Policy</a></span>
-    </div>
-  </div>
-</footer>
+  </header>
 
-<script src="/main.js"></script>
+  <div class="lc-mobile-drawer" id="lc-mobile-drawer" hidden>
+    <a href="/#zone-software">Software</a>
+    <a href="/#zone-tools">Tools</a>
+    <a href="/#zone-games">Games</a>
+    <a href="/custom-software/">Custom Software</a>
+    <a href="/open-source/">Open Source</a>
+    <a href="/app-testing/">App Testing</a>
+    <a href="/#contact">Contact</a>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="glass-pane page-hero-card">
+          <div class="page-hero-grid">
+            <div>
+              <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="crumb-sep">/</span><a href="/#zone-software">Software</a><span class="crumb-sep">/</span><span class="crumb-cur">Cipherly</span></nav>
+              <span class="zone-tag zone-tag--sw num">ANDROID APP · LIVE ON GOOGLE PLAY</span>
+              <h1>Offline App to Encrypt Messages on Android</h1>
+              <p class="page-lead">Cipherly encrypts, disguises, and hides messages right on your phone before they enter any chat app — AES-256-GCM under the hood, emoji ciphers and invisible ink on top, plus a biometric vault and file locker. Free, no ads, 100% offline.</p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.cipherly" target="_blank" rel="noopener" data-magnetic data-field-btn>
+                  <span class="btn-inner">
+                    <span class="btn-lead-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>
+                    </span>
+                    <span class="btn-label">Get it on Google Play</span>
+                  </span>
+                </a>
+                <a class="btn btn-secondary" href="https://github.com/xniperbuilds/cipherly/releases/latest" target="_blank" rel="noopener" data-magnetic data-field-btn>
+                  <span class="btn-inner">
+                    <span class="btn-label">Download APK</span>
+                    <span class="btn-icon btn-icon--ext" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg>
+                    </span>
+                  </span>
+                </a>
+              </div>
+              <p class="hero-meta-row">Free · No ads · Android 8.0+ · <span data-product-version="cipherly">v1.1.0</span> · Open source (GPL-3.0) · <a href="https://github.com/xniperbuilds/cipherly" target="_blank" rel="noopener">GitHub</a> · <a href="/cipherly/privacy/">Privacy policy</a></p>
+            </div>
+            <div class="hero-emblem-stage">
+              <div class="hero-emblem-plate">
+                <img src="../logos/cipherly.png" alt="Cipherly Android app icon — offline AES-256 message encryption and vault" width="154" height="154" fetchpriority="high">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="glass-pane reading-pane reading-pane--wide">
+          <h2>What is Cipherly?</h2>
+          <div class="callout-glass">
+            <p><strong>Cipherly</strong> (listed on Google Play as <em>Cipherly: Encrypt &amp; Hide</em> by XniperBuilds) is a free, open-source (GPL-3.0), 100% offline Android encryption app for Android 8.0 and newer. It locks text with AES-256-GCM (PBKDF2, 150,000 iterations), disguises encrypted text as emojis, hides messages in invisible ink, protects notes in an Argon2id biometric vault, and wraps files inside encrypted <code>.cfl</code> containers. It has no ads, no accounts, no servers, and declares zero data collected or shared on Google Play.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Encryption tools built into Cipherly</h2>
+          <p>Real cryptography paired with everyday disguise tools — everything runs on-device.</p>
+        </div>
+        <div class="glass-pane feat-glass-grid">
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
+            <h3>AES-256-GCM Password Lock</h3>
+            <p>Lock any message with AES-256-GCM and PBKDF2 (150,000 iterations) so only the right password opens it.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><path d="M4 4l16 16"/></svg></div>
+            <h3>Emoji Cipher &amp; Invisible Ink</h3>
+            <p>Disguise AES-encrypted text across 4 emoji packs (Classic, Animals, Food, Party) or hide secrets inside ordinary sentences.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+            <h3>Biometric Private Vault</h3>
+            <p>Store private notes encrypted with Argon2id + AES-256 behind a master password, PIN, and fingerprint with 60-second auto-relock.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg></div>
+            <h3>File Locker (.cfl containers)</h3>
+            <p>Lock any file with Argon2id (64 MiB) + AES-256-GCM — even the original filename and file size stay hidden inside locked-xxxx.cfl.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><path d="M14 14h3v3M21 21v.01M17 21h.01M21 17v.01"/></svg></div>
+            <h3>QR, Morse, Binary &amp; Smart Decode</h3>
+            <p>Turn secrets into QR codes, scan from camera or gallery, or paste any coded string and let Smart Decode detect the format.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.55a11 11 0 0 1 14.08 0M1.42 9a16 16 0 0 1 21.16 0M8.53 16.11a6 6 0 0 1 6.95 0M12 20h.01"/><path d="M2 2l20 20"/></svg></div>
+            <h3>100% offline, zero ads</h3>
+            <p>Works in airplane mode with App Lock brute-force protection (5 wrong PINs → 30s wait) and encrypted-only history.</p>
+          </div>
+        </div>
+        <div class="glass-pane section-caliper">
+          <div class="caliper-rail num">
+            <span>Android 8.0+</span>
+            <span>Google Play</span>
+            <span>AES-256-GCM</span>
+            <span>Argon2id</span>
+            <span>No ads</span>
+            <span>Zero data</span>
+            <span>GPL-3.0</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>How to install and encrypt a message</h2>
+          <p>Four steps to lock text or files before they ever touch a chat app.</p>
+        </div>
+        <div class="glass-pane steps-glass-rail">
+          <div class="step-cell">
+            <span class="step-num num">01</span>
+            <h3>Install from Google Play</h3>
+            <p>Install Cipherly from Google Play in one tap for automatic updates, or sideload the open-source APK from GitHub (~7 MB).</p>
+          </div>
+          <div class="step-cell">
+            <span class="step-num num">02</span>
+            <h3>Pick your mode</h3>
+            <p>Choose Password Lock (AES-256-GCM), Disguise Mode (encrypted emojis), Invisible Ink, QR, Private Vault, or File Locker.</p>
+          </div>
+          <div class="step-cell">
+            <span class="step-num num">03</span>
+            <h3>Lock with a shared key</h3>
+            <p>Enter a password you and your recipient agree on. Everything encrypts instantly on your device with zero network calls.</p>
+          </div>
+          <div class="step-cell">
+            <span class="step-num num">04</span>
+            <h3>Share anywhere &amp; decode</h3>
+            <p>Paste the output into any messenger, email, or SMS. Your recipient opens it in Cipherly or in a browser via Xnipertools Encrypto.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>How Cipherly protects privacy &amp; Android permissions</h2>
+          <p>No servers, no cloud keys, and open-source code you can verify.</p>
+        </div>
+        <div class="glass-pane reading-pane reading-pane--wide">
+          <h3>Why encrypt the message itself?</h3>
+          <p>Even inside standard chat apps, messages can be forwarded, screenshotted, or read if someone picks up an unlocked phone. Cipherly protects the message before it ever leaves your keyboard — turning sensitive notes, passwords, or files into authenticated ciphertext that travels safely over SMS, email, or group chats. Anyone without Android can still decrypt and encrypt messages using the compatible <a href="https://xnipertools.com/encrypto/" target="_blank" rel="noopener">Encrypto web tool</a> on <a href="/xnipertools/">Xnipertools</a>.</p>
+          <h3>File Locker &amp; Vault hardening (v1.1.0)</h3>
+          <p>Cipherly v1.1.0 uses Argon2id (64 MiB memory-hard, 3 passes) and AES-256-GCM for both the Private Vault and CFL2 file containers. Original filenames live inside the encrypted payload, locked files save as <code>locked-xxxx.cfl</code> with size-bucket padding, temporary decrypted shares are wiped on launch, and history records only encrypted output — never plaintext.</p>
+          <h3>Privacy and Android permissions explained</h3>
+          <p>Cipherly's Google Play Data Safety listing declares <strong>No data collected</strong> and <strong>No data shared with third parties</strong>. There are no advertising SDKs, no crash trackers, and no analytics. Full policy details are on the <a href="/cipherly/privacy/">Cipherly privacy policy</a>.</p>
+          <ul>
+            <li><strong>Camera (optional)</strong> — requested only if you scan a QR code; frames are processed strictly on-device and never stored or transmitted.</li>
+            <li><strong>Biometric / Fingerprint (optional)</strong> — unlocks the app or Private Vault through Android's secure hardware; Cipherly never sees your biometric data.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section" id="faq">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="glass-pane faq-glass">
+          <details class="faq-item">
+            <summary>Does Cipherly work completely offline without internet?</summary>
+            <p>Yes. Every tool inside Cipherly — AES-256-GCM text encryption, emoji disguise, invisible ink, QR scanning, the Private Vault, and the File Locker — runs 100% on your Android phone, even in airplane mode. There are no servers, no cloud sync, and no accounts.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What encryption standard does Cipherly use?</summary>
+            <p>Text password locks use AES-256-GCM with PBKDF2 (150,000 iterations). The Private Vault and v1.1.0 File Locker (<code>.cfl</code> containers) use Argon2id key derivation (64 MiB memory-hard, 3 passes) paired with AES-256-GCM authenticated encryption.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can someone decrypt my Cipherly message without installing the Android app?</summary>
+            <p>Yes. Cipherly message encryption uses the same format as the free <a href="https://xnipertools.com/encrypto/" target="_blank" rel="noopener">Encrypto web tool</a> at xnipertools.com/encrypto/, so recipients on any phone or computer can decrypt and reply in a browser.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What happens if I forget my encryption password?</summary>
+            <p>Forgotten passwords cannot be recovered because Cipherly stores no keys on any server and has no backdoor. Keep critical passwords safely stored, such as inside your fingerprint-protected Private Vault.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How does the File Locker protect filenames and file sizes?</summary>
+            <p>The v1.1.0 CFL2 container encrypts the original filename inside the payload, writes outputs under a generic <code>locked-xxxx.cfl</code> name, binds the header as authenticated data, and applies size-bucket padding so inspecting the file does not reveal what is inside.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is Cipherly free, and does it show ads or collect data?</summary>
+            <p>Cipherly is completely free and open source under GPL-3.0, with zero ads, zero analytics, and zero trackers. Its Google Play Data Safety listing declares no data collected and no data shared with third parties.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What Android permissions does Cipherly request?</summary>
+            <p>Only two optional device permissions: Camera (only when you choose to scan a QR code, processed strictly on-device) and Biometric/Fingerprint (handled by Android's secure hardware to unlock the app or Vault).</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="glass-pane family-strip">
+          <div class="family-strip-head">
+            <span class="zone-tag zone-tag--sw num">MORE FROM XNIPERBUILDS</span>
+            <a class="link-action" href="/#zone-software"><span class="link-action-text">All Software</span></a>
+          </div>
+          <div class="family-strip-grid">
+            <a class="family-mini-link" href="/xnipertools/">
+              <strong>Xnipertools (Web)</strong>
+              <span>Home of Encrypto — the browser companion compatible with Cipherly messages.</span>
+              <span class="mini-go">View Xnipertools →</span>
+            </a>
+            <a class="family-mini-link" href="/riplox/">
+              <strong>Riplox Family</strong>
+              <span>Free open-source video downloaders for Android and Windows.</span>
+              <span class="mini-go">Explore Riplox →</span>
+            </a>
+            <a class="family-mini-link" href="/open-source/">
+              <strong>Open Source</strong>
+              <span>Inspect the GPL-3.0 source code for Cipherly and other XniperBuilds apps.</span>
+              <span class="mini-go">View GitHub repos →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="glass-pane cta-glass-band">
+          <h2>Get Cipherly on Google Play</h2>
+          <p>Install Cipherly from Google Play for automatic updates, or download the open-source APK from GitHub. Free, no ads, 100% offline.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.cipherly" target="_blank" rel="noopener" data-magnetic data-field-btn>
+              <span class="btn-inner">
+                <span class="btn-lead-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>
+                </span>
+                <span class="btn-label">Get it on Google Play</span>
+              </span>
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/xniperbuilds/cipherly/releases/latest" target="_blank" rel="noopener" data-magnetic data-field-btn>
+              <span class="btn-inner">
+                <span class="btn-label">Download APK</span>
+              </span>
+            </a>
+          </div>
+          <p class="cta-footnote">Published on Google Play by Xniper Builds with zero data collection declared. The GPL-3.0 source and release APK are also on GitHub.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lc-footer">
+    <div class="wrap">
+      <div class="glass-pane lc-foot-glass">
+        <div class="lc-foot-grid">
+          <div>
+            <a class="brand-link" href="/">
+              <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+                <path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+                <line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="32" cy="72" r="6" fill="currentColor"/>
+                <circle cx="50" cy="76" r="6" fill="currentColor"/>
+                <circle cx="68" cy="72" r="6" fill="currentColor"/>
+              </svg>
+              <span><b>Xniper</b><span>Builds</span></span>
+            </a>
+            <p class="foot-about-text">Independent studio building free web tools, instant browser games, Android apps, and offline desktop software.</p>
+          </div>
+          <div>
+            <h4>Software</h4>
+            <ul>
+              <li><a href="/brigata/">Brigata</a></li>
+              <li><a href="/riplox/">Riplox</a></li>
+              <li><a href="/riplox-desktop/">Riplox Desktop</a></li>
+              <li><a href="/riplox-android/">Riplox for Android</a></li>
+              <li><a href="/riplox-tt/">Riplox TT</a></li>
+              <li><a href="/riplox-ig/">Riplox IG</a></li>
+              <li><a href="/transport-ledger/">Transport Ledger</a></li>
+              <li><a href="/orvia/privacy/">Orvia</a></li>
+              <li><a href="/cipherly/">Cipherly</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Tools &amp; Games</h4>
+            <ul>
+              <li><a href="/xnipertools/">Xnipertools</a></li>
+              <!-- SWAP-SLOT:tools-secondary-product -->
+              <li><a href="/xniper-social-studio/">Xniper Social Studio</a></li>
+              <li><a href="/xniperarcade/">XniperArcade</a></li>
+              <li><a href="/clutch/">Clutch</a></li>
+              <li><a href="/jff/">JFF Stylish Name</a></li>
+              <li><a href="/jff-crosshair/">JFF Crosshair Pro</a></li>
+              <li><a href="https://xnipertools.com" target="_blank" rel="noopener">xnipertools.com ↗</a></li>
+              <li><a href="https://xniperarcade.me" target="_blank" rel="noopener">xniperarcade.me ↗</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Studio</h4>
+            <ul>
+              <li><a href="/custom-software/">Custom Software</a></li>
+              <li><a href="/open-source/">Open Source</a></li>
+              <li><a href="/app-testing/">App Testing</a></li>
+              <li><a href="/app-testing/#report">Report a bug</a></li>
+              <li><a href="/privacy/">Privacy</a></li>
+              <li><a href="/terms/">Terms</a></li>
+              <li><a href="https://github.com/xniperbuilds" target="_blank" rel="noopener">GitHub ↗</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="lc-foot-bottom">
+          <span>© 2026 XniperBuilds. All rights reserved.</span>
+          <span class="mono"><a href="/cipherly/privacy/">Privacy Policy</a></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script type="module" src="../js/canvas.js"></script>
+<script type="module" src="../js/site.js"></script>
 </body>
 </html>

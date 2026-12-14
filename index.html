@@ -7,309 +7,891 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-XG0JQC6P51');
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>XniperBuilds — We build tools, games & software people use</title>
+<title>XniperBuilds — We build tools, games &amp; software people use</title>
 <meta name="description" content="XniperBuilds is an independent studio building free web tools, browser games, Android apps and business desktop software. Home of Xnipertools, XniperArcade, Riplox, Cipherly, Transport Ledger and more.">
 <link rel="canonical" href="https://xniperbuilds.com/">
-<link rel="icon" href="/favicon/favicon.ico" sizes="any">
-<link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
-<link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
+<link rel="icon" href="favicon/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="favicon/favicon.svg">
+<link rel="apple-touch-icon" href="favicon/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#3E33A6">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://xniperbuilds.com/">
-<meta property="og:title" content="XniperBuilds — We build tools, games & software">
+<meta property="og:title" content="XniperBuilds — We build tools, games &amp; software">
 <meta property="og:description" content="An independent studio building free web tools, browser games, Android apps and business desktop software.">
 <meta property="og:image" content="/png/og-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="/png/og-1200x630.png">
+<script>
+(function(){try{var s=localStorage.getItem('xb-theme')||localStorage.getItem('xb-c5-theme'),v={nebula:1,crystal:1,biolum:1,dusk:1,alabaster:1};document.documentElement.dataset.theme=s&&v[s]?s:'nebula'}catch(e){document.documentElement.dataset.theme='nebula'}})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
-<style>
-.cs-strip{display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap;background:linear-gradient(135deg,#fff,#f1edfb);border:1px solid var(--line);border-radius:var(--radius);padding:34px 38px;box-shadow:var(--shadow-sm);transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
-.cs-strip:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#dcd5f7}
-.cs-strip h3{font-size:1.5rem;font-weight:700;margin-top:8px}
-.cs-strip p{color:var(--muted);margin-top:10px;max-width:560px}
-.cs-strip .btn{flex:none}
-@media(max-width:640px){.cs-strip{padding:28px 24px}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"XniperBuilds","url":"https://xniperbuilds.com/","description":"Independent studio building free web tools, browser games, Android apps and business desktop software.","brand":["Xnipertools","XniperArcade","Riplox","Riplox Desktop","Riplox TT","Riplox IG","Cipherly","JFF Stylish Name","JFF Crosshair Pro","Transport Ledger","Rent Ledger","Xniper Social Studio"],"sameAs":["https://github.com/xniperbuilds"]}
+{"@context":"https://schema.org","@type":"Organization","name":"XniperBuilds","url":"https://xniperbuilds.com/","description":"Independent studio building free web tools, browser games, Android apps and business desktop software.","brand":["Brigata","Xnipertools","XniperArcade","Riplox","Riplox Desktop","Riplox for Android","Riplox TT","Riplox IG","Cipherly","JFF Stylish Name","JFF Crosshair Pro","Clutch","Transport Ledger","Orvia","Xniper Social Studio"],"sameAs":["https://github.com/xniperbuilds"]}
 </script>
 </head>
-<body>
+<body data-canvas-mode="home">
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<header class="site-head">
-  <div class="wrap nav">
-    <a class="brand" href="/">
-      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="72" r="6" fill="currentColor"/><circle cx="50" cy="76" r="6" fill="currentColor"/><circle cx="68" cy="72" r="6" fill="currentColor"/></svg>
-      <span><b>Xniper</b><span>Builds</span></span>
-    </a>
-    <nav class="nav-links" id="nav">
-      <a href="#products">Products</a>
-      <a href="/custom-software/">Custom Software</a>
-      <a href="/open-source/">Open Source</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-      <a class="btn btn-primary nav-cta" href="#products">Explore</a>
-    </nav>
-    <button class="menu-btn" aria-label="Menu" aria-controls="nav">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-  </div>
-</header>
+<!-- ONE CONTINUOUS FULL-PAGE LIVING WEBGL2 FIELD (Reacts smoothly per zone on scroll) -->
+<div class="living-stage-fixed" id="living-stage" aria-hidden="true">
+  <canvas id="living-field-canvas"></canvas>
+  <img class="living-stage-fallback" id="living-field-fallback" src="assets/field-fallback.svg" alt="" width="1440" height="900" decoding="async">
+</div>
+<div class="glass-cursor-glow" id="glass-cursor-glow" aria-hidden="true"></div>
 
-<main>
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-orbs"><span class="orb a"></span><span class="orb b"></span><span class="orb c"></span></div>
+<!-- Hidden Source-Mesh & Zone Blueprint Overlay: Revealed ONLY along the decaying cursor trail -->
+<div class="mesh-reveal-layer" id="mesh-reveal-layer" aria-hidden="true">
+  <svg class="mesh-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+    <g stroke-width="1.5">
+      <polygon points="150,115 470,76 385,335"/>
+      <polygon points="470,76 865,162 385,335"/>
+      <polygon points="865,162 1285,105 1092,368"/>
+      <polygon points="385,335 865,162 720,515"/>
+      <polygon points="865,162 1092,368 720,515"/>
+      <polygon points="150,115 385,335 118,625"/>
+      <polygon points="385,335 720,515 442,780"/>
+      <polygon points="720,515 1092,368 1292,742"/>
+      <polygon points="720,515 1292,742 820,842"/>
+      <line x1="120" y1="0" x2="120" y2="900" stroke-dasharray="4 8"/>
+      <line x1="1320" y1="0" x2="1320" y2="900" stroke-dasharray="4 8"/>
+      <circle cx="720" cy="430" r="190" stroke-dasharray="6 6"/>
+      <circle cx="385" cy="335" r="88" stroke-dasharray="5 5"/>
+      <circle cx="1092" cy="368" r="108" stroke-dasharray="5 5"/>
+      <circle cx="385" cy="335" r="4.5"/>
+      <circle cx="720" cy="515" r="4.5"/>
+      <circle cx="865" cy="162" r="4.5"/>
+      <circle cx="1092" cy="368" r="4.5"/>
+    </g>
+    <text x="164" y="102">LIVING FIELD // CONTINUOUS WEBGL2 // 2,400 NODES</text>
+    <text x="876" y="148">ZONES // 01 SOFTWARE · 02 TOOLS · 03 GAMES</text>
+    <text x="454" y="808">CONTINUUM // WAVE -&gt; MATRIX -&gt; APERTURE -&gt; VORTEX -&gt; HORIZON</text>
+  </svg>
+</div>
+
+<div class="glass-shell">
+  <!-- FLOATING TRANSPARENT GLASS HEADER -->
+  <header class="lc-header">
     <div class="wrap">
-      <span class="eyebrow">Independent software studio</span>
-      <h1>We build <span class="grad">tools, games &amp; software</span> people actually use.</h1>
-      <p class="sub">XniperBuilds is the parent studio behind a growing family of products — free online tools, browser games, native apps, and business desktop software. One team, many builds.</p>
-      <div class="hero-cta">
-        <a class="btn btn-primary btn-lg" href="#products">Explore our products</a>
-        <a class="btn btn-ghost btn-lg" href="#contact">Get in touch</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- PRODUCTS -->
-  <section class="section" id="products">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Our products</span>
-        <h2>Twelve builds, one studio</h2>
-        <p>Each product stands on its own — free where it can be, polished everywhere it counts.</p>
-      </div>
-      <div class="grid">
-
-        <a class="card reveal" href="/xnipertools/">
-          <span class="badge">Web</span>
-          <div class="emblem e-tools"><img src="/logos/xnipertools.svg" alt="Xnipertools logo" width="60" height="60"></div>
-          <h3>Xnipertools</h3>
-          <div class="kicker">xnipertools.com</div>
-          <p>A free online toolbox — PDF, image, text and everyday utilities that run right in your browser. No sign-up, no cost.</p>
-          <span class="more">Learn more <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-
-        <a class="card reveal" href="/xniperarcade/">
-          <span class="badge">Games</span>
-          <div class="emblem e-arcade"><img src="/logos/xniperarcade.svg" alt="XniperArcade logo" width="60" height="60"></div>
-          <h3>XniperArcade</h3>
-          <div class="kicker">browser games</div>
-          <p>Fast, instant-play browser games with leaderboards — no downloads, no installs. Just open a link and play.</p>
-          <span class="more">Learn more <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-
-        <a class="card reveal" href="/riplox/">
-          <span class="badge">Windows &amp; Android</span>
-          <div class="emblem e-riplox"><img src="/logos/riplox.svg" alt="Riplox logo" width="60" height="60"></div>
-          <h3>Riplox</h3>
-          <div class="kicker">free video downloader</div>
-          <p>Free downloaders for PC and phone — a thousand-plus sites, up to 4K or MP3, no ads and no caps. Send a link from your phone and the PC downloads it, even when the PC is switched off.</p>
-          <span class="more">Learn more <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-
-        <a class="card reveal" href="/cipherly/">
-          <span class="badge">Android</span>
-          <div class="emblem"><img src="/logos/cipherly.png" alt="Cipherly logo" width="60" height="60"></div>
-          <h3>Cipherly</h3>
-          <div class="kicker">encryption app</div>
-          <p>Encrypt, disguise and hide messages on Android — AES-256, emoji cipher, invisible ink, a fingerprint vault and file locker. 100% offline.</p>
-          <span class="more">Learn more <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-
-        <a class="card reveal" href="/riplox-tt/">
-          <span class="badge">Android</span>
-          <div class="emblem"><img src="/logos/riplox-tt.png" alt="Riplox TT logo" width="60" height="60"></div>
-          <h3>Riplox TT</h3>
-          <div class="kicker">TikTok downloader</div>
-          <p>A clean, TikTok-only video downloader — no watermark, MP3 audio, no account needed. Paste a link or share from the app and it lands in your gallery.</p>
-          <span class="more">Learn more <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-
-        <a class="card reveal" href="/riplox-ig/">
-          <span class="badge">Android</span>
-          <div class="emblem"><img src="/logos/riplox-ig.png" alt="Riplox IG logo" width="60" height="60"></div>
-          <h3>Riplox IG</h3>
-          <div class="kicker">Instagram downloader</div>
-          <p>Save Instagram reels, video posts, carousels and stories straight to your gallery — or pull the audio as MP3. Paste a link or share from the app.</p>
-          <span class="more">Learn more <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-
-        <a class="card reveal" href="/jff/">
-          <span class="badge">Android</span>
-          <div class="emblem"><img src="/logos/jff.png" alt="JFF Stylish Name logo" width="60" height="60"></div>
-          <h3>JFF Stylish Name</h3>
-          <div class="kicker">stylish name generator</div>
-          <p>Craft stylish nicknames, fonts and symbols for your gaming profile — invisible names, guild tags and bios, copied in a tap.</p>
-          <span class="more">Learn more <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-
-        <a class="card reveal" href="/jff-crosshair/">
-          <span class="badge">Android</span>
-          <div class="emblem"><img src="/logos/jff-crosshair.png" alt="JFF Crosshair Pro logo" width="60" height="60"></div>
-          <h3>JFF Crosshair Pro</h3>
-          <div class="kicker">crosshair overlay &amp; aim trainer</div>
-          <p>A custom crosshair overlay for any mobile shooter — 160 styles or your own image, auto-start with your game, plus aim, reaction and tap-speed trainers with a ping checker.</p>
-          <span class="more">Learn more <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-
-        <a class="card reveal" href="/clutch/">
-          <span class="badge">Android</span>
-          <div class="emblem"><img src="/logos/clutch.png" alt="Clutch logo" width="60" height="60"></div>
-          <h3>Clutch</h3>
-          <div class="kicker">honest game booster</div>
-          <p>A non-root game optimizer for Free Fire — bandwidth firewall, thermal watch, focus mode and a real Network Doctor. No fake boosts, no ads, and it never touches your game.</p>
-          <span class="more">Learn more <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-
-        <a class="card reveal" href="/transport-ledger/">
-          <span class="badge">Desktop</span>
-          <div class="emblem"><img src="/logos/transport-ledger.png" alt="Transport Ledger logo" width="60" height="60"></div>
-          <h3>Transport Ledger</h3>
-          <div class="kicker">transport business software</div>
-          <p>Complete desktop software for transport businesses — trips, party khata, settlements, invoicing, workers and reports. Offline and licensed, with a live demo on request.</p>
-          <span class="more">Learn more <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-
-        <a class="card reveal" href="/rent-ledger/">
-          <span class="badge">Desktop</span>
-          <div class="emblem"><img src="/logos/rent-ledger.png" alt="Rent Ledger logo" width="60" height="60"></div>
-          <h3>Rent Ledger</h3>
-          <div class="kicker">rent-a-car software</div>
-          <p>A rent-a-car lease ledger for Windows — automatic monthly rent, collection rosters, partner colours, reminders and verified receipts. Live demo on request.</p>
-          <span class="more">Learn more <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-
-        <a class="card reveal" href="/xniper-social-studio/">
-          <span class="badge">Claude Code</span>
-          <div class="emblem"><img src="/logos/xniper-social-studio.svg" alt="Xniper Social Studio logo" width="60" height="60"></div>
-          <h3>Xniper Social Studio</h3>
-          <div class="kicker">social media design skill</div>
-          <p>A premium skill for Claude Code that turns a plain-text brief into post-ready carousels, stories, thumbnails and promo videos — exact-size PNG and MP4, checked by a release gate. $29 one-time.</p>
-          <span class="more">Learn more <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-        </a>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- CUSTOM SOFTWARE -->
-  <section class="section" style="padding-top:0">
-    <div class="wrap">
-      <a class="cs-strip reveal" href="/custom-software/">
-        <div>
-          <span class="eyebrow">Custom software</span>
-          <h3>Need software built just for your business?</h3>
-          <p>Ledgers, invoicing, dispatch and management tools — shaped to your exact workflow. You own it, it runs offline, and we support it directly.</p>
-        </div>
-        <span class="btn btn-primary btn-lg">Explore custom software</span>
-      </a>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="section about-bg" id="about">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">About XniperBuilds</span>
-        <h2>A small studio with a builder's habit</h2>
-        <p>We make things we'd want to use ourselves, then share them. From a browser tool that saves five minutes to a native app that replaces three — every build starts with a real problem.</p>
-      </div>
-      <div class="values">
-        <div class="value reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg></div>
-          <h4>Ship, then sharpen</h4>
-          <p>Get a working, useful build into people's hands — then refine it with real feedback, not guesses.</p>
-        </div>
-        <div class="value reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-          <h4>Respect the user</h4>
-          <p>No dark patterns, no clutter. Free where it can be, honest everywhere. Your data stays yours.</p>
-        </div>
-        <div class="value reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 16.5 7.1 18.2 8 12.7 4 8.8l5.5-.8L12 3z"/></svg></div>
-          <h4>Craft in the details</h4>
-          <p>Speed, polish and the little touches that make software feel good — not just work.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA / CONTACT -->
-  <section class="cta-band" id="contact">
-    <div class="wrap">
-      <div class="cta-inner reveal">
-        <h2>Have an idea, or want to work together?</h2>
-        <p>Partnerships, feedback, or just to say hi — we read every message.</p>
-        <a class="btn btn-ondark btn-lg" href="mailto:hello@xniperbuilds.com">hello@xniperbuilds.com</a>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-foot">
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <a class="brand" href="/">
-          <svg class="mark" viewBox="0 0 100 100" aria-hidden="true" style="color:#8B7BF7"><path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="72" r="6" fill="currentColor"/><circle cx="50" cy="76" r="6" fill="currentColor"/><circle cx="68" cy="72" r="6" fill="currentColor"/></svg>
+      <div class="lc-nav-bar">
+        <a class="brand-link" href="/">
+          <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+            <line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="32" cy="72" r="6" fill="currentColor"/>
+            <circle cx="50" cy="76" r="6" fill="currentColor"/>
+            <circle cx="68" cy="72" r="6" fill="currentColor"/>
+          </svg>
           <span><b>Xniper</b><span>Builds</span></span>
         </a>
-        <p>An independent studio building free web tools, browser games, Android apps and business desktop software.</p>
-      </div>
-      <div class="foot-cols">
-        <div class="foot-col">
-          <h5>Products</h5>
-          <a href="/xnipertools/">Xnipertools</a>
-          <a href="/xniperarcade/">XniperArcade</a>
-          <a href="/xniper-social-studio/">Xniper Social Studio</a>
-          <a href="/riplox/">Riplox</a>
-          <a href="/riplox-desktop/">Riplox Desktop</a>
-          <a href="/riplox-android/">Riplox for Android</a>
-          <a href="/riplox-tt/">Riplox TT</a>
-          <a href="/riplox-ig/">Riplox IG</a>
-          <a href="/cipherly/">Cipherly</a>
-          <a href="/jff/">JFF Stylish Name</a>
-          <a href="/jff-crosshair/">JFF Crosshair Pro</a>
-          <a href="/clutch/">Clutch</a>
-          <a href="/transport-ledger/">Transport Ledger</a>
-          <a href="/rent-ledger/">Rent Ledger</a>
-        </div>
-        <div class="foot-col">
-          <h5>Studio</h5>
+
+        <nav class="lc-links" aria-label="Primary navigation">
+          <a href="#zone-software">Software</a>
+          <a href="#zone-tools">Tools</a>
+          <a href="#zone-games">Games</a>
           <a href="/custom-software/">Custom Software</a>
           <a href="/open-source/">Open Source</a>
-          <a href="/#about">About</a>
-          <a href="/#contact">Contact</a>
-          <a href="/app-testing/">App testing</a>
-          <a href="/app-testing/#report">Report a bug</a>
-          <a href="/privacy/">Privacy</a>
-          <a href="/terms/">Terms</a>
-          <a href="https://github.com/xniperbuilds" target="_blank" rel="noopener">GitHub</a>
-        </div>
-        <div class="foot-col">
-          <h5>Live</h5>
-          <a href="https://xnipertools.com" target="_blank" rel="noopener">xnipertools.com</a>
-          <a href="https://xniperarcade.me" target="_blank" rel="noopener">xniperarcade.me</a>
+          <a href="/app-testing/">App Testing</a>
+          <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="lc-header-right">
+          <div class="lc-theme-switcher" role="group" aria-label="Living Canvas theme">
+            <button type="button" class="lc-theme-btn" data-theme-pick="nebula" aria-pressed="true">Nebula</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="crystal" aria-pressed="false">Crystal</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="biolum" aria-pressed="false">Tide</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="dusk" aria-pressed="false">Dusk</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="alabaster" aria-pressed="false">Light</button>
+          </div>
+          <button type="button" class="lc-menu-btn" id="lc-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="lc-mobile-drawer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
         </div>
       </div>
     </div>
-    <div class="foot-bottom">
-      <span>© 2026 XniperBuilds. All rights reserved.</span>
-      <span>Built by XniperBuilds.</span>
-    </div>
-  </div>
-</footer>
+  </header>
 
-<script src="/main.js"></script>
+  <div class="lc-mobile-drawer" id="lc-mobile-drawer" hidden>
+    <a href="#zone-software">Software</a>
+    <a href="#zone-tools">Tools</a>
+    <a href="/tools-lab/">Tools Lab (Coming soon)</a>
+    <a href="#zone-games">Games</a>
+    <a href="#blueprint-process">Idea → Launch</a>
+    <a href="/custom-software/">Custom Software</a>
+    <a href="/open-source/">Open Source</a>
+    <a href="/app-testing/">App Testing</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- WHISPER-LIGHT BORDERLESS HAIRLINE PHASE RAIL (No floating pill box) -->
+  <aside class="phase-hairline-rail" aria-label="Scroll chapter navigation">
+    <button type="button" class="phase-tick-btn" data-phase="0" aria-label="Jump to Hero Wave" aria-current="true">
+      <span class="phase-tick-num num">01</span>
+      <span class="phase-tick-line" aria-hidden="true"></span>
+    </button>
+    <button type="button" class="phase-tick-btn" data-phase="1" aria-label="Jump to Zone 01 Software" aria-current="false">
+      <span class="phase-tick-num num">02</span>
+      <span class="phase-tick-line" aria-hidden="true"></span>
+    </button>
+    <button type="button" class="phase-tick-btn" data-phase="2" aria-label="Jump to Zone 02 Tools" aria-current="false">
+      <span class="phase-tick-num num">03</span>
+      <span class="phase-tick-line" aria-hidden="true"></span>
+    </button>
+    <button type="button" class="phase-tick-btn" data-phase="3" aria-label="Jump to Zone 03 Games" aria-current="false">
+      <span class="phase-tick-num num">04</span>
+      <span class="phase-tick-line" aria-hidden="true"></span>
+    </button>
+    <button type="button" class="phase-tick-btn" data-phase="4" aria-label="Jump to Blueprint and Studio" aria-current="false">
+      <span class="phase-tick-num num">05</span>
+      <span class="phase-tick-line" aria-hidden="true"></span>
+    </button>
+  </aside>
+
+  <main id="main">
+    <!-- CHAPTER 01: CALM OPEN HERO OVER UNOBSTRUCTED LIVING ANIMATION -->
+    <section class="hero-stage" id="genesis" data-zone-index="0">
+      <div class="wrap hero-frame">
+        <!-- Open breathing window so the living WebGL wave & meteorites lead the frame -->
+        <div class="hero-sky-window" aria-hidden="true"></div>
+
+        <!-- Calm, open, borderless lower composition (Zero side box) -->
+        <div class="hero-compose">
+          <div class="hero-title-col">
+            <div class="hero-kicker">
+              <span class="kicker-rule" aria-hidden="true"></span>
+              <span class="num">Independent Studio · <span data-build-count="kicker">Active Builds</span></span>
+            </div>
+            <h1 class="hero-headline">Tools, games &amp; software<br>built to <em>stay open.</em></h1>
+          </div>
+
+          <div class="hero-brief-col">
+            <p class="hero-lead">Parent studio behind free web utilities, instant browser games, offline Android apps, and licensed Windows software.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#zone-software" data-magnetic data-field-btn>
+                <span class="btn-inner">
+                  <span class="btn-label" data-build-count="cta">Explore all builds</span>
+                  <span class="btn-icon btn-icon--down" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+                  </span>
+                </span>
+              </a>
+              <a class="btn btn-secondary" href="/custom-software/" data-magnetic data-field-btn>
+                <span class="btn-inner">
+                  <span class="btn-label">Custom software</span>
+                  <span class="btn-icon btn-icon--right" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </span>
+                </span>
+              </a>
+              <a class="btn btn-ghost" href="/tools-lab/" data-magnetic data-field-btn>
+                <span class="btn-inner">
+                  <span class="btn-dot-tools" aria-hidden="true"></span>
+                  <span class="btn-label">100+ tools · Coming soon</span>
+                  <span class="btn-icon btn-icon--right" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Integrated Hairline Field Strip (Part of the canvas, zero floating box) -->
+        <div class="field-horizon-bar">
+          <div class="field-readout num">
+            <span class="field-indicator" aria-hidden="true"></span>
+            <span class="field-tag">FIELD</span>
+            <span class="field-slash" aria-hidden="true">/</span>
+            <strong id="live-phase-label">01 · WAVE — HERO</strong>
+          </div>
+
+          <div class="field-shape-strip" role="group" aria-label="Shape the living background field">
+            <button type="button" class="morph-btn" data-morph="0" aria-pressed="true">Wave</button>
+            <button type="button" class="morph-btn" data-morph="1" aria-pressed="false">Matrix</button>
+            <button type="button" class="morph-btn" data-morph="2" aria-pressed="false">Aperture</button>
+            <button type="button" class="morph-btn" data-morph="3" aria-pressed="false">Vortex</button>
+            <button type="button" class="morph-btn" data-morph="4" aria-pressed="false">Horizon</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ZONE 01: SOFTWARE (Matrix Formation · Families in Frosted Glass) -->
+    <section class="zone-section zone-software" id="zone-software" data-zone-index="1">
+      <div class="wrap">
+        <div class="zone-header">
+          <div class="zone-header-left">
+            <span class="zone-tag zone-tag--sw num">ZONE 01 · SOFTWARE</span>
+            <h2>Native desktop &amp; mobile builds</h2>
+          </div>
+          <p class="zone-summary">Offline-first business software, open-source downloaders, and encrypted Android apps — grouped by family.</p>
+        </div>
+
+        <!-- FAMILY 01: RIPLOX ECOSYSTEM (5-node horizontal glass bus) -->
+        <div class="family-block">
+          <div class="family-head">
+            <div>
+              <span class="family-code num">FAMILY 01 // MEDIA TRANSFER</span>
+              <h3>The Riplox ecosystem</h3>
+            </div>
+            <div class="family-head-right">
+              <span class="family-note">1,000+ sites · up to 8K or MP3 · phone-to-PC queue · GPL-3.0</span>
+              <a class="link-action link-action--display" href="/riplox/">
+                <span class="link-action-text">Overview</span>
+                <svg class="link-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="glass-pane family-bus-5">
+            <article class="bus-cell glass-cell-hover" data-product-build="riplox-desktop">
+              <div class="bus-cell-top">
+                <span class="bus-emblem"><img src="logos/riplox-desktop.png" alt="Riplox Desktop logo" width="28" height="28" loading="lazy" decoding="async"></span>
+                <span class="cell-tag num" data-product-tag="riplox-desktop">WIN · v1.8.0</span>
+              </div>
+              <h4>Riplox Desktop</h4>
+              <p>Free yt-dlp GUI for Windows — up to 8K, MP3, playlists, and phone-to-PC queue even when PC is off.</p>
+              <a class="link-action num" href="/riplox-desktop/">
+                <span class="link-action-text">/riplox-desktop/</span>
+                <svg class="link-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </article>
+
+            <article class="bus-cell glass-cell-hover" data-product-build="riplox-android">
+              <div class="bus-cell-top">
+                <span class="bus-emblem"><img src="logos/riplox.svg" alt="Riplox Android logo" width="28" height="28" loading="lazy" decoding="async"></span>
+                <span class="cell-tag num" data-product-tag="riplox-android">AND · v1.1.1</span>
+              </div>
+              <h4>Riplox Android</h4>
+              <p>Share from any app across 1,000+ sites, save up to 4K or MP3 with cover art, zero ads.</p>
+              <a class="link-action num" href="/riplox-android/">
+                <span class="link-action-text">/riplox-android/</span>
+                <svg class="link-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </article>
+
+            <article class="bus-cell glass-cell-hover" data-product-build="riplox-tt">
+              <div class="bus-cell-top">
+                <span class="bus-emblem"><img src="logos/riplox-tt.png" alt="Riplox TT logo" width="28" height="28" loading="lazy" decoding="async"></span>
+                <span class="cell-tag cell-tag--open num" data-product-tag="riplox-tt">PLAY · v1.3.1</span>
+              </div>
+              <h4>Riplox TT</h4>
+              <p>TikTok-only downloader without watermarks or redirect chains — straight to gallery or MP3.</p>
+              <a class="link-action num" href="/riplox-tt/">
+                <span class="link-action-text">/riplox-tt/</span>
+                <svg class="link-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </article>
+
+            <article class="bus-cell glass-cell-hover" data-product-build="riplox-ig">
+              <div class="bus-cell-top">
+                <span class="bus-emblem"><img src="logos/riplox-ig.png" alt="Riplox IG logo" width="28" height="28" loading="lazy" decoding="async"></span>
+                <span class="cell-tag cell-tag--open num" data-product-tag="riplox-ig">PLAY · LIVE</span>
+              </div>
+              <h4>Riplox IG</h4>
+              <p>Instagram reels, stories, carousels, and audio saved cleanly straight to your gallery.</p>
+              <a class="link-action num" href="/riplox-ig/">
+                <span class="link-action-text">/riplox-ig/</span>
+                <svg class="link-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </article>
+
+            <article class="bus-cell glass-cell-hover" data-product-build="riplox-extension">
+              <div class="bus-cell-top">
+                <span class="bus-emblem bus-emblem--icon" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5"/><path d="M5 20h14"/></svg>
+                </span>
+                <span class="cell-tag num">CHROME / EDGE</span>
+              </div>
+              <h4>Browser Extension</h4>
+              <p>Optional one-click browser button to right-click any video link and send straight to Riplox.</p>
+              <a class="link-action link-action--external num" href="https://chromewebstore.google.com/detail/riplox-%E2%80%94-send-to-your-dow/hacbllnggmnnajhobdgcklhdmaoddnnh" target="_blank" rel="noopener">
+                <span class="link-action-text">Chrome Web Store</span>
+                <svg class="link-arrow link-arrow--ext" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+            </article>
+          </div>
+        </div>
+
+        <!-- FAMILY 02: BUSINESS SOFTWARE (Dedicated single-product flagship glass stage) -->
+        <div class="family-block">
+          <div class="family-head">
+            <div>
+              <span class="family-code num">FAMILY 02 // BUSINESS SOFTWARE</span>
+              <h3>Offline business software</h3>
+            </div>
+            <div class="family-head-right">
+              <span class="family-note">Windows Desktop · Offline Licensed · Live demo on request</span>
+            </div>
+          </div>
+
+          <article class="glass-pane glass-pane--interactive ledger-flagship-pane" data-product-build="transport-ledger" data-tilt>
+            <div class="ledger-flagship-main">
+              <div class="glass-emblem glass-emblem--lg">
+                <img src="logos/transport-ledger.png" alt="Transport Ledger logo" width="42" height="42" loading="lazy" decoding="async">
+              </div>
+              <div class="ledger-flagship-copy">
+                <div class="ledger-flagship-title-row">
+                  <h4>Transport Ledger</h4>
+                  <span class="cell-tag num">WIN · OFFLINE LICENSED</span>
+                </div>
+                <p>Trip ledger, party khata, settlements, rate sheets, invoicing, workers payroll, and PDF/Excel reports.</p>
+                <div class="ledger-spec-strip num">
+                  <span>Trips &amp; Rate Sheets</span>
+                  <span>Party Khata</span>
+                  <span>Settlements &amp; Payroll</span>
+                  <span>PDF / Excel Backups</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="ledger-flagship-actions">
+              <a class="btn btn-secondary" href="/transport-ledger/" data-magnetic data-field-btn>
+                <span class="btn-inner">
+                  <span class="btn-label">Explore Transport Ledger</span>
+                  <span class="btn-icon btn-icon--right" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </span>
+                </span>
+              </a>
+              <a class="link-action link-action--display" href="#contact">
+                <span class="link-action-text">Request a demo</span>
+                <svg class="link-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <!-- FAMILY 03: BRIGATA COMMAND DECK + STANDALONE NATIVE APPS (Asymmetric 56/44) -->
+        <div class="family-block">
+          <div class="family-head">
+            <div>
+              <span class="family-code num">FAMILY 03 // COMMAND &amp; LOCAL DESKTOP</span>
+              <h3>Brigata, Cipherly &amp; Orvia</h3>
+            </div>
+            <div class="family-head-right">
+              <span class="family-note">Local-first architecture · Encrypted by default</span>
+            </div>
+          </div>
+
+          <div class="sw-asymmetric-pair">
+            <article class="glass-pane glass-pane--interactive brigata-pane" data-product-build="brigata" data-tilt>
+              <div class="pane-top-row">
+                <div class="glass-emblem glass-emblem--lg">
+                  <img src="logos/brigata.png" alt="Brigata logo" width="42" height="42" loading="lazy" decoding="async">
+                </div>
+                <span class="cell-tag num" data-product-tag="brigata">WIN + ANDROID · EARLY ACCESS</span>
+              </div>
+              <div>
+                <h4>Brigata</h4>
+                <p>Command your crew. One deck for every coding agent on your PC. Plan-first gates, isolated copies, voice typing, and E2EE phone companion.</p>
+              </div>
+              <div class="pane-foot-split">
+                <span class="spec-inline num">Windows Deck (~6.8 MB) · E2EE Phone Companion</span>
+                <a class="btn btn-secondary btn--compact" href="/brigata/" data-magnetic data-field-btn>
+                  <span class="btn-inner">
+                    <span class="btn-label">Explore Brigata</span>
+                    <span class="btn-icon btn-icon--right" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </span>
+                  </span>
+                </a>
+              </div>
+            </article>
+
+            <div class="glass-pane native-stack-plate">
+              <article class="native-row glass-cell-hover" data-product-build="cipherly">
+                <div class="glass-emblem">
+                  <img src="logos/cipherly.png" alt="Cipherly logo" width="36" height="36" loading="lazy" decoding="async">
+                </div>
+                <div class="native-row-body">
+                  <div class="native-row-head">
+                    <h4>Cipherly</h4>
+                    <span class="cell-tag cell-tag--open num" data-product-tag="cipherly">PLAY · v1.1.0 · FREE</span>
+                  </div>
+                  <p>Offline AES-256 encryption, emoji cipher, invisible ink, QR sharing, fingerprint vault, and file locker.</p>
+                </div>
+                <a class="link-action num" href="/cipherly/">
+                  <span class="link-action-text">Open</span>
+                  <svg class="link-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </article>
+
+              <article class="native-row glass-cell-hover" data-product-build="orvia">
+                <div class="glass-emblem">
+                  <span class="glass-emblem-mono" aria-hidden="true">Or</span>
+                </div>
+                <div class="native-row-body">
+                  <div class="native-row-head">
+                    <h4>Orvia</h4>
+                    <span class="cell-tag num">WINDOWS · LOCAL-FIRST</span>
+                  </div>
+                  <p>Windows social media manager — drafts, schedules, inbox, and DPAPI-encrypted logins kept on your PC.</p>
+                </div>
+                <a class="link-action num" href="/orvia/privacy/">
+                  <span class="link-action-text">Privacy</span>
+                  <svg class="link-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ZONE 02: TOOLS (Aperture Formation · Optical Caliper Glass Feel) -->
+    <section class="zone-section zone-tools" id="zone-tools" data-zone-index="2">
+      <div class="wrap">
+        <div class="zone-header">
+          <div class="zone-header-left">
+            <span class="zone-tag zone-tag--tools num">ZONE 02 · TOOLS</span>
+            <h2>Browser &amp; creator utilities</h2>
+          </div>
+          <p class="zone-summary">Focused everyday instruments that open instantly, run cleanly, and never hide simple jobs behind sign-up walls.</p>
+        </div>
+
+        <div class="tools-aperture-grid">
+          <article class="glass-pane glass-pane--interactive tool-lens-pane tool-lens-pane--primary" data-product-build="xnipertools" data-tilt>
+            <div class="pane-top-row">
+              <div class="glass-emblem glass-emblem--lg">
+                <img src="logos/xnipertools.svg" alt="Xnipertools logo" width="44" height="44" loading="lazy" decoding="async">
+              </div>
+              <span class="cell-tag cell-tag--tools num">FAMILY 04 // FREE WEB · XNIPERTOOLS.COM</span>
+            </div>
+
+            <div class="lens-body">
+              <h3>Xnipertools</h3>
+              <p>A growing online toolbox — PDF, image, text, and everyday utilities running directly inside your browser with zero clutter.</p>
+            </div>
+
+            <div class="caliper-rail num">
+              <span>PDF Utilities</span>
+              <span>Image Tools</span>
+              <span>Text &amp; Format</span>
+              <span>Zero Sign-Up</span>
+            </div>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="/xnipertools/" data-magnetic data-field-btn>
+                <span class="btn-inner">
+                  <span class="btn-label">About Xnipertools</span>
+                  <span class="btn-icon btn-icon--right" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </span>
+                </span>
+              </a>
+              <a class="btn btn-secondary" href="https://xnipertools.com" target="_blank" rel="noopener" data-magnetic data-field-btn>
+                <span class="btn-inner">
+                  <span class="btn-label">Open live site</span>
+                  <span class="btn-icon btn-icon--ext" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                  </span>
+                </span>
+              </a>
+            </div>
+          </article>
+
+          <!-- SWAP-SLOT:BEGIN id="tools-secondary-product"
+               Self-contained product block (uses generic .tool-lens-pane tokens; zero product-specific CSS/JS).
+               To swap after the product audit: replace this <article> block and the matching SWAP-SLOT <li> in the footer. -->
+          <article class="glass-pane glass-pane--interactive tool-lens-pane" id="slot-tools-secondary" data-swap-slot="tools-secondary-product" data-product-build="xniper-social-studio" data-tilt>
+            <div class="pane-top-row">
+              <div class="glass-emblem glass-emblem--lg">
+                <img src="logos/xniper-social-studio.svg" alt="Xniper Social Studio logo" width="44" height="44" loading="lazy" decoding="async">
+              </div>
+              <span class="cell-tag cell-tag--tools num" data-product-tag="xniper-social-studio">v1.30.0 · $29 ONE-TIME</span>
+            </div>
+
+            <div class="lens-body">
+              <h3>Xniper Social Studio</h3>
+              <p>Turn a plain-text brief into post-ready carousels, stories, thumbnails, and promo videos — exact-size PNG and MP4.</p>
+            </div>
+
+            <div class="caliper-rail num">
+              <span>Exact PNG &amp; MP4</span>
+              <span>Release Gate Verified</span>
+            </div>
+
+            <div>
+              <a class="btn btn-secondary btn--compact" href="/xniper-social-studio/" data-magnetic data-field-btn>
+                <span class="btn-inner">
+                  <span class="btn-label">Explore Social Studio</span>
+                  <span class="btn-icon btn-icon--right" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </span>
+                </span>
+              </a>
+            </div>
+          </article>
+          <!-- SWAP-SLOT:END id="tools-secondary-product" -->
+        </div>
+
+        <article class="glass-pane glass-pane--interactive tools-lab-band" data-tilt>
+          <div class="tools-lab-band-main">
+            <div class="glass-emblem glass-emblem--lg tools-lab-emblem" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" stroke-dasharray="3 3"/><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg>
+            </div>
+            <div class="tools-lab-band-copy">
+              <div class="tools-lab-band-head">
+                <h3>Tools Lab — 100+ new tools on the way</h3>
+                <span class="cell-tag cell-tag--tools num">COMING SOON</span>
+              </div>
+              <p>A major new wave of free web tools and browser extensions for students, creators, and builders — shipping into the Xnipertools ecosystem.</p>
+            </div>
+          </div>
+
+          <div class="tools-lab-band-actions">
+            <a class="btn btn-secondary" href="/tools-lab/" data-magnetic data-field-btn>
+              <span class="btn-inner">
+                <span class="btn-label">Preview Tools Lab</span>
+                <span class="btn-icon btn-icon--right" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ZONE 03: GAMES (Vortex Formation · Kinetic Arcade & JFF Family) -->
+    <section class="zone-section zone-games" id="zone-games" data-zone-index="3">
+      <div class="wrap">
+        <div class="zone-header">
+          <div class="zone-header-left">
+            <span class="zone-tag zone-tag--games num">ZONE 03 · GAMES</span>
+            <h2>Instant browser play &amp; mobile gear</h2>
+          </div>
+          <p class="zone-summary">Pick-up-and-play web arcade experiences with leaderboards, alongside honest mobile shooter companions.</p>
+        </div>
+
+        <!-- FAMILY 05: XNIPERARCADE FLAGSHIP STAGE -->
+        <article class="glass-pane glass-pane--interactive arcade-stage-pane" data-product-build="xniperarcade" data-tilt>
+          <div class="arcade-stage-main">
+            <div class="glass-emblem glass-emblem--lg">
+              <img src="logos/xniperarcade.svg" alt="XniperArcade logo" width="46" height="46" loading="lazy" decoding="async">
+            </div>
+            <div>
+              <span class="family-code family-code--games num">FAMILY 05 // INSTANT BROWSER ARCADE · XNIPERARCADE.ME</span>
+              <h3>XniperArcade</h3>
+              <p>Fast, instant-play browser games with leaderboards — no downloads, no installs. Open a link on phone or PC and jump in.</p>
+            </div>
+          </div>
+          <div class="hero-actions arcade-stage-actions">
+            <a class="btn btn-primary" href="/xniperarcade/" data-magnetic data-field-btn>
+              <span class="btn-inner">
+                <span class="btn-label">Explore XniperArcade</span>
+                <span class="btn-icon btn-icon--right" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </span>
+            </a>
+            <a class="btn btn-secondary" href="https://xniperarcade.me" target="_blank" rel="noopener" data-magnetic data-field-btn>
+              <span class="btn-inner">
+                <span class="btn-label">Play now</span>
+                <span class="btn-icon btn-icon--ext" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M9 7h8v8"/></svg>
+                </span>
+              </span>
+            </a>
+          </div>
+        </article>
+
+        <!-- FAMILY 06: JFF FAMILY + CLUTCH -->
+        <div class="games-family-grid">
+          <div class="glass-pane jff-family-plate">
+            <div class="jff-family-bar">
+              <span class="family-code family-code--games num">FAMILY 06 // JFF MOBILE SHOOTER FAMILY</span>
+              <span class="cell-tag cell-tag--test num" data-product-tag="jff-family">ANDROID · PLAY CLOSED TEST</span>
+            </div>
+
+            <div class="jff-twin-cols">
+              <article class="jff-cell glass-cell-hover" data-product-build="jff-crosshair">
+                <div class="jff-cell-top">
+                  <img src="logos/jff-crosshair.png" alt="JFF Crosshair Pro logo" width="44" height="44" loading="lazy" decoding="async">
+                  <h4>JFF Crosshair Pro</h4>
+                </div>
+                <p>Custom crosshair overlay — 160 styles or custom image, auto-start with game, plus aim and ping trainers.</p>
+                <a class="link-action num" href="/jff-crosshair/">
+                  <span class="link-action-text">/jff-crosshair/</span>
+                  <svg class="link-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </article>
+
+              <article class="jff-cell glass-cell-hover" data-product-build="jff">
+                <div class="jff-cell-top">
+                  <img src="logos/jff.png" alt="JFF Stylish Name logo" width="44" height="44" loading="lazy" decoding="async">
+                  <h4>JFF Stylish Name</h4>
+                </div>
+                <p>Stylish nicknames, fonts, symbols, invisible names, guild tags, and bios — copied in a single tap.</p>
+                <a class="link-action num" href="/jff/">
+                  <span class="link-action-text">/jff/</span>
+                  <svg class="link-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </a>
+              </article>
+            </div>
+          </div>
+
+          <article class="glass-pane glass-pane--interactive clutch-pane" data-product-build="clutch" data-tilt>
+            <div class="pane-top-row">
+              <img class="clutch-icon" src="logos/clutch.png" alt="Clutch logo" width="46" height="46" loading="lazy" decoding="async">
+              <span class="cell-tag cell-tag--games num" data-product-tag="clutch">ANDROID · COMING SOON</span>
+            </div>
+            <div>
+              <h4>Clutch</h4>
+              <p>Honest game optimizer for Free Fire — bandwidth firewall, thermal watch, focus mode, and real Network Doctor.</p>
+            </div>
+            <div>
+              <a class="btn btn-secondary btn--compact" href="/clutch/" data-magnetic data-field-btn>
+                <span class="btn-inner">
+                  <span class="btn-label">Open Clutch</span>
+                  <span class="btn-icon btn-icon--right" aria-hidden="true">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </span>
+                </span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTER 05: IDEA -> LAUNCH BLUEPRINT & STUDIO HORIZON -->
+    <section class="zone-section zone-blueprint" id="blueprint-process" data-zone-index="4">
+      <div class="wrap">
+        <div class="zone-header">
+          <div class="zone-header-left">
+            <span class="zone-tag num">STUDIO PROCESS · IDEA → LAUNCH</span>
+            <h2>Idea → Launch blueprint</h2>
+          </div>
+          <p class="zone-summary">Every build travels the same four-station workshop route. Select any station to inspect how it works.</p>
+        </div>
+
+        <div class="glass-pane bp-glass-module">
+          <div class="bp-rail" role="group" aria-label="Workshop process stations">
+            <button type="button" class="bp-step-btn" data-stage="idea" aria-pressed="true">
+              <span class="bp-step-num num">01</span>
+              <span class="bp-step-name">Idea</span>
+              <span class="bp-step-brief">Start from a real daily problem, not a trend.</span>
+            </button>
+            <button type="button" class="bp-step-btn" data-stage="build" aria-pressed="false">
+              <span class="bp-step-num num">02</span>
+              <span class="bp-step-name">Build</span>
+              <span class="bp-step-brief">Lean native code, local-first data, open repos.</span>
+            </button>
+            <button type="button" class="bp-step-btn" data-stage="test" aria-pressed="false">
+              <span class="bp-step-num num">03</span>
+              <span class="bp-step-name">Test</span>
+              <span class="bp-step-brief">14 days on real phones before public launch.</span>
+            </button>
+            <button type="button" class="bp-step-btn" data-stage="launch" aria-pressed="false">
+              <span class="bp-step-num num">04</span>
+              <span class="bp-step-name">Launch</span>
+              <span class="bp-step-brief">Ship cleanly, publish checksums, keep sharpening.</span>
+            </button>
+          </div>
+
+          <div class="bp-detail-stage" aria-live="polite">
+            <div class="bp-detail-copy">
+              <h3 id="bp-detail-title">01 · Scope the real bottleneck</h3>
+              <p id="bp-detail-desc">Every product starts from an everyday snag — paper ledgers, paywalled downloads, or ad-heavy web tools.</p>
+            </div>
+            <div class="bp-detail-specs num" id="bp-detail-specs">
+              <span>DELIVERABLE: Workflow spec + brand system</span>
+              <span>DISCIPLINE: Offline-first where possible</span>
+              <span>SCOPE: Zero bloat, zero dark patterns</span>
+            </div>
+            <div class="bp-detail-action">
+              <a class="btn btn-primary" id="bp-detail-cta" href="/custom-software/" data-magnetic data-field-btn>
+                <span class="btn-inner">
+                  <span class="btn-label">Commission custom software</span>
+                  <span class="btn-icon btn-icon--right" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                  </span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- STUDIO OPERATIONS HAIRLINE BAND (Zero repetitive loose boxes) -->
+        <div class="glass-pane studio-rail-3" id="studio">
+          <article class="studio-col glass-cell-hover">
+            <div>
+              <span class="family-code num">FROM $1,999 · OFFLINE OWNED</span>
+              <h3>Custom software</h3>
+              <p>Ledgers, invoicing, dispatch, and management tools shaped to your workflow. Offline and owned outright.</p>
+            </div>
+            <a class="link-action num" href="/custom-software/">
+              <span class="link-action-text">Get a free quote</span>
+              <svg class="link-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="studio-col glass-cell-hover">
+            <div>
+              <span class="family-code num">GITHUB.COM/XNIPERBUILDS</span>
+              <h3>Open source</h3>
+              <p>Riplox, Cipherly, RipClips, and open utilities — public repositories you can inspect, verify, and build on.</p>
+            </div>
+            <a class="link-action num" href="/open-source/">
+              <span class="link-action-text">Explore repos</span>
+              <svg class="link-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+
+          <article class="studio-col glass-cell-hover">
+            <div>
+              <span class="family-code num">14-DAY TESTER PROGRAMME</span>
+              <h3>App testing</h3>
+              <p>Test Android apps for 14 days before Play Store launch and unlock every paid app we ship for free.</p>
+              <div class="test-mini-line num" data-testing-summary="mini">Live on Play: Riplox TT · Riplox IG · Cipherly | Closed test: JFF · Crosshair</div>
+            </div>
+            <a class="link-action num" href="/app-testing/">
+              <span class="link-action-text">Apply to test</span>
+              <svg class="link-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+        </div>
+
+        <div class="glass-pane glass-pane--interactive contact-glass-band" id="contact">
+          <div class="contact-copy-col">
+            <span class="family-code num">DIRECT CHANNEL · CONTACT</span>
+            <h2>Have an idea, or want to build together?</h2>
+            <p>Custom software inquiries, partnerships, feedback, or bug reports — every message is read directly.</p>
+            <div class="contact-address-bar">
+              <span class="contact-address-label num">DIRECT</span>
+              <code class="contact-address-value num" id="contact-email-text">hello@xniperbuilds.com</code>
+              <button type="button" class="copy-email-btn" id="copy-email-btn" data-copy-email="hello@xniperbuilds.com" data-field-btn aria-label="Copy hello@xniperbuilds.com to clipboard">
+                <span class="copy-icon-wrap" aria-hidden="true">
+                  <svg class="icon-copy" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <svg class="icon-check" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                </span>
+                <span class="copy-label num">Copy</span>
+              </button>
+              <span class="sr-only" id="copy-email-status" aria-live="polite"></span>
+            </div>
+          </div>
+
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:hello@xniperbuilds.com" data-magnetic data-field-btn>
+              <span class="btn-inner">
+                <span class="btn-lead-icon" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+                </span>
+                <span class="btn-label">Email us</span>
+                <span class="btn-icon btn-icon--right" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </span>
+            </a>
+
+            <a class="btn btn-secondary" href="/custom-software/" data-magnetic data-field-btn>
+              <span class="btn-inner">
+                <span class="btn-label">Start a project</span>
+                <span class="btn-icon btn-icon--right" aria-hidden="true">
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </span>
+            </a>
+
+            <a class="btn btn-ghost" href="/app-testing/#report" data-magnetic data-field-btn>
+              <span class="btn-inner">
+                <span class="btn-lead-icon" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 2 1.88 1.88M14.12 3.88 16 2M9 7.13v-1a3 3 0 1 1 6 0v1"/><path d="M12 20c-3.3 0-6-2.7-6-6v-3a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v3c0 3.3-2.7 6-6 6Z"/><path d="M12 20v-9M6.53 9C4.6 8.8 3 7.1 3 5M6 13H2M3 21c0-2.1 1.7-3.9 3.8-4M20.97 5c0 2.1-1.6 3.8-3.5 4M22 13h-4M17.2 17c2.1.1 3.8 1.9 3.8 4"/></svg>
+                </span>
+                <span class="btn-label">Report a bug</span>
+                <span class="btn-icon btn-icon--right" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lc-footer">
+    <div class="wrap">
+      <div class="glass-pane lc-foot-glass">
+        <div class="lc-foot-grid">
+          <div>
+            <a class="brand-link" href="/">
+              <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+                <path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+                <line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="32" cy="72" r="6" fill="currentColor"/>
+                <circle cx="50" cy="76" r="6" fill="currentColor"/>
+                <circle cx="68" cy="72" r="6" fill="currentColor"/>
+              </svg>
+              <span><b>Xniper</b><span>Builds</span></span>
+            </a>
+            <p class="foot-about-text">Independent studio building free web tools, instant browser games, Android apps, and offline desktop software.</p>
+          </div>
+
+          <div>
+            <h4>Software</h4>
+            <ul>
+              <li><a href="/brigata/">Brigata</a></li>
+              <li><a href="/riplox/">Riplox</a></li>
+              <li><a href="/riplox-desktop/">Riplox Desktop</a></li>
+              <li><a href="/riplox-android/">Riplox for Android</a></li>
+              <li><a href="/riplox-tt/">Riplox TT</a></li>
+              <li><a href="/riplox-ig/">Riplox IG</a></li>
+              <li><a href="/transport-ledger/">Transport Ledger</a></li>
+              <li><a href="/orvia/privacy/">Orvia</a></li>
+              <li><a href="/cipherly/">Cipherly</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Tools &amp; Games</h4>
+            <ul>
+              <li><a href="/xnipertools/">Xnipertools</a></li>
+              <li><a href="/tools-lab/">Tools Lab (Coming soon)</a></li>
+              <!-- SWAP-SLOT:tools-secondary-product -->
+              <li><a href="/xniper-social-studio/">Xniper Social Studio</a></li>
+              <li><a href="/xniperarcade/">XniperArcade</a></li>
+              <li><a href="/clutch/">Clutch</a></li>
+              <li><a href="/jff/">JFF Stylish Name</a></li>
+              <li><a href="/jff-crosshair/">JFF Crosshair Pro</a></li>
+              <li><a href="https://xnipertools.com" target="_blank" rel="noopener">xnipertools.com ↗</a></li>
+              <li><a href="https://xniperarcade.me" target="_blank" rel="noopener">xniperarcade.me ↗</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h4>Studio</h4>
+            <ul>
+              <li><a href="/custom-software/">Custom Software</a></li>
+              <li><a href="/open-source/">Open Source</a></li>
+              <li><a href="/app-testing/">App Testing</a></li>
+              <li><a href="/app-testing/#report">Report a bug</a></li>
+              <li><a href="/privacy/">Privacy</a></li>
+              <li><a href="/terms/">Terms</a></li>
+              <li><a href="https://github.com/xniperbuilds" target="_blank" rel="noopener">GitHub ↗</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="lc-foot-bottom">
+          <span>© 2026 XniperBuilds. All rights reserved.</span>
+          <span class="mono">Built by XniperBuilds.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script type="module" src="js/canvas.js"></script>
+<script type="module" src="js/site.js"></script>
 </body>
 </html>

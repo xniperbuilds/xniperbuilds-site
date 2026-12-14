@@ -7,7 +7,6 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-XG0JQC6P51');
 </script>
 <meta charset="UTF-8">
@@ -15,9 +14,9 @@
 <title>Apply for Android app testing — tester programme | XniperBuilds</title>
 <meta name="description" content="Test XniperBuilds Android apps before they reach Google Play. Install, keep it 14 days, tell us what breaks — and get free access to every paid app we release. Apply with your Play Store email.">
 <link rel="canonical" href="https://xniperbuilds.com/app-testing/">
-<link rel="icon" href="/favicon/favicon.ico" sizes="any">
-<link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
-<link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
+<link rel="icon" href="../favicon/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon/favicon.svg">
+<link rel="apple-touch-icon" href="../favicon/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#3E33A6">
 <meta property="og:type" content="website">
@@ -27,10 +26,13 @@
 <meta property="og:image" content="/png/og-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="/png/og-1200x630.png">
+<script>
+(function(){try{var s=localStorage.getItem('xb-theme')||localStorage.getItem('xb-c5-theme'),v={nebula:1,crystal:1,biolum:1,dusk:1,alabaster:1};document.documentElement.dataset.theme=s&&v[s]?s:'nebula'}catch(e){document.documentElement.dataset.theme='nebula'}})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Does testing cost anything?","acceptedAnswer":{"@type":"Answer","text":"No. Nothing to pay, no subscription, no card. The apps you test are free, and so is the programme."}},
@@ -41,511 +43,683 @@
 {"@type":"Question","name":"Can I leave the programme?","acceptedAnswer":{"@type":"Answer","text":"Yes, any time. Uninstall the app and reply once to say you are out. There is no lock-in and nothing to cancel."}},
 {"@type":"Question","name":"Will a test build damage my phone?","acceptedAnswer":{"@type":"Answer","text":"No. Test builds install from Google Play like any other app, in their own sandbox, and uninstall the same way. They are the same builds we run on our own phones."}}]}
 </script>
-<style>
-  /* page-scoped: apply form + steps */
-  .apply-wrap{max-width:620px;margin:0 auto}
-  .apply-card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:32px 30px 26px;box-shadow:var(--shadow)}
-  .apply-card label{display:block;font-family:var(--font-head);font-weight:600;font-size:.85rem;margin:18px 0 6px;color:var(--ink-2)}
-  .apply-card label .opt{font-weight:500;color:var(--muted)}
-  .apply-card input[type=text],.apply-card input[type=email],.apply-card input[type=tel],.apply-card textarea{
-    width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;font-size:.95rem;
-    background:var(--paper);color:var(--ink);outline:none;transition:border .15s;box-sizing:border-box}
-  .apply-card input:focus,.apply-card textarea:focus{border-color:var(--bright)}
-  .apply-card textarea{min-height:92px;resize:vertical}
-  .hint{font-size:.82rem;color:var(--muted);margin-top:6px}
-  .agree{display:flex;gap:11px;align-items:flex-start;margin-top:22px;
-    background:var(--violet-soft);border:1px solid #e3ddfb;border-radius:14px;padding:14px 16px}
-  .agree input{margin-top:3px;width:18px;height:18px;flex:none;accent-color:var(--indigo)}
-  .agree span{font-size:.9rem;color:var(--ink-2);line-height:1.5}
-  .ap-send{margin-top:20px;width:100%;justify-content:center}
-  .ap-msg{margin-top:12px;font-size:.92rem;min-height:20px;text-align:center}
-  .ap-msg.ok{color:#1a7f37}.ap-msg.err{color:#c62828}
-  .ap-alt{text-align:center;color:var(--muted);font-size:.85rem;margin-top:12px}
-  .ap-alt a{color:var(--indigo);font-weight:600}
-  .privacy-note{max-width:620px;margin:16px auto 0;text-align:center;font-size:.85rem;color:var(--muted)}
-  .steps{display:grid;gap:16px;max-width:760px;margin:0 auto}
-  .step{display:flex;gap:18px;align-items:flex-start;background:#fff;border:1px solid var(--line);
-    border-radius:var(--radius-sm);padding:20px 22px;box-shadow:var(--shadow-sm)}
-  .step .n{flex:none;width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
-    font-family:var(--font-head);font-weight:700;font-size:16px;color:#fff;
-    background:linear-gradient(135deg,var(--bright),var(--indigo) 60%,var(--deep));
-    box-shadow:0 8px 18px -10px rgba(62,51,166,.8)}
-  .step h4{font-size:1.02rem;font-weight:600;margin-bottom:4px}
-  .step p{color:var(--muted);font-size:.95rem}
-  .now-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:900px;margin:0 auto}
-  .now-card{display:flex;gap:18px;align-items:flex-start;
-    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow-sm);
-    transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
-  .now-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#dcd5f7}
-  .now-card img{width:62px;height:62px;border-radius:16px;flex:none}
-  .now-card h4{font-size:1.02rem;font-weight:600;margin-bottom:5px}
-  .now-card p{color:var(--muted);font-size:.9rem;line-height:1.5}
-  .now-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:12px}
-  .now-open{display:inline-flex;align-items:center;gap:6px;
-    font-family:var(--font-head);font-weight:600;font-size:.85rem;color:var(--indigo)}
-  .now-open:hover{text-decoration:underline}
-  .now-open.sec{color:var(--muted);font-weight:500}
-  .now-open svg{width:14px;height:14px}
-  .badge-live{display:inline-block;margin-bottom:7px;
-    font-family:var(--font-head);font-size:10.5px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;
-    color:var(--indigo);background:var(--violet-soft);border:1px solid #e3ddfb;border-radius:999px;padding:3px 10px}
-  .badge-live.open{color:#1a7f37;background:#e8f6ec;border-color:#cfe9d6}
-  .seg{display:flex;flex-wrap:wrap;gap:10px;margin-top:8px}
-  .seg .pill{display:inline-flex;align-items:center;gap:9px;cursor:pointer;
-    font-family:var(--font-head);font-weight:600;font-size:.9rem;color:var(--ink-2);
-    border:1px solid var(--line);border-radius:12px;padding:11px 16px;background:var(--paper);
-    transition:border-color .15s,background .15s,color .15s}
-  .seg .pill input{width:16px;height:16px;accent-color:var(--indigo);margin:0}
-  .seg .pill:has(input:checked){border-color:var(--bright);background:var(--violet-soft);color:var(--indigo)}
-  .apply-card select{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 14px;
-    font:inherit;font-size:.95rem;background:var(--paper);color:var(--ink);outline:none}
-  .apply-card select:focus{border-color:var(--bright)}
-  @media(max-width:900px){
-    /* the emblem is decoration - let the headline lead on a phone */
-    .phero .pvisual{display:none}
-  }
-  @media(max-width:640px){
-    .apply-card{padding:26px 20px 22px}
-    .now-grid{grid-template-columns:1fr}
-    .now-card{gap:14px}
-    .step{padding:18px}
-  }
-</style>
 </head>
-<body>
+<body data-canvas-mode="inner">
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<header class="site-head">
-  <div class="wrap nav">
-    <a class="brand" href="/">
-      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="72" r="6" fill="currentColor"/><circle cx="50" cy="76" r="6" fill="currentColor"/><circle cx="68" cy="72" r="6" fill="currentColor"/></svg>
-      <span><b>Xniper</b><span>Builds</span></span>
-    </a>
-    <nav class="nav-links" id="nav">
-      <a href="/#products">Products</a>
-      <a href="/#about">About</a>
-      <a href="/#contact">Contact</a>
-      <a class="btn btn-primary nav-cta" href="#apply">Apply to test</a>
-    </nav>
-    <button class="menu-btn" aria-label="Menu" aria-controls="nav">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-  </div>
-</header>
+<div class="living-stage-fixed" id="living-stage" aria-hidden="true">
+  <canvas id="living-field-canvas"></canvas>
+  <img class="living-stage-fallback" id="living-field-fallback" src="../assets/field-fallback.svg" alt="" width="1440" height="900" decoding="async">
+</div>
+<div class="glass-cursor-glow" id="glass-cursor-glow" aria-hidden="true"></div>
+<div class="mesh-reveal-layer" id="mesh-reveal-layer" aria-hidden="true">
+  <svg class="mesh-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+    <g stroke-width="1.5">
+      <polygon points="150,115 470,76 385,335"/>
+      <polygon points="865,162 1285,105 1092,368"/>
+      <polygon points="385,335 720,515 442,780"/>
+      <polygon points="720,515 1092,368 1292,742"/>
+      <line x1="120" y1="0" x2="120" y2="900" stroke-dasharray="4 8"/>
+      <line x1="1320" y1="0" x2="1320" y2="900" stroke-dasharray="4 8"/>
+      <circle cx="720" cy="430" r="190" stroke-dasharray="6 6"/>
+    </g>
+    <text x="164" y="102">XNIPERBUILDS // 14-DAY ANDROID TESTER PROGRAMME</text>
+  </svg>
+</div>
 
-<main>
-  <section class="phero">
-    <div class="hero-orbs"><span class="orb a"></span><span class="orb b"></span></div>
+<div class="glass-shell">
+  <header class="lc-header">
     <div class="wrap">
-      <div>
-        <div class="crumbs"><a href="/">Home</a> / <span style="color:var(--indigo)">App testing</span></div>
-        <span class="eyebrow" style="margin-top:14px">Tester programme · Android</span>
-        <h1>Test our apps before<br>anyone else can.</h1>
-        <p class="lead">Every Android app we build goes through a closed test on real phones before it reaches Google Play. Testers install it, keep it for 14 days and tell us what breaks — and in return get free access to every paid app we release.</p>
-        <div class="phero-cta">
-          <a class="btn btn-primary btn-lg" href="#apply">Apply to test</a>
-          <a class="btn btn-ghost btn-lg" href="#how">How it works</a>
-        </div>
-        <p class="muted" style="margin-top:14px;font-size:.92rem">Free · Android 8.0+ · Needs a Google Play (Gmail) account · Already using an app? <a href="#report" style="color:var(--indigo);font-weight:600">Report a bug</a></p>
-      </div>
-      <div class="pvisual">
-        <div class="big-emblem">
-          <svg viewBox="0 0 100 100" aria-hidden="true" style="width:100%;height:100%;color:var(--indigo)"><path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="72" r="6" fill="currentColor"/><circle cx="50" cy="76" r="6" fill="currentColor"/><circle cx="68" cy="72" r="6" fill="currentColor"/></svg>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:40px">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2>What testers get</h2>
-        <p>You are doing us a favour, so the deal is meant to be worth your while.</p>
-      </div>
-      <div class="feat-grid">
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9"/><path d="M2 7h20v5H2z"/><path d="M12 21V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></div>
-          <h4>Free access to paid apps</h4>
-          <p>Anything we later charge for is free on your account — not a trial, not a discount.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h8l-1 8 10-12h-8l1-8z"/></svg></div>
-          <h4>Every build first</h4>
-          <p>New features land on your phone weeks before the public Play listing sees them.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
-          <h4>Your feedback ships</h4>
-          <p>One tester message has changed a release more than once. Small list, real weight.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg></div>
-          <h4>Nothing to pay</h4>
-          <p>No fee, no subscription, no card, no ads pushed at you for taking part.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
-          <h4>Real apps, not surveys</h4>
-          <p>Downloaders, gaming tools and utilities people use every day — installed from Google Play.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg></div>
-          <h4>Leave whenever</h4>
-          <p>Uninstall and you are out. No lock-in, no account to close, no follow-up mail.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="how" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2>How it works</h2>
-        <p>Four steps, and only the third one asks anything of you.</p>
-      </div>
-      <div class="steps">
-        <div class="step reveal"><div class="n">1</div><div><h4>Send us your Play Store email</h4><p>Use the form below — it has to be the Google account signed into the Play Store on the phone you will test on.</p></div></div>
-        <div class="step reveal"><div class="n">2</div><div><h4>Accept the invite</h4><p>We add you to the tester list and send back a private join link. One tap, then install from Google Play like any other app.</p></div></div>
-        <div class="step reveal"><div class="n">3</div><div><h4>Keep it for 14 days</h4><p>Google needs 12 testers running the app for 14 continuous days before it can go public. Uninstalling early can reset that clock for everyone, so leave it on the phone.</p></div></div>
-        <div class="step reveal"><div class="n">4</div><div><h4>Tell us what broke</h4><p>A screenshot or a single line is plenty. If nothing goes wrong, you do not have to send anything at all.</p></div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2>In testing right now</h2>
-        <p>Six apps are on test right now. Tap one to open it on Google Play.</p>
-      </div>
-      <div class="now-grid">
-        <div class="now-card reveal">
-          <img src="/logos/riplox-tt.png" alt="Riplox TT logo">
-          <div>
-            <span class="badge-live open">Open test</span>
-            <h4>Riplox TT</h4>
-            <p>Save any TikTok without the watermark, or pull its audio as MP3. Anyone can install this one — no invite needed.</p>
-            <div class="now-links">
-            <a class="now-open" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.riploxtt" target="_blank" rel="noopener">Install from Google Play
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></svg>
-            </a>
-            </div>
-          </div>
-        </div>
-        <div class="now-card reveal">
-          <img src="/logos/cipherly.png" alt="Cipherly logo">
-          <div>
-            <span class="badge-live open">Open test</span>
-            <h4>Cipherly</h4>
-            <p>Lock a message behind a password and send it anywhere — only someone with the key can read it back. Anyone can install this one, no invite needed.</p>
-            <div class="now-links">
-            <a class="now-open" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.cipherly" target="_blank" rel="noopener">Install from Google Play
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></svg>
-            </a>
-            </div>
-          </div>
-        </div>
-        <div class="now-card reveal">
-          <img src="/logos/riplox-ig.png" alt="Riplox IG logo">
-          <div>
-            <span class="badge-live open">On Google Play</span>
-            <h4>Riplox IG</h4>
-            <p>Share a reel, story or carousel from Instagram and it saves itself to your gallery. Out of testing and live for everyone, no invite needed.</p>
-            <div class="now-links">
-            <a class="now-open" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.riploxig" target="_blank" rel="noopener">Install from Google Play
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></svg>
-            </a>
-            </div>
-          </div>
-        </div>
-        <div class="now-card reveal">
-          <img src="/logos/jff-crosshair.png" alt="JFF Crosshair Pro logo">
-          <div>
-            <span class="badge-live">Closed test</span>
-            <h4>JFF Crosshair Pro</h4>
-            <p>A crosshair overlay that sits on top of your game, with sizes, colours and profiles you can switch mid-match.</p>
-            <div class="now-links">
-            <a class="now-open" href="https://play.google.com/apps/testing/com.xniperbuilds.jffcrosshair" target="_blank" rel="noopener">Join the test
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></svg>
-            </a>
-            <a class="now-open sec" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.jffcrosshair" target="_blank" rel="noopener">Play listing</a>
-            </div>
-          </div>
-        </div>
-        <div class="now-card reveal">
-          <img src="/logos/jff.png" alt="JFF Stylish Name logo">
-          <div>
-            <span class="badge-live">Closed test</span>
-            <h4>JFF Stylish Name</h4>
-            <p>Turn your gamer name into stylish fonts and symbols, then copy it straight into the game.</p>
-            <div class="now-links">
-            <a class="now-open" href="https://play.google.com/apps/testing/com.xniperbuilds.jff" target="_blank" rel="noopener">Join the test
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></svg>
-            </a>
-            <a class="now-open sec" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.jff" target="_blank" rel="noopener">Play listing</a>
-            </div>
-          </div>
-        </div>
-        <div class="now-card reveal">
-          <img src="/logos/costrova.png" alt="Costrova logo">
-          <div>
-            <span class="badge-live">Closed test</span>
-            <h4>Costrova</h4>
-            <p>Keep track of what each project costs — bills, payments, budgets and who you owe — and share clean PDF statements. Testers get Pro free.</p>
-            <div class="now-links">
-            <a class="now-open" href="https://play.google.com/apps/testing/com.xniperbuilds.costrova" target="_blank" rel="noopener">Join the test
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M9 7h8v8"/></svg>
-            </a>
-            <a class="now-open sec" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.costrova" target="_blank" rel="noopener">Play listing</a>
-            </div>
-          </div>
-        </div>
-      </div>
-      <p class="privacy-note">Riplox IG is live on Google Play, and Riplox TT and Cipherly are open tests — install those straight away. The other three are closed tests: "Join the test" only works once your email is on the list, so send the form below first, then join and install.</p>
-    </div>
-  </section>
-
-  <section class="section" id="apply" style="background:#fff;border-top:1px solid var(--line)">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2>Apply for Android app testing</h2>
-        <p>Fill this in and we will send your join link. Usually the same day.</p>
-      </div>
-      <div class="apply-wrap reveal">
-        <div class="apply-card">
-          <label for="ap-name">Your name</label>
-          <input id="ap-name" type="text" autocomplete="name" placeholder="What should we call you?">
-
-          <label for="ap-email">Google Play email (Gmail)</label>
-          <input id="ap-email" type="email" autocomplete="email" placeholder="you@gmail.com">
-          <p class="hint">Must be the account signed into the Play Store on your phone — a different address cannot open the tester link.</p>
-
-          <label for="ap-contact">WhatsApp or Telegram <span class="opt">— optional</span></label>
-          <input id="ap-contact" type="tel" autocomplete="tel" placeholder="+92 300 0000000">
-          <p class="hint">Only so we can reach you faster than email if a build needs a quick check.</p>
-
-          <label for="ap-device">Phone and Android version <span class="opt">— optional</span></label>
-          <input id="ap-device" type="text" placeholder="e.g. Samsung A15, Android 14">
-
-          <label for="ap-notes">Anything you want to test, or tell us <span class="opt">— optional</span></label>
-          <textarea id="ap-notes" placeholder="Which app you are most interested in, or what you would like us to build."></textarea>
-
-          <label class="agree" for="ap-agree">
-            <input type="checkbox" id="ap-agree">
-            <span>I can install the app and keep it on my phone for 14 days.</span>
-          </label>
-
-          <input type="checkbox" id="ap-bot" style="display:none" tabindex="-1" autocomplete="off">
-          <button class="btn btn-primary ap-send" onclick="apSend()">Send my application</button>
-          <div class="ap-msg" id="ap-msg"></div>
-          <p class="ap-alt">Prefer email? <a href="mailto:hello@xniperbuilds.com?subject=Android%20tester%20application">hello@xniperbuilds.com</a></p>
-        </div>
-        <p class="privacy-note">Your email is used for one thing: adding you to the Google Play tester list and sending the join link. It is not sold, not shared and not added to any mailing list — ask us and we will remove it.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2>Questions testers ask</h2>
-      </div>
-      <div class="faq reveal">
-        <details>
-          <summary>Does testing cost anything?</summary>
-          <p>No. Nothing to pay, no subscription, no card. The apps you test are free, and so is the programme.</p>
-        </details>
-        <details>
-          <summary>Why do you need my Gmail address?</summary>
-          <p>Google Play closed testing works by email. Your address goes on the tester list for the app, which is what makes the private install link work on your phone. It has to be the exact Google account signed into the Play Store on the device you will test on.</p>
-        </details>
-        <details>
-          <summary>What does "free access to paid apps" mean?</summary>
-          <p>When we release an app or a pro unlock that other people pay for, testers get it at no cost on the Google account they test with. It stays free for that account — it is not a trial and not a discount code.</p>
-        </details>
-        <details>
-          <summary>Why 14 days?</summary>
-          <p>Google requires an app to run a closed test with at least 12 testers for 14 continuous days before it can be published to everyone. If people uninstall early the clock can reset, which is why we ask you to leave it on the phone for the two weeks.</p>
-        </details>
-        <details>
-          <summary>Do I have to write reports?</summary>
-          <p>No. A screenshot or a one-line message when something looks wrong is plenty. If nothing breaks, you do not have to send anything at all.</p>
-        </details>
-        <details>
-          <summary>Can I leave the programme?</summary>
-          <p>Yes, any time. Uninstall the app and reply once to say you are out. There is no lock-in and nothing to cancel.</p>
-        </details>
-        <details>
-          <summary>Will a test build damage my phone?</summary>
-          <p>No. Test builds install from Google Play like any other app, run in their own sandbox and uninstall the same way. They are the same builds we run on our own phones.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="report" style="background:#fff;border-top:1px solid var(--line)">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2>Found a bug? Want a feature?</h2>
-        <p>Tester or not — if one of our apps misbehaves, or you want it to do something it doesn't, tell us here.</p>
-      </div>
-      <div class="apply-wrap reveal">
-        <div class="apply-card">
-          <label>What is this?</label>
-          <div class="seg">
-            <label class="pill"><input type="radio" name="rp-kind" value="Bug" checked>Bug or error</label>
-            <label class="pill"><input type="radio" name="rp-kind" value="Feature request">New feature</label>
-            <label class="pill"><input type="radio" name="rp-kind" value="Improvement">Improvement</label>
-          </div>
-
-          <label for="rp-app">Which app? <span class="opt">&mdash; the ones in testing right now</span></label>
-          <select id="rp-app">
-            <option>Riplox TT</option>
-            <option>Riplox IG</option>
-            <option>JFF Crosshair Pro</option>
-            <option>JFF Stylish Name</option>
-            <option>Cipherly</option>
-            <option>Costrova</option>
-            <option>Something else</option>
-          </select>
-
-          <label for="rp-details">Tell us what happened</label>
-          <textarea id="rp-details" placeholder="For a bug: what you did, what you expected, what happened instead. For a feature: what you want it to do."></textarea>
-
-          <label for="rp-device">Phone and Android version <span class="opt">&mdash; optional</span></label>
-          <input id="rp-device" type="text" placeholder="e.g. Samsung A15, Android 14">
-
-          <label for="rp-email">Your email <span class="opt">&mdash; optional</span></label>
-          <input id="rp-email" type="email" autocomplete="email" placeholder="Only if you want a reply">
-
-          <input type="checkbox" id="rp-bot" style="display:none" tabindex="-1" autocomplete="off">
-          <button class="btn btn-primary ap-send" onclick="rpSend()">Send report</button>
-          <div class="ap-msg" id="rp-msg"></div>
-          <p class="ap-alt">Prefer email? <a href="mailto:hello@xniperbuilds.com?subject=App%20bug%20report">hello@xniperbuilds.com</a></p>
-        </div>
-        <p class="privacy-note">Reports go straight to us. Nothing is published, and an email address is only used to reply to you about this report.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="cta-band">
-    <div class="wrap">
-      <div class="cta-inner reveal">
-        <h2>Two minutes now, free apps later</h2>
-        <p>Send your Play Store email and you are on the list for every app we test from here on.</p>
-        <a class="btn btn-ondark btn-lg" href="#apply">Apply to test</a>
-        <a class="btn btn-ondark-ghost btn-lg" href="/#products">See what we build</a>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-foot">
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <a class="brand" href="/">
-          <svg class="mark" viewBox="0 0 100 100" aria-hidden="true" style="color:#8B7BF7"><path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="72" r="6" fill="currentColor"/><circle cx="50" cy="76" r="6" fill="currentColor"/><circle cx="68" cy="72" r="6" fill="currentColor"/></svg>
+      <div class="lc-nav-bar">
+        <a class="brand-link" href="/">
+          <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+            <line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="32" cy="72" r="6" fill="currentColor"/>
+            <circle cx="50" cy="76" r="6" fill="currentColor"/>
+            <circle cx="68" cy="72" r="6" fill="currentColor"/>
+          </svg>
           <span><b>Xniper</b><span>Builds</span></span>
         </a>
-        <p>An independent studio building free web tools, browser games, Android apps and business desktop software.</p>
-      </div>
-      <div class="foot-cols">
-        <div class="foot-col">
-          <h5>Products</h5>
-          <a href="/xnipertools/">Xnipertools</a>
-          <a href="/xniperarcade/">XniperArcade</a>
-          <a href="/xniper-social-studio/">Xniper Social Studio</a>
-          <a href="/riplox/">Riplox</a>
-          <a href="/riplox-desktop/">Riplox Desktop</a>
-          <a href="/riplox-android/">Riplox for Android</a>
-          <a href="/riplox-tt/">Riplox TT</a>
-          <a href="/riplox-ig/">Riplox IG</a>
-          <a href="/cipherly/">Cipherly</a>
-          <a href="/jff/">JFF Stylish Name</a>
-          <a href="/jff-crosshair/">JFF Crosshair Pro</a>
-          <a href="/clutch/">Clutch</a>
-          <a href="/transport-ledger/">Transport Ledger</a>
-          <a href="/rent-ledger/">Rent Ledger</a>
-        </div>
-        <div class="foot-col">
-          <h5>Studio</h5>
+        <nav class="lc-links" aria-label="Primary navigation">
+          <a href="/#zone-software">Software</a>
+          <a href="/#zone-tools">Tools</a>
+          <a href="/#zone-games">Games</a>
           <a href="/custom-software/">Custom Software</a>
           <a href="/open-source/">Open Source</a>
-          <a href="/#about">About</a>
+          <a href="/app-testing/" aria-current="page">App Testing</a>
           <a href="/#contact">Contact</a>
-          <a href="/app-testing/">App testing</a>
-          <a href="/app-testing/#report">Report a bug</a>
-          <a href="/privacy/">Privacy</a>
-          <a href="/terms/">Terms</a>
-          <a href="https://github.com/xniperbuilds" target="_blank" rel="noopener">GitHub</a>
-        </div>
-        <div class="foot-col">
-          <h5>Live</h5>
-          <a href="https://xnipertools.com" target="_blank" rel="noopener">xnipertools.com</a>
-          <a href="https://xniperarcade.me" target="_blank" rel="noopener">xniperarcade.me</a>
+        </nav>
+        <div class="lc-header-right">
+          <div class="lc-theme-switcher" role="group" aria-label="Living Canvas theme">
+            <button type="button" class="lc-theme-btn" data-theme-pick="nebula" aria-pressed="true">Nebula</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="crystal" aria-pressed="false">Crystal</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="biolum" aria-pressed="false">Tide</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="dusk" aria-pressed="false">Dusk</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="alabaster" aria-pressed="false">Light</button>
+          </div>
+          <button type="button" class="lc-menu-btn" id="lc-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="lc-mobile-drawer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
         </div>
       </div>
     </div>
-    <div class="foot-bottom">
-      <span>© 2026 XniperBuilds. All rights reserved.</span>
-      <span><a href="/riplox-ig/privacy/" style="color:inherit">Privacy Policy</a></span>
-    </div>
+  </header>
+
+  <div class="lc-mobile-drawer" id="lc-mobile-drawer" hidden>
+    <a href="/#zone-software">Software</a>
+    <a href="/#zone-tools">Tools</a>
+    <a href="/#zone-games">Games</a>
+    <a href="/custom-software/">Custom Software</a>
+    <a href="/open-source/">Open Source</a>
+    <a href="/app-testing/">App Testing</a>
+    <a href="/#contact">Contact</a>
   </div>
-</footer>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="glass-pane page-hero-card">
+          <div class="page-hero-grid">
+            <div>
+              <div class="crumbs"><a href="/">Home</a><span class="crumb-sep">/</span><span class="crumb-cur">App testing</span></div>
+              <span class="zone-tag zone-tag--games num">TESTER PROGRAMME · ANDROID</span>
+              <h1>Test our apps before<br>anyone else can.</h1>
+              <p class="page-lead">Every Android app we build goes through a closed test on real phones before it reaches Google Play. Testers install it, keep it for 14 days and tell us what breaks — and in return get free access to every paid app we release.</p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#apply" data-magnetic data-field-btn>
+                  <span class="btn-inner">
+                    <span class="btn-label">Apply to test</span>
+                    <span class="btn-icon btn-icon--down" aria-hidden="true">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+                    </span>
+                  </span>
+                </a>
+                <a class="btn btn-secondary" href="#how" data-magnetic data-field-btn>
+                  <span class="btn-inner">
+                    <span class="btn-label">How it works</span>
+                    <span class="btn-icon btn-icon--right" aria-hidden="true">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </span>
+                  </span>
+                </a>
+              </div>
+              <p class="hero-meta-row">Free · Android 8.0+ · Needs a Google Play (Gmail) account · Already using an app? <a href="#report">Report a bug</a></p>
+            </div>
+            <div class="hero-emblem-stage">
+              <div class="hero-emblem-plate" aria-hidden="true">
+                <svg viewBox="0 0 100 100">
+                  <path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+                  <line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                  <circle cx="32" cy="72" r="6" fill="currentColor"/>
+                  <circle cx="50" cy="76" r="6" fill="currentColor"/>
+                  <circle cx="68" cy="72" r="6" fill="currentColor"/>
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>What testers get</h2>
+          <p>You are doing us a favour, so the deal is meant to be worth your while.</p>
+        </div>
+
+        <div class="glass-pane feat-glass-grid">
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12v9H4v-9"/><path d="M2 7h20v5H2z"/><path d="M12 21V7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg></div>
+            <h3>Free access to paid apps</h3>
+            <p>Anything we later charge for is free on your account — not a trial, not a discount.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h8l-1 8 10-12h-8l1-8z"/></svg></div>
+            <h3>Every build first</h3>
+            <p>New features land on your phone weeks before the public Play listing sees them.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+            <h3>Your feedback ships</h3>
+            <p>One tester message has changed a release more than once. Small list, real weight.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12h8"/></svg></div>
+            <h3>Nothing to pay</h3>
+            <p>No fee, no subscription, no card, no ads pushed at you for taking part.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="3"/><path d="M11 18h2"/></svg></div>
+            <h3>Real apps, not surveys</h3>
+            <p>Downloaders, gaming tools and utilities people use every day — installed from Google Play.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg></div>
+            <h3>Leave whenever</h3>
+            <p>Uninstall and you are out. No lock-in, no account to close, no follow-up mail.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section" id="how">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>How it works</h2>
+          <p>Four steps, and only the third one asks anything of you.</p>
+        </div>
+
+        <div class="glass-pane steps-glass-rail">
+          <div class="step-cell">
+            <span class="step-num num">01</span>
+            <h3>Send us your Play Store email</h3>
+            <p>Use the form below — it has to be the Google account signed into the Play Store on the phone you will test on.</p>
+          </div>
+          <div class="step-cell">
+            <span class="step-num num">02</span>
+            <h3>Accept the invite</h3>
+            <p>We add you to the tester list and send back a private join link. One tap, then install from Google Play like any other app.</p>
+          </div>
+          <div class="step-cell">
+            <span class="step-num num">03</span>
+            <h3>Keep it for 14 days</h3>
+            <p>Google needs 12 testers running the app for 14 continuous days before it can go public. Uninstalling early can reset that clock for everyone, so leave it on the phone.</p>
+          </div>
+          <div class="step-cell">
+            <span class="step-num num">04</span>
+            <h3>Tell us what broke</h3>
+            <p>A screenshot or a single line is plenty. If nothing goes wrong, you do not have to send anything at all.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section" id="active-tests">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Active tests &amp; recent graduates</h2>
+          <p>Three apps are in Google Play closed testing right now (invite required). Three more have already graduated and are live on Google Play for everyone.</p>
+        </div>
+
+        <div class="app-glass-grid">
+          <article class="glass-pane glass-pane--interactive app-pane" data-tilt>
+            <div class="pane-top-row">
+              <div class="app-pane-head">
+                <span class="app-pane-logo"><img src="../logos/jff-crosshair.png" alt="JFF Crosshair Pro logo" width="40" height="40" loading="lazy" decoding="async"></span>
+                <div>
+                  <h3>JFF Crosshair Pro</h3>
+                  <span class="app-pane-sub">Crosshair overlay · Android · <span data-product-version="jff-crosshair">v1.2.0</span></span>
+                </div>
+              </div>
+              <span class="cell-tag cell-tag--test num" data-product-tag="jff-crosshair" data-product-tag-mode="testing">CLOSED TEST</span>
+            </div>
+            <p>A crosshair overlay that sits on top of your game, with 160 styles or your own PNG, auto-start per game, and mid-match controls.</p>
+            <div class="app-pane-actions">
+              <a class="link-action link-action--display link-action--external" href="https://play.google.com/apps/testing/com.xniperbuilds.jffcrosshair" target="_blank" rel="noopener">
+                <span class="link-action-text">Join the test</span>
+                <svg class="link-arrow link-arrow--ext" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+              <a class="link-action num" href="/jff-crosshair/">
+                <span class="link-action-text">App details</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="glass-pane glass-pane--interactive app-pane" data-tilt>
+            <div class="pane-top-row">
+              <div class="app-pane-head">
+                <span class="app-pane-logo"><img src="../logos/jff.png" alt="JFF Stylish Name logo" width="40" height="40" loading="lazy" decoding="async"></span>
+                <div>
+                  <h3>JFF Stylish Name</h3>
+                  <span class="app-pane-sub">Nickname generator · Android · <span data-product-version="jff">v1.0.3</span></span>
+                </div>
+              </div>
+              <span class="cell-tag cell-tag--test num" data-product-tag="jff" data-product-tag-mode="testing">CLOSED TEST</span>
+            </div>
+            <p>Turn your gamer name into 100+ stylish fonts, symbols, and invisible names, then copy straight into the game.</p>
+            <div class="app-pane-actions">
+              <a class="link-action link-action--display link-action--external" href="https://play.google.com/apps/testing/com.xniperbuilds.jff" target="_blank" rel="noopener">
+                <span class="link-action-text">Join the test</span>
+                <svg class="link-arrow link-arrow--ext" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+              <a class="link-action num" href="/jff/">
+                <span class="link-action-text">App details</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="glass-pane glass-pane--interactive app-pane" data-tilt>
+            <div class="pane-top-row">
+              <div class="app-pane-head">
+                <span class="app-pane-logo"><img src="../logos/costrova.png" alt="Costrova logo" width="40" height="40" loading="lazy" decoding="async"></span>
+                <div>
+                  <h3>Costrova</h3>
+                  <span class="app-pane-sub">Project expense app · Android</span>
+                </div>
+              </div>
+              <span class="cell-tag cell-tag--test num">CLOSED TEST</span>
+            </div>
+            <p>Keep track of what each project costs — bills, payments, budgets and who you owe — and share clean PDF statements. Testers get Pro free.</p>
+            <div class="app-pane-actions">
+              <a class="link-action link-action--display link-action--external" href="https://play.google.com/apps/testing/com.xniperbuilds.costrova" target="_blank" rel="noopener">
+                <span class="link-action-text">Join the test</span>
+                <svg class="link-arrow link-arrow--ext" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+              <a class="link-action num" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.costrova" target="_blank" rel="noopener">
+                <span class="link-action-text">Play listing</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="glass-pane glass-pane--interactive app-pane" data-tilt>
+            <div class="pane-top-row">
+              <div class="app-pane-head">
+                <span class="app-pane-logo"><img src="../logos/riplox-tt.png" alt="Riplox TT logo" width="40" height="40" loading="lazy" decoding="async"></span>
+                <div>
+                  <h3>Riplox TT</h3>
+                  <span class="app-pane-sub">TikTok downloader · Android · <span data-product-version="riplox-tt">v1.3.1</span></span>
+                </div>
+              </div>
+              <span class="cell-tag cell-tag--open num" data-product-tag="riplox-tt" data-product-tag-mode="testing">LIVE ON PLAY</span>
+            </div>
+            <p>Save any TikTok without the watermark, or pull its audio as MP3. Live on Google Play — install straight away, no invite needed.</p>
+            <div class="app-pane-actions">
+              <a class="link-action link-action--display link-action--external" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.riploxtt" target="_blank" rel="noopener">
+                <span class="link-action-text">Install from Google Play</span>
+                <svg class="link-arrow link-arrow--ext" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+              <a class="link-action num" href="/riplox-tt/">
+                <span class="link-action-text">App details</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="glass-pane glass-pane--interactive app-pane" data-tilt>
+            <div class="pane-top-row">
+              <div class="app-pane-head">
+                <span class="app-pane-logo"><img src="../logos/riplox-ig.png" alt="Riplox IG logo" width="40" height="40" loading="lazy" decoding="async"></span>
+                <div>
+                  <h3>Riplox IG</h3>
+                  <span class="app-pane-sub">Instagram downloader · Android</span>
+                </div>
+              </div>
+              <span class="cell-tag cell-tag--open num" data-product-tag="riplox-ig" data-product-tag-mode="testing">LIVE ON PLAY</span>
+            </div>
+            <p>Share a reel, story or carousel from Instagram and it saves itself to your gallery. Live on Google Play — install straight away, no invite needed.</p>
+            <div class="app-pane-actions">
+              <a class="link-action link-action--display link-action--external" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.riploxig" target="_blank" rel="noopener">
+                <span class="link-action-text">Install from Google Play</span>
+                <svg class="link-arrow link-arrow--ext" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+              <a class="link-action num" href="/riplox-ig/">
+                <span class="link-action-text">App details</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="glass-pane glass-pane--interactive app-pane" data-tilt>
+            <div class="pane-top-row">
+              <div class="app-pane-head">
+                <span class="app-pane-logo"><img src="../logos/cipherly.png" alt="Cipherly logo" width="40" height="40" loading="lazy" decoding="async"></span>
+                <div>
+                  <h3>Cipherly</h3>
+                  <span class="app-pane-sub">Offline encryption · Android · <span data-product-version="cipherly">v1.1.0</span></span>
+                </div>
+              </div>
+              <span class="cell-tag cell-tag--open num" data-product-tag="cipherly" data-product-tag-mode="testing">LIVE ON PLAY</span>
+            </div>
+            <p>Lock a message behind a password and send it anywhere — only someone with the key can read it back. Live on Google Play, no invite needed.</p>
+            <div class="app-pane-actions">
+              <a class="link-action link-action--display link-action--external" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.cipherly" target="_blank" rel="noopener">
+                <span class="link-action-text">Install from Google Play</span>
+                <svg class="link-arrow link-arrow--ext" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+              </a>
+              <a class="link-action num" href="/cipherly/">
+                <span class="link-action-text">App details</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p class="form-note">JFF Crosshair Pro, JFF Stylish Name, and Costrova are in closed testing: "Join the test" only works once your email is on the list, so send the form below first, then join and install. Riplox TT, Riplox IG, and Cipherly are live on Google Play — install those straight away, no invite needed.</p>
+      </div>
+    </section>
+
+    <section class="inner-section" id="apply">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Apply for Android app testing</h2>
+          <p>Fill this in and we will send your join link. Usually the same day.</p>
+        </div>
+
+        <div class="form-wrap">
+          <form class="glass-pane form-glass" id="apply-form" novalidate>
+            <label class="field-label" for="ap-name">Your name</label>
+            <input class="field-input" id="ap-name" type="text" autocomplete="name" placeholder="What should we call you?" required>
+
+            <label class="field-label" for="ap-email">Google Play email (Gmail)</label>
+            <input class="field-input" id="ap-email" type="email" autocomplete="email" placeholder="you@gmail.com" required>
+            <p class="field-hint">Must be the account signed into the Play Store on your phone — a different address cannot open the tester link.</p>
+
+            <label class="field-label" for="ap-contact">WhatsApp or Telegram <span class="field-opt">— optional</span></label>
+            <input class="field-input" id="ap-contact" type="tel" autocomplete="tel" placeholder="+92 300 0000000">
+            <p class="field-hint">Only so we can reach you faster than email if a build needs a quick check.</p>
+
+            <label class="field-label" for="ap-device">Phone and Android version <span class="field-opt">— optional</span></label>
+            <input class="field-input" id="ap-device" type="text" placeholder="e.g. Samsung A15, Android 14">
+
+            <label class="field-label" for="ap-notes">Anything you want to test, or tell us <span class="field-opt">— optional</span></label>
+            <textarea class="field-textarea" id="ap-notes" placeholder="Which app you are most interested in, or what you would like us to build."></textarea>
+
+            <label class="agree-box" for="ap-agree">
+              <input type="checkbox" id="ap-agree">
+              <span>I can install the app and keep it on my phone for 14 days.</span>
+            </label>
+
+            <input type="checkbox" id="ap-bot" hidden tabindex="-1" autocomplete="off">
+            <button type="submit" class="btn btn-primary form-submit" id="ap-submit" data-magnetic data-field-btn>
+              <span class="btn-inner"><span class="btn-label">Send my application</span></span>
+            </button>
+            <div class="form-msg" id="ap-msg" role="status" aria-live="polite"></div>
+            <p class="form-alt">Prefer email? <a href="mailto:hello@xniperbuilds.com?subject=Android%20tester%20application">hello@xniperbuilds.com</a></p>
+          </form>
+          <p class="form-note">Your email is used for one thing: adding you to the Google Play tester list and sending the join link. It is not sold, not shared and not added to any mailing list — ask us and we will remove it.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section" id="faq">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Questions testers ask</h2>
+          <p>Plain answers before you apply.</p>
+        </div>
+
+        <div class="glass-pane faq-glass">
+          <details class="faq-item">
+            <summary>Does testing cost anything?</summary>
+            <p>No. Nothing to pay, no subscription, no card. The apps you test are free, and so is the programme.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Why do you need my Gmail address?</summary>
+            <p>Google Play closed testing works by email. Your address goes on the tester list for the app, which is what makes the private install link work on your phone. It has to be the exact Google account signed into the Play Store on the device you will test on.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What does "free access to paid apps" mean?</summary>
+            <p>When we release an app or a pro unlock that other people pay for, testers get it at no cost on the Google account they test with. It stays free for that account — it is not a trial and not a discount code.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Why 14 days?</summary>
+            <p>Google requires an app to run a closed test with at least 12 testers for 14 continuous days before it can be published to everyone. If people uninstall early the clock can reset, which is why we ask you to leave it on the phone for the two weeks.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Do I have to write reports?</summary>
+            <p>No. A screenshot or a one-line message when something looks wrong is plenty. If nothing breaks, you do not have to send anything at all.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I leave the programme?</summary>
+            <p>Yes, any time. Uninstall the app and reply once to say you are out. There is no lock-in and nothing to cancel.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Will a test build damage my phone?</summary>
+            <p>No. Test builds install from Google Play like any other app, run in their own sandbox and uninstall the same way. They are the same builds we run on our own phones.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section" id="report">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Found a bug? Want a feature?</h2>
+          <p>Tester or not — if one of our apps misbehaves, or you want it to do something it doesn't, tell us here.</p>
+        </div>
+
+        <div class="form-wrap">
+          <form class="glass-pane form-glass" id="report-form" novalidate>
+            <span class="field-label">What is this?</span>
+            <div class="seg-pills">
+              <label class="seg-pill"><input type="radio" name="rp-kind" value="Bug" checked>Bug or error</label>
+              <label class="seg-pill"><input type="radio" name="rp-kind" value="Feature request">New feature</label>
+              <label class="seg-pill"><input type="radio" name="rp-kind" value="Improvement">Improvement</label>
+            </div>
+
+            <label class="field-label" for="rp-app">Which app? <span class="field-opt">— Android apps live or in testing</span></label>
+            <select class="field-select" id="rp-app">
+              <option>Riplox TT</option>
+              <option>Riplox IG</option>
+              <option>JFF Crosshair Pro</option>
+              <option>JFF Stylish Name</option>
+              <option>Cipherly</option>
+              <option>Costrova</option>
+              <option>Something else</option>
+            </select>
+
+            <label class="field-label" for="rp-details">Tell us what happened</label>
+            <textarea class="field-textarea" id="rp-details" placeholder="For a bug: what you did, what you expected, what happened instead. For a feature: what you want it to do." required></textarea>
+
+            <label class="field-label" for="rp-device">Phone and Android version <span class="field-opt">— optional</span></label>
+            <input class="field-input" id="rp-device" type="text" placeholder="e.g. Samsung A15, Android 14">
+
+            <label class="field-label" for="rp-email">Your email <span class="field-opt">— optional</span></label>
+            <input class="field-input" id="rp-email" type="email" autocomplete="email" placeholder="Only if you want a reply">
+
+            <input type="checkbox" id="rp-bot" hidden tabindex="-1" autocomplete="off">
+            <button type="submit" class="btn btn-primary form-submit" id="rp-submit" data-magnetic data-field-btn>
+              <span class="btn-inner"><span class="btn-label">Send report</span></span>
+            </button>
+            <div class="form-msg" id="rp-msg" role="status" aria-live="polite"></div>
+            <p class="form-alt">Prefer email? <a href="mailto:hello@xniperbuilds.com?subject=App%20bug%20report">hello@xniperbuilds.com</a></p>
+          </form>
+          <p class="form-note">Reports go straight to us. Nothing is published, and an email address is only used to reply to you about this report.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="glass-pane cta-glass-band">
+          <h2>Two minutes now, free apps later</h2>
+          <p>Send your Play Store email and you are on the list for every app we test from here on.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#apply" data-magnetic data-field-btn>
+              <span class="btn-inner"><span class="btn-label">Apply to test</span></span>
+            </a>
+            <a class="btn btn-secondary" href="/#zone-software" data-magnetic data-field-btn>
+              <span class="btn-inner"><span class="btn-label">See what we build</span></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lc-footer">
+    <div class="wrap">
+      <div class="glass-pane lc-foot-glass">
+        <div class="lc-foot-grid">
+          <div>
+            <a class="brand-link" href="/">
+              <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+                <path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+                <line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="32" cy="72" r="6" fill="currentColor"/>
+                <circle cx="50" cy="76" r="6" fill="currentColor"/>
+                <circle cx="68" cy="72" r="6" fill="currentColor"/>
+              </svg>
+              <span><b>Xniper</b><span>Builds</span></span>
+            </a>
+            <p class="foot-about-text">Independent studio building free web tools, instant browser games, Android apps, and offline desktop software.</p>
+          </div>
+          <div>
+            <h4>Software</h4>
+            <ul>
+              <li><a href="/brigata/">Brigata</a></li>
+              <li><a href="/riplox/">Riplox</a></li>
+              <li><a href="/riplox-desktop/">Riplox Desktop</a></li>
+              <li><a href="/riplox-android/">Riplox for Android</a></li>
+              <li><a href="/riplox-tt/">Riplox TT</a></li>
+              <li><a href="/riplox-ig/">Riplox IG</a></li>
+              <li><a href="/transport-ledger/">Transport Ledger</a></li>
+              <li><a href="/orvia/privacy/">Orvia</a></li>
+              <li><a href="/cipherly/">Cipherly</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Tools &amp; Games</h4>
+            <ul>
+              <li><a href="/xnipertools/">Xnipertools</a></li>
+              <!-- SWAP-SLOT:tools-secondary-product -->
+              <li><a href="/xniper-social-studio/">Xniper Social Studio</a></li>
+              <li><a href="/xniperarcade/">XniperArcade</a></li>
+              <li><a href="/clutch/">Clutch</a></li>
+              <li><a href="/jff/">JFF Stylish Name</a></li>
+              <li><a href="/jff-crosshair/">JFF Crosshair Pro</a></li>
+              <li><a href="https://xnipertools.com" target="_blank" rel="noopener">xnipertools.com ↗</a></li>
+              <li><a href="https://xniperarcade.me" target="_blank" rel="noopener">xniperarcade.me ↗</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Studio</h4>
+            <ul>
+              <li><a href="/custom-software/">Custom Software</a></li>
+              <li><a href="/open-source/">Open Source</a></li>
+              <li><a href="/app-testing/">App Testing</a></li>
+              <li><a href="/app-testing/#report">Report a bug</a></li>
+              <li><a href="/privacy/">Privacy</a></li>
+              <li><a href="/terms/">Terms</a></li>
+              <li><a href="https://github.com/xniperbuilds" target="_blank" rel="noopener">GitHub ↗</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="lc-foot-bottom">
+          <span>© 2026 XniperBuilds. All rights reserved.</span>
+          <span class="mono"><a href="/privacy/">Privacy Policy</a> · Built by XniperBuilds.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
 
 <script>
-var W3KEY='40acba38-946d-4b86-b378-d6985ee4fbc7';
-function apSend(){
-  var name=document.getElementById('ap-name').value.trim(),
-      email=document.getElementById('ap-email').value.trim(),
-      contact=document.getElementById('ap-contact').value.trim(),
-      device=document.getElementById('ap-device').value.trim(),
-      notes=document.getElementById('ap-notes').value.trim(),
-      agree=document.getElementById('ap-agree').checked,
-      msg=document.getElementById('ap-msg'),
-      btn=document.querySelector('.ap-send');
-  if(document.getElementById('ap-bot').checked)return;
-  if(!name||!email){msg.className='ap-msg err';msg.textContent='Please fill in your name and Play Store email.';return;}
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.className='ap-msg err';msg.textContent='Please enter a valid email address.';return;}
-  if(!agree){msg.className='ap-msg err';msg.textContent='Please confirm you can keep the app installed for 14 days.';return;}
-  var orig=btn.textContent;btn.disabled=true;btn.textContent='Sending…';msg.className='ap-msg';msg.textContent='';
-  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({
-    access_key:W3KEY,subject:'Android tester application — '+name,from_name:'XniperBuilds Tester Application',
-    name:name,email:email,contact:(contact||'—'),device:(device||'—'),notes:(notes||'—'),
-    can_keep_14_days:'yes'
-  })}).then(function(r){return r.json();}).then(function(d){
-    btn.disabled=false;btn.textContent=orig;
-    if(d&&d.success){msg.className='ap-msg ok';msg.textContent='✅ Thanks, '+name+'! You are on the list — your join link is on its way.';
-      document.getElementById('ap-name').value='';document.getElementById('ap-email').value='';
-      document.getElementById('ap-contact').value='';document.getElementById('ap-device').value='';
-      document.getElementById('ap-notes').value='';document.getElementById('ap-agree').checked=false;}
-    else{msg.className='ap-msg err';msg.textContent='Could not send right now — please email us directly at hello@xniperbuilds.com.';}
-  }).catch(function(){btn.disabled=false;btn.textContent=orig;msg.className='ap-msg err';msg.textContent='Could not send right now — please email us directly at hello@xniperbuilds.com.';});
-}
+(function(){
+  var W3KEY = '40acba38-946d-4b86-b378-d6985ee4fbc7';
+  var apForm = document.getElementById('apply-form');
+  if (apForm) {
+    apForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('ap-name').value.trim(),
+          email = document.getElementById('ap-email').value.trim(),
+          contact = document.getElementById('ap-contact').value.trim(),
+          device = document.getElementById('ap-device').value.trim(),
+          notes = document.getElementById('ap-notes').value.trim(),
+          agree = document.getElementById('ap-agree').checked,
+          msg = document.getElementById('ap-msg'),
+          btn = document.getElementById('ap-submit'),
+          lbl = btn.querySelector('.btn-label');
+      if (document.getElementById('ap-bot').checked) return;
+      if (!name || !email) { msg.className = 'form-msg is-err'; msg.textContent = 'Please fill in your name and Play Store email.'; return; }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.className = 'form-msg is-err'; msg.textContent = 'Please enter a valid email address.'; return; }
+      if (!agree) { msg.className = 'form-msg is-err'; msg.textContent = 'Please confirm you can keep the app installed for 14 days.'; return; }
+      var orig = lbl ? lbl.textContent : 'Send my application';
+      btn.disabled = true;
+      if (lbl) lbl.textContent = 'Sending…';
+      msg.className = 'form-msg';
+      msg.textContent = '';
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          access_key: W3KEY,
+          subject: 'Android tester application — ' + name,
+          from_name: 'XniperBuilds Tester Application',
+          name: name,
+          email: email,
+          contact: contact || '—',
+          device: device || '—',
+          notes: notes || '—',
+          can_keep_14_days: 'yes'
+        })
+      }).then(function(r){ return r.json(); }).then(function(d){
+        btn.disabled = false;
+        if (lbl) lbl.textContent = orig;
+        if (d && d.success) {
+          msg.className = 'form-msg is-ok';
+          msg.textContent = 'Thanks, ' + name + '! You are on the list — your join link is on its way.';
+          apForm.reset();
+        } else {
+          msg.className = 'form-msg is-err';
+          msg.textContent = 'Could not send right now — please email us directly at hello@xniperbuilds.com.';
+        }
+      }).catch(function(){
+        btn.disabled = false;
+        if (lbl) lbl.textContent = orig;
+        msg.className = 'form-msg is-err';
+        msg.textContent = 'Could not send right now — please email us directly at hello@xniperbuilds.com.';
+      });
+    });
+  }
 
-function rpSend(){
-  var kind=document.querySelector('input[name="rp-kind"]:checked').value,
-      app=document.getElementById('rp-app').value,
-      det=document.getElementById('rp-details').value.trim(),
-      device=document.getElementById('rp-device').value.trim(),
-      email=document.getElementById('rp-email').value.trim(),
-      msg=document.getElementById('rp-msg'),
-      btn=document.querySelector('#report .ap-send');
-  if(document.getElementById('rp-bot').checked)return;
-  if(!det){msg.className='ap-msg err';msg.textContent='Please tell us what happened first.';return;}
-  if(email&&!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.className='ap-msg err';msg.textContent='That email address does not look right.';return;}
-  var orig=btn.textContent;btn.disabled=true;btn.textContent='Sending…';msg.className='ap-msg';msg.textContent='';
-  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({
-    access_key:W3KEY,subject:kind+' — '+app,from_name:'XniperBuilds App Feedback',
-    type:kind,app:app,details:det,device:(device||'—'),email:(email||'not given')
-  })}).then(function(r){return r.json();}).then(function(d){
-    btn.disabled=false;btn.textContent=orig;
-    if(d&&d.success){msg.className='ap-msg ok';msg.textContent='✅ Got it — thanks. We read every one of these.';
-      document.getElementById('rp-details').value='';document.getElementById('rp-device').value='';document.getElementById('rp-email').value='';}
-    else{msg.className='ap-msg err';msg.textContent='Could not send right now — please email us directly at hello@xniperbuilds.com.';}
-  }).catch(function(){btn.disabled=false;btn.textContent=orig;msg.className='ap-msg err';msg.textContent='Could not send right now — please email us directly at hello@xniperbuilds.com.';});
-}
+  var rpForm = document.getElementById('report-form');
+  if (rpForm) {
+    rpForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      var kindEl = document.querySelector('input[name="rp-kind"]:checked'),
+          kind = kindEl ? kindEl.value : 'Bug',
+          app = document.getElementById('rp-app').value,
+          det = document.getElementById('rp-details').value.trim(),
+          device = document.getElementById('rp-device').value.trim(),
+          email = document.getElementById('rp-email').value.trim(),
+          msg = document.getElementById('rp-msg'),
+          btn = document.getElementById('rp-submit'),
+          lbl = btn.querySelector('.btn-label');
+      if (document.getElementById('rp-bot').checked) return;
+      if (!det) { msg.className = 'form-msg is-err'; msg.textContent = 'Please tell us what happened first.'; return; }
+      if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.className = 'form-msg is-err'; msg.textContent = 'That email address does not look right.'; return; }
+      var orig = lbl ? lbl.textContent : 'Send report';
+      btn.disabled = true;
+      if (lbl) lbl.textContent = 'Sending…';
+      msg.className = 'form-msg';
+      msg.textContent = '';
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({
+          access_key: W3KEY,
+          subject: kind + ' — ' + app,
+          from_name: 'XniperBuilds App Feedback',
+          type: kind,
+          app: app,
+          details: det,
+          device: device || '—',
+          email: email || 'not given'
+        })
+      }).then(function(r){ return r.json(); }).then(function(d){
+        btn.disabled = false;
+        if (lbl) lbl.textContent = orig;
+        if (d && d.success) {
+          msg.className = 'form-msg is-ok';
+          msg.textContent = 'Got it — thanks. We read every one of these.';
+          document.getElementById('rp-details').value = '';
+          document.getElementById('rp-device').value = '';
+          document.getElementById('rp-email').value = '';
+        } else {
+          msg.className = 'form-msg is-err';
+          msg.textContent = 'Could not send right now — please email us directly at hello@xniperbuilds.com.';
+        }
+      }).catch(function(){
+        btn.disabled = false;
+        if (lbl) lbl.textContent = orig;
+        msg.className = 'form-msg is-err';
+        msg.textContent = 'Could not send right now — please email us directly at hello@xniperbuilds.com.';
+      });
+    });
+  }
+})();
 </script>
-<script src="/main.js"></script>
+<script type="module" src="../js/canvas.js"></script>
+<script type="module" src="../js/site.js"></script>
 </body>
 </html>

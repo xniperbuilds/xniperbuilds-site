@@ -7,7 +7,6 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-XG0JQC6P51');
 </script>
 <meta charset="UTF-8">
@@ -15,9 +14,9 @@
 <title>Transport Ledger — Transport Business Management Software | XniperBuilds</title>
 <meta name="description" content="Transport Ledger is complete Windows desktop software for transport businesses — trip ledger, party khata, settlements, rate sheets and invoicing, workers payroll, Excel/PDF reports and backups. Offline and licensed. Contact for a live demo.">
 <link rel="canonical" href="https://xniperbuilds.com/transport-ledger/">
-<link rel="icon" href="/favicon/favicon.ico" sizes="any">
-<link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
-<link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
+<link rel="icon" href="../favicon/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon/favicon.svg">
+<link rel="apple-touch-icon" href="../favicon/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#3E33A6">
 <meta property="og:type" content="website">
@@ -27,67 +26,13 @@
 <meta property="og:image" content="/png/og-1200x630.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="/png/og-1200x630.png">
+<script>
+(function(){try{var s=localStorage.getItem('xb-theme')||localStorage.getItem('xb-c5-theme'),v={nebula:1,crystal:1,biolum:1,dusk:1,alabaster:1};document.documentElement.dataset.theme=s&&v[s]?s:'nebula'}catch(e){document.documentElement.dataset.theme='nebula'}})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
-<style>
-.deep{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding:42px 0;border-top:1px solid var(--line)}
-.deep.first{border-top:0;padding-top:0}
-.deep h3{font-size:1.45rem;font-weight:700}
-.deep .dtext p{color:var(--muted);margin-top:12px}
-.deep ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}
-.deep li{position:relative;color:var(--ink-2);font-size:.97rem;background:#fff;border:1px solid var(--line);border-radius:12px;padding:13px 16px 13px 42px;box-shadow:var(--shadow-sm)}
-.deep li::before{content:"✓";position:absolute;left:16px;top:12px;color:var(--indigo);font-weight:700}
-.deep.rev .dtext{order:2}
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:26px}
-.shot{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:12px;box-shadow:var(--shadow-sm)}
-.shot img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
-.shot figcaption{font-family:var(--font-head);font-weight:500;font-size:.92rem;color:var(--muted);padding:12px 6px 2px;text-align:center}
-.faq{max-width:760px;margin:0 auto;display:grid;gap:14px}
-.faq details{background:#fff;border:1px solid var(--line);border-radius:var(--radius-sm);box-shadow:var(--shadow-sm);padding:0 22px}
-.faq summary{cursor:pointer;font-family:var(--font-head);font-weight:600;font-size:1.02rem;padding:18px 30px 18px 0;list-style:none;position:relative}
-.faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:2px;top:50%;transform:translateY(-50%);font-size:1.4rem;color:var(--indigo);font-weight:500}
-.faq details[open] summary::after{content:"–"}
-.faq details p{color:var(--muted);padding:0 0 18px;font-size:.98rem}
-.xlink{text-align:center;color:var(--muted);font-size:.95rem;margin-top:26px}
-.xlink a{color:var(--indigo);font-weight:600}
-@media(max-width:900px){.deep{grid-template-columns:1fr;gap:20px}.deep.rev .dtext{order:0}.gallery{grid-template-columns:1fr}}
-.dm-overlay{position:fixed;inset:0;background:rgba(22,24,29,.55);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;z-index:100;padding:20px}
-.dm-overlay.open{display:flex}
-.dm{background:#fff;border-radius:22px;max-width:520px;width:100%;padding:30px 28px 24px;box-shadow:var(--shadow-lg);position:relative;max-height:92vh;overflow:auto}
-.dm h3{font-size:1.4rem;font-weight:700;padding-right:36px}
-.dm .dm-sub{color:var(--muted);font-size:.95rem;margin-top:6px}
-.dm-close{position:absolute;top:14px;right:14px;background:var(--violet-soft);border:0;width:36px;height:36px;border-radius:10px;cursor:pointer;color:var(--indigo);font-size:16px;font-family:inherit}
-.dm label{display:block;font-family:var(--font-head);font-weight:600;font-size:.85rem;margin:16px 0 6px;color:var(--ink-2)}
-.dm input,.dm textarea{width:100%;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font:inherit;font-size:.95rem;background:var(--paper);color:var(--ink);outline:none;transition:border .15s;box-sizing:border-box}
-.dm input:focus,.dm textarea:focus{border-color:var(--bright)}
-.dm textarea{min-height:110px;resize:vertical}
-.dm-send{margin-top:20px;width:100%;justify-content:center}
-.dm-msg{margin-top:12px;font-size:.92rem;min-height:20px;text-align:center}
-.dm-msg.ok{color:#1a7f37}.dm-msg.err{color:#c62828}
-.dm-alt{text-align:center;color:var(--muted);font-size:.85rem;margin-top:10px}
-.dm-alt a{color:var(--indigo);font-weight:600}
-.pricing{display:grid;grid-template-columns:1fr 1fr;gap:26px;max-width:840px;margin:0 auto;align-items:stretch}
-.plan{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:34px 30px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
-.plan:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#dcd5f7}
-.plan.featured{box-shadow:var(--shadow);background:linear-gradient(#fff,#fff) padding-box,linear-gradient(135deg,var(--bright),var(--violet)) border-box;border:1.6px solid transparent}
-.plan-badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);white-space:nowrap;font-family:var(--font-head);font-weight:600;font-size:11px;letter-spacing:.05em;text-transform:uppercase;color:#fff;background:linear-gradient(135deg,var(--bright),var(--indigo));padding:6px 15px;border-radius:999px;box-shadow:0 8px 18px -8px rgba(62,51,166,.7)}
-.plan-head h3{font-size:1.35rem;font-weight:700}
-.plan-tag{display:inline-block;font-family:var(--font-head);font-weight:500;font-size:.88rem;color:var(--bright);margin-top:5px}
-.price{display:flex;align-items:baseline;gap:8px;margin:20px 0 6px;flex-wrap:wrap}
-.price .from{font-family:var(--font-head);font-size:.9rem;color:var(--muted)}
-.price .amt{font-family:var(--font-head);font-weight:700;font-size:2.7rem;color:var(--ink);letter-spacing:-.02em;line-height:1}
-.price .per{font-size:.95rem;color:var(--muted)}
-.plan-note{color:var(--muted);font-size:.95rem;margin-bottom:20px}
-.plan-feats{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:11px}
-.plan-feats li{position:relative;padding-left:28px;color:var(--ink-2);font-size:.96rem}
-.plan-feats li::before{content:"✓";position:absolute;left:0;top:0;color:var(--indigo);font-weight:700}
-.plan-cta{width:100%;justify-content:center;margin-top:auto}
-.price-foot{text-align:center;color:var(--muted);font-size:.9rem;max-width:640px;margin:26px auto 0}
-@media(max-width:760px){.pricing{grid-template-columns:1fr;max-width:430px}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Transport Ledger","applicationCategory":"BusinessApplication","operatingSystem":"Windows 10, Windows 11","url":"https://xniperbuilds.com/transport-ledger/","description":"Desktop software for transport businesses — trip and order ledger, party khata (accounts), payments and settlements, rate sheets and invoicing with verification codes, workers payroll and manpower billing, Excel and PDF reports, multi-user roles and automatic backups. Runs fully offline; licensed per PC.","offers":{"@type":"AggregateOffer","priceCurrency":"USD","lowPrice":"600","highPrice":"3999","offerCount":"2"},"publisher":{"@type":"Organization","name":"XniperBuilds","url":"https://xniperbuilds.com/"}}
 </script>
@@ -98,429 +43,595 @@
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is my data stored online?","acceptedAnswer":{"@type":"Answer","text":"No. Transport Ledger is a Windows desktop app. Your data lives in your own PC, and backups go where you choose — nothing is uploaded anywhere."}},{"@type":"Question","name":"What do I need to run it?","acceptedAnswer":{"@type":"Answer","text":"A normal Windows 10 or 11 computer. No server, no internet connection and no monthly hosting."}},{"@type":"Question","name":"Can I use it on more than one PC?","acceptedAnswer":{"@type":"Answer","text":"Each license is locked to one PC. If you need more seats, contact us and we will set you up."}},{"@type":"Question","name":"Can I move everything to a new computer?","acceptedAnswer":{"@type":"Answer","text":"Yes. Full export/import transfer is built in — your complete data moves over, and we issue a license for the new machine."}},{"@type":"Question","name":"Can features be customised for my business?","acceptedAnswer":{"@type":"Answer","text":"Yes. We build and maintain Transport Ledger ourselves, so tailored features and reports are possible — tell us what your operation needs."}},{"@type":"Question","name":"How do I get a demo and pricing?","acceptedAnswer":{"@type":"Answer","text":"Starting prices are listed on the page. Email hello@xniperbuilds.com or request a demo for a live walkthrough and a final quote for your business."}}]}
 </script>
 </head>
-<body>
+<body data-canvas-mode="inner">
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<header class="site-head">
-  <div class="wrap nav">
-    <a class="brand" href="/">
-      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="72" r="6" fill="currentColor"/><circle cx="50" cy="76" r="6" fill="currentColor"/><circle cx="68" cy="72" r="6" fill="currentColor"/></svg>
-      <span><b>Xniper</b><span>Builds</span></span>
-    </a>
-    <nav class="nav-links" id="nav">
-      <a href="/#products">Products</a>
-      <a href="#pricing">Pricing</a>
-      <a href="/#about">About</a>
-      <a href="/#contact">Contact</a>
-      <a class="btn btn-primary nav-cta js-demo" href="#demo">Contact for demo</a>
-    </nav>
-    <button class="menu-btn" aria-label="Menu" aria-controls="nav">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-  </div>
-</header>
+<div class="living-stage-fixed" id="living-stage" aria-hidden="true">
+  <canvas id="living-field-canvas"></canvas>
+  <img class="living-stage-fallback" id="living-field-fallback" src="../assets/field-fallback.svg" alt="" width="1440" height="900" decoding="async">
+</div>
+<div class="glass-cursor-glow" id="glass-cursor-glow" aria-hidden="true"></div>
+<div class="mesh-reveal-layer" id="mesh-reveal-layer" aria-hidden="true">
+  <svg class="mesh-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+    <g stroke-width="1.5">
+      <polygon points="150,115 470,76 385,335"/>
+      <polygon points="865,162 1285,105 1092,368"/>
+      <polygon points="385,335 720,515 442,780"/>
+      <polygon points="720,515 1092,368 1292,742"/>
+      <line x1="120" y1="0" x2="120" y2="900" stroke-dasharray="4 8"/>
+      <line x1="1320" y1="0" x2="1320" y2="900" stroke-dasharray="4 8"/>
+      <circle cx="720" cy="430" r="190" stroke-dasharray="6 6"/>
+    </g>
+    <text x="164" y="102">TRANSPORT LEDGER // OFFLINE WINDOWS BUSINESS SUITE</text>
+  </svg>
+</div>
 
-<main>
-  <section class="phero">
-    <div class="hero-orbs"><span class="orb a"></span><span class="orb b"></span></div>
+<div class="glass-shell">
+  <header class="lc-header">
     <div class="wrap">
-      <div>
-        <div class="crumbs"><a href="/">Home</a> / <a href="/#products">Products</a> / <span style="color:var(--indigo)">Transport Ledger</span></div>
-        <span class="eyebrow" style="margin-top:14px">Desktop software · Windows</span>
-        <h1>The complete ledger for your transport business.</h1>
-        <p class="lead">Transport Ledger runs your whole transport operation from one desktop app — trips, party khata, settlements, invoicing, worker payroll and reports. Fully offline, with your data on your own PC.</p>
-        <div class="phero-cta">
-          <a class="btn btn-primary btn-lg js-demo" href="#demo">Contact now for a demo</a>
-          <a class="btn btn-ghost btn-lg" href="#features">See all features</a>
-        </div>
-        <p class="muted" style="margin-top:14px;font-size:.92rem">Windows desktop · Works offline · Licensed per PC</p>
-      </div>
-      <div class="pvisual">
-        <div class="big-emblem"><img src="/logos/transport-ledger.png" alt="Transport Ledger logo"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="features" style="padding-top:40px">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2>Everything a transport business runs on</h2>
-        <p>Built with working transporters — every screen answers a real day-to-day need.</p>
-      </div>
-      <div class="feat-grid">
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h12v9H2z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="6.5" cy="18.5" r="1.8"/><circle cx="16.5" cy="18.5" r="1.8"/></svg></div>
-          <h4>Trip &amp; order ledger</h4>
-          <p>Record every trip with company, truck, driver, freight and expenses — including master orders that carry multiple sub-trips.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2zM22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg></div>
-          <h4>Party khata (accounts)</h4>
-          <p>Live balances for every company, truck and driver, with complete statement history.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M5.5 9.5h.01M18.5 14.5h.01"/></svg></div>
-          <h4>Payments &amp; settlements</h4>
-          <p>Record payments, settle orders and lock them — with undo and a full trail.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></div>
-          <h4>Rate sheets &amp; quotations</h4>
-          <p>Per-client rate files and quotations, with destination shortcuts for fast entry.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 11.5 2 2 4-4"/></svg></div>
-          <h4>Invoices with verify codes</h4>
-          <p>Generate invoices carrying unique verification codes, backed by a complete invoice history.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M2.8 20a6.2 6.2 0 0 1 12.4 0"/><circle cx="17.5" cy="9.5" r="2.4"/><path d="M16 15.6a5 5 0 0 1 5.5 4.4"/></svg></div>
-          <h4>Workers &amp; payroll</h4>
-          <p>Worker profiles with daily, hourly and monthly rates, bulk attendance sheets, advances and one-click All-Clear settlement.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 9 11l4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
-          <h4>Manpower billing</h4>
-          <p>Track both sides — worker wages and company billing — and see profit per worker.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="9" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="5.5" rx="1.5"/><rect x="13.5" y="12" width="7.5" height="9" rx="1.5"/><rect x="3" y="15.5" width="7.5" height="5.5" rx="1.5"/></svg></div>
-          <h4>Dashboard &amp; summaries</h4>
-          <p>Company-wise and truck-wise profit at a glance, with costs allocated the accountant's way.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8M12 13v4"/></svg></div>
-          <h4>Excel &amp; PDF reports</h4>
-          <p>Day-end books, statements, summaries and billing sheets — print them or save as files.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="7.5" r="3.5"/><path d="M3.5 20a6.5 6.5 0 0 1 9-6"/><rect x="14" y="14" width="8" height="7" rx="1.5"/><path d="M16 14v-1.5a2 2 0 0 1 4 0V14"/></svg></div>
-          <h4>Roles &amp; permissions</h4>
-          <p>Admin, staff and viewer accounts with per-user rights and a full activity log.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"/></svg></div>
-          <h4>Backups that protect you</h4>
-          <p>Automatic day-end backups, manual and external-folder copies, one-click restore and a recycle bin.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12H2M5.5 5h13l3.5 7v5a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-5z"/><path d="M6 16h.01M10 16h.01"/></svg></div>
-          <h4>Offline &amp; private</h4>
-          <p>Everything runs on your PC. No internet needed; no data ever leaves your office.</p>
-        </div>
-      </div>
-      <div class="chips reveal">
-        <span class="chip">Windows</span><span class="chip">Offline</span><span class="chip">Trips</span>
-        <span class="chip">Khata</span><span class="chip">Settlements</span><span class="chip">Invoicing</span>
-        <span class="chip">Workers</span><span class="chip">Excel / PDF</span><span class="chip">Backups</span><span class="chip">Multi-user</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:20px">
-    <div class="wrap">
-      <div class="deep first reveal">
-        <div class="dtext">
-          <h3>One ledger, no more registers</h3>
-          <p>Every trip entry is validated as you type — one source of truth for every balance.</p>
-        </div>
-        <ul>
-          <li>Master orders split freight across sub-trips with properly allocated costs.</li>
-          <li>Edit or void any entry — always with a trail.</li>
-          <li>Archive old periods and keep the working ledger clean.</li>
-        </ul>
-      </div>
-      <div class="deep rev reveal">
-        <div class="dtext">
-          <h3>Billing your clients trust</h3>
-          <p>Keep a rate file per client and turn quotations into invoices in seconds.</p>
-        </div>
-        <ul>
-          <li>Every generated invoice lands in Invoice History with its period.</li>
-          <li>Each invoice carries a unique verification code.</li>
-          <li>Any printed invoice can be checked later against the record.</li>
-        </ul>
-      </div>
-      <div class="deep reveal">
-        <div class="dtext">
-          <h3>A full manpower module</h3>
-          <p>If you supply workers, the ledger covers that too — wages on one side, company billing on the other.</p>
-        </div>
-        <ul>
-          <li>Attendance in bulk, advances and expense categories.</li>
-          <li>Outstanding computed automatically, All-Clear settlement with undo.</li>
-          <li>Worker statement, summary and billing reports in Excel and PDF.</li>
-        </ul>
-      </div>
-      <div class="deep rev reveal">
-        <div class="dtext">
-          <h3>Your data, protected</h3>
-          <p>A backup runs automatically at day-end, with manual and external-folder copies (USB or drive) on top.</p>
-        </div>
-        <ul>
-          <li>Restore any backup in one click.</li>
-          <li>Recover deleted entries from the recycle bin.</li>
-          <li>Move to a new PC with full export/import.</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:20px">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2>Inside Transport Ledger</h2>
-        <p>Real screens from the app — trips, khata, invoicing, workers and reports.</p>
-      </div>
-      <div class="gallery">
-        <figure class="shot reveal">
-          <img src="/transport-ledger/shots/tl-1.webp" loading="lazy" alt="Transport Ledger dashboard with revenue, profit and order summaries" width="1400" height="875">
-          <figcaption>The business at a glance</figcaption>
-        </figure>
-        <figure class="shot reveal">
-          <img src="/transport-ledger/shots/tl-2.webp" loading="lazy" alt="Orders list in Transport Ledger with trips, freight and status" width="1400" height="875">
-          <figcaption>The day's trips at a glance</figcaption>
-        </figure>
-        <figure class="shot reveal">
-          <img src="/transport-ledger/shots/tl-3.webp" loading="lazy" alt="Party khata statement with running balance in Transport Ledger" width="1400" height="875">
-          <figcaption>Party khata with running balance</figcaption>
-        </figure>
-        <figure class="shot reveal">
-          <img src="/transport-ledger/shots/tl-4.webp" loading="lazy" alt="Rate sheet and invoice builder in Transport Ledger with a client quotation" width="1400" height="875">
-          <figcaption>Rate sheets, quotations and invoices</figcaption>
-        </figure>
-        <figure class="shot reveal">
-          <img src="/transport-ledger/shots/tl-5.webp" loading="lazy" alt="Workers page in Transport Ledger with work entries, wages and outstanding" width="1400" height="875">
-          <figcaption>Workers, wages and outstanding</figcaption>
-        </figure>
-        <figure class="shot reveal">
-          <img src="/transport-ledger/shots/tl-6.webp" loading="lazy" alt="Backup and restore screen in Transport Ledger with rolling, daily and monthly snapshots" width="1400" height="875">
-          <figcaption>Layered automatic backups</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:20px">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2>Who it's for</h2>
-        <p>Three kinds of operations run on Transport Ledger every day.</p>
-      </div>
-      <div class="values">
-        <div class="value reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h12v9H2z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="6.5" cy="18.5" r="1.8"/><circle cx="16.5" cy="18.5" r="1.8"/></svg></div>
-          <h4>Goods transport companies</h4>
-          <p>Fleet trips, party khata and settlements — the whole daily cycle in one place.</p>
-        </div>
-        <div class="value reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></div>
-          <h4>Transport contractors</h4>
-          <p>Per-client rates, quotations and invoices your clients can verify.</p>
-        </div>
-        <div class="value reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M2.8 20a6.2 6.2 0 0 1 12.4 0"/><circle cx="17.5" cy="9.5" r="2.4"/><path d="M16 15.6a5 5 0 0 1 5.5 4.4"/></svg></div>
-          <h4>Manpower suppliers</h4>
-          <p>Attendance, wages vs billing and a clean khata for every worker.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="pricing" style="padding-top:20px">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <span class="eyebrow">Pricing</span>
-        <h2>Simple licensing, no surprises</h2>
-        <p>Pay yearly, or own it for life. Every licence is per PC and includes setup, data import and training.</p>
-      </div>
-      <div class="pricing">
-        <div class="plan reveal">
-          <div class="plan-head">
-            <h3>Yearly Licence</h3>
-            <span class="plan-tag">Easy way to start</span>
-          </div>
-          <div class="price"><span class="from">from</span><span class="amt">$600</span><span class="per">/ year</span></div>
-          <p class="plan-note">The full software with support and updates included, renewed each year.</p>
-          <ul class="plan-feats">
-            <li>Every feature, licensed per PC</li>
-            <li>Support &amp; updates included</li>
-            <li>Setup, data import &amp; training</li>
-            <li>Move to a new PC anytime</li>
-          </ul>
-          <a class="btn btn-ghost btn-lg plan-cta js-demo" href="#demo">Get a quote</a>
-        </div>
-        <div class="plan featured reveal">
-          <span class="plan-badge">Best value</span>
-          <div class="plan-head">
-            <h3>Perpetual Licence</h3>
-            <span class="plan-tag">Own it for life</span>
-          </div>
-          <div class="price"><span class="from">from</span><span class="amt">$3,999</span><span class="per">one-time</span></div>
-          <p class="plan-note">Pay once and it is yours — no yearly fee. The first year of support and updates is on us.</p>
-          <ul class="plan-feats">
-            <li>Every feature, per PC — no yearly fee</li>
-            <li>First year of support &amp; updates free</li>
-            <li>Optional support after that — $250/year</li>
-            <li>Setup, data import &amp; training</li>
-            <li>Free transfer to a new PC</li>
-          </ul>
-          <a class="btn btn-primary btn-lg plan-cta js-demo" href="#demo">Get a quote</a>
-        </div>
-      </div>
-      <p class="price-foot">Prices are starting points — the final quote depends on your business size and any custom features. Billed in USD; SAR invoicing available for businesses in Saudi Arabia.</p>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:20px">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2>Frequently asked questions</h2>
-        <p>Straight answers about how Transport Ledger works.</p>
-      </div>
-      <div class="faq reveal">
-        <details>
-          <summary>Is my data stored online?</summary>
-          <p>No. Transport Ledger is a Windows desktop app. Your data lives in your own PC, and backups go where you choose — nothing is uploaded anywhere.</p>
-        </details>
-        <details>
-          <summary>What do I need to run it?</summary>
-          <p>A normal Windows 10 or 11 computer. No server, no internet connection and no monthly hosting.</p>
-        </details>
-        <details>
-          <summary>Can I use it on more than one PC?</summary>
-          <p>Each license is locked to one PC. If you need more seats, contact us and we will set you up.</p>
-        </details>
-        <details>
-          <summary>Can I move everything to a new computer?</summary>
-          <p>Yes. Full export/import transfer is built in — your complete data moves over, and we issue a license for the new machine.</p>
-        </details>
-        <details>
-          <summary>Can features be customised for my business?</summary>
-          <p>Yes. We build and maintain Transport Ledger ourselves, so tailored features and reports are possible — tell us what your operation needs.</p>
-        </details>
-        <details>
-          <summary>How do I get a demo and pricing?</summary>
-          <p>Starting prices are listed above on this page. Email hello@xniperbuilds.com or request a demo, and we will show you the software live and give you a final quote for your business — no commitment.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <section class="cta-band">
-    <div class="wrap">
-      <div class="cta-inner reveal">
-        <h2>See Transport Ledger on your own screen.</h2>
-        <p>A live demo takes 15 minutes — no commitment, no forms.</p>
-        <a class="btn btn-ondark btn-lg js-demo" href="#demo">Contact now for a demo</a>
-      </div>
-      <p class="xlink">Also from XniperBuilds: <a href="/rent-ledger/">Rent Ledger</a> — the same ledger discipline, built for rent-a-car businesses.</p>
-    </div>
-  </section>
-</main>
-
-<footer class="site-foot">
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <a class="brand" href="/">
-          <svg class="mark" viewBox="0 0 100 100" aria-hidden="true" style="color:#8B7BF7"><path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="72" r="6" fill="currentColor"/><circle cx="50" cy="76" r="6" fill="currentColor"/><circle cx="68" cy="72" r="6" fill="currentColor"/></svg>
+      <div class="lc-nav-bar">
+        <a class="brand-link" href="/">
+          <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+            <line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="32" cy="72" r="6" fill="currentColor"/>
+            <circle cx="50" cy="76" r="6" fill="currentColor"/>
+            <circle cx="68" cy="72" r="6" fill="currentColor"/>
+          </svg>
           <span><b>Xniper</b><span>Builds</span></span>
         </a>
-        <p>An independent studio building free web tools, browser games, Android apps and business desktop software.</p>
-      </div>
-      <div class="foot-cols">
-        <div class="foot-col">
-          <h5>Products</h5>
-          <a href="/xnipertools/">Xnipertools</a>
-          <a href="/xniperarcade/">XniperArcade</a>
-          <a href="/xniper-social-studio/">Xniper Social Studio</a>
-          <a href="/riplox/">Riplox</a>
-          <a href="/riplox-desktop/">Riplox Desktop</a>
-          <a href="/riplox-android/">Riplox for Android</a>
-          <a href="/riplox-tt/">Riplox TT</a>
-          <a href="/riplox-ig/">Riplox IG</a>
-          <a href="/cipherly/">Cipherly</a>
-          <a href="/jff/">JFF Stylish Name</a>
-          <a href="/jff-crosshair/">JFF Crosshair Pro</a>
-          <a href="/clutch/">Clutch</a>
-          <a href="/transport-ledger/">Transport Ledger</a>
-          <a href="/rent-ledger/">Rent Ledger</a>
-        </div>
-        <div class="foot-col">
-          <h5>Studio</h5>
+        <nav class="lc-links" aria-label="Primary navigation">
+          <a href="/#zone-software" aria-current="page">Software</a>
+          <a href="/#zone-tools">Tools</a>
+          <a href="/#zone-games">Games</a>
           <a href="/custom-software/">Custom Software</a>
           <a href="/open-source/">Open Source</a>
-          <a href="/#about">About</a>
+          <a href="/app-testing/">App Testing</a>
           <a href="/#contact">Contact</a>
-          <a href="/app-testing/">App testing</a>
-          <a href="/app-testing/#report">Report a bug</a>
-          <a href="/privacy/">Privacy</a>
-          <a href="/terms/">Terms</a>
-          <a href="https://github.com/xniperbuilds" target="_blank" rel="noopener">GitHub</a>
-        </div>
-        <div class="foot-col">
-          <h5>Live</h5>
-          <a href="https://xnipertools.com" target="_blank" rel="noopener">xnipertools.com</a>
-          <a href="https://xniperarcade.me" target="_blank" rel="noopener">xniperarcade.me</a>
+        </nav>
+        <div class="lc-header-right">
+          <div class="lc-theme-switcher" role="group" aria-label="Living Canvas theme">
+            <button type="button" class="lc-theme-btn" data-theme-pick="nebula" aria-pressed="true">Nebula</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="crystal" aria-pressed="false">Crystal</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="biolum" aria-pressed="false">Tide</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="dusk" aria-pressed="false">Dusk</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="alabaster" aria-pressed="false">Light</button>
+          </div>
+          <button type="button" class="lc-menu-btn" id="lc-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="lc-mobile-drawer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
         </div>
       </div>
     </div>
-    <div class="foot-bottom">
-      <span>© 2026 XniperBuilds. All rights reserved.</span>
-      <span>Built by XniperBuilds.</span>
-    </div>
-  </div>
-</footer>
+  </header>
 
-<div class="dm-overlay" id="demo-modal" role="dialog" aria-modal="true" aria-labelledby="dm-title">
-  <div class="dm">
-    <button class="dm-close" aria-label="Close" onclick="dmClose()">✕</button>
+  <div class="lc-mobile-drawer" id="lc-mobile-drawer" hidden>
+    <a href="/#zone-software">Software</a>
+    <a href="/#zone-tools">Tools</a>
+    <a href="/#zone-games">Games</a>
+    <a href="/custom-software/">Custom Software</a>
+    <a href="/open-source/">Open Source</a>
+    <a href="/app-testing/">App Testing</a>
+    <a href="/#contact">Contact</a>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="glass-pane page-hero-card">
+          <div class="page-hero-grid">
+            <div>
+              <div class="crumbs"><a href="/">Home</a><span class="crumb-sep">/</span><a href="/#zone-software">Software</a><span class="crumb-sep">/</span><span class="crumb-cur">Transport Ledger</span></div>
+              <span class="zone-tag zone-tag--sw num">DESKTOP SOFTWARE · WINDOWS</span>
+              <h1>The complete ledger for your transport business.</h1>
+              <p class="page-lead">Transport Ledger runs your whole transport operation from one desktop app — trips, party khata, settlements, invoicing, worker payroll and reports. Fully offline, with your data on your own PC.</p>
+              <div class="hero-actions">
+                <button type="button" class="btn btn-primary" data-open-modal="demo-modal" data-magnetic data-field-btn>
+                  <span class="btn-inner">
+                    <span class="btn-label">Contact now for a demo</span>
+                    <span class="btn-icon btn-icon--right" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                    </span>
+                  </span>
+                </button>
+                <a class="btn btn-secondary" href="#features" data-magnetic data-field-btn>
+                  <span class="btn-inner"><span class="btn-label">See all features</span></span>
+                </a>
+                <a class="btn btn-ghost" href="#pricing" data-magnetic data-field-btn>
+                  <span class="btn-inner"><span class="btn-label">Pricing</span></span>
+                </a>
+              </div>
+              <p class="hero-meta-row num">Windows desktop · Works offline · Licensed per PC</p>
+            </div>
+            <div class="hero-emblem-stage">
+              <div class="hero-emblem-plate">
+                <img src="../logos/transport-ledger.png" alt="Transport Ledger logo" width="154" height="154" fetchpriority="high">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section" id="features">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Everything a transport business runs on</h2>
+          <p>Built with working transporters — every screen answers a real day-to-day need.</p>
+        </div>
+        <div class="glass-pane feat-glass-grid">
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h12v9H2z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="6.5" cy="18.5" r="1.8"/><circle cx="16.5" cy="18.5" r="1.8"/></svg></div>
+            <h3>Trip &amp; order ledger</h3>
+            <p>Record every trip with company, truck, driver, freight and expenses — including master orders that carry multiple sub-trips.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2zM22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg></div>
+            <h3>Party khata (accounts)</h3>
+            <p>Live balances for every company, truck and driver, with complete statement history.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="12" rx="2"/><circle cx="12" cy="12" r="2.6"/><path d="M5.5 9.5h.01M18.5 14.5h.01"/></svg></div>
+            <h3>Payments &amp; settlements</h3>
+            <p>Record payments, settle orders and lock them — with undo and a full trail.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></div>
+            <h3>Rate sheets &amp; quotations</h3>
+            <p>Per-client rate files and quotations, with destination shortcuts for fast entry.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 11.5 2 2 4-4"/></svg></div>
+            <h3>Invoices with verify codes</h3>
+            <p>Generate invoices carrying unique verification codes, backed by a complete invoice history.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M2.8 20a6.2 6.2 0 0 1 12.4 0"/><circle cx="17.5" cy="9.5" r="2.4"/><path d="M16 15.6a5 5 0 0 1 5.5 4.4"/></svg></div>
+            <h3>Workers &amp; payroll</h3>
+            <p>Worker profiles with daily, hourly and monthly rates, bulk attendance sheets, advances and one-click All-Clear settlement.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17 9 11l4 4 8-8"/><path d="M15 7h6v6"/></svg></div>
+            <h3>Manpower billing</h3>
+            <p>Track both sides — worker wages and company billing — and see profit per worker.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7.5" height="9" rx="1.5"/><rect x="13.5" y="3" width="7.5" height="5.5" rx="1.5"/><rect x="13.5" y="12" width="7.5" height="9" rx="1.5"/><rect x="3" y="15.5" width="7.5" height="5.5" rx="1.5"/></svg></div>
+            <h3>Dashboard &amp; summaries</h3>
+            <p>Company-wise and truck-wise profit at a glance, with costs allocated the accountant's way.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8M12 13v4"/></svg></div>
+            <h3>Excel &amp; PDF reports</h3>
+            <p>Day-end books, statements, summaries and billing sheets — print them or save as files.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="7.5" r="3.5"/><path d="M3.5 20a6.5 6.5 0 0 1 9-6"/><rect x="14" y="14" width="8" height="7" rx="1.5"/><path d="M16 14v-1.5a2 2 0 0 1 4 0V14"/></svg></div>
+            <h3>Roles &amp; permissions</h3>
+            <p>Admin, staff and viewer accounts with per-user rights and a full activity log.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5"/><path d="M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"/></svg></div>
+            <h3>Backups that protect you</h3>
+            <p>Automatic day-end backups, manual and external-folder copies, one-click restore and a recycle bin.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12H2M5.5 5h13l3.5 7v5a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-5z"/><path d="M6 16h.01M10 16h.01"/></svg></div>
+            <h3>Offline &amp; private</h3>
+            <p>Everything runs on your PC. No internet needed; no data ever leaves your office.</p>
+          </div>
+        </div>
+        <div class="glass-pane section-caliper">
+          <div class="caliper-rail num">
+            <span>Windows</span>
+            <span>Offline</span>
+            <span>Trips</span>
+            <span>Khata</span>
+            <span>Settlements</span>
+            <span>Invoicing</span>
+            <span>Workers</span>
+            <span>Excel / PDF</span>
+            <span>Backups</span>
+            <span>Multi-user</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="glass-pane deep-glass-stack">
+          <div class="deep-row">
+            <div class="deep-copy">
+              <h3>One ledger, no more registers</h3>
+              <p>Every trip entry is validated as you type — one source of truth for every balance.</p>
+            </div>
+            <ul class="deep-points">
+              <li>Master orders split freight across sub-trips with properly allocated costs.</li>
+              <li>Edit or void any entry — always with a trail.</li>
+              <li>Archive old periods and keep the working ledger clean.</li>
+            </ul>
+          </div>
+          <div class="deep-row deep-row--rev">
+            <div class="deep-copy">
+              <h3>Billing your clients trust</h3>
+              <p>Keep a rate file per client and turn quotations into invoices in seconds.</p>
+            </div>
+            <ul class="deep-points">
+              <li>Every generated invoice lands in Invoice History with its period.</li>
+              <li>Each invoice carries a unique verification code.</li>
+              <li>Any printed invoice can be checked later against the record.</li>
+            </ul>
+          </div>
+          <div class="deep-row">
+            <div class="deep-copy">
+              <h3>A full manpower module</h3>
+              <p>If you supply workers, the ledger covers that too — wages on one side, company billing on the other.</p>
+            </div>
+            <ul class="deep-points">
+              <li>Attendance in bulk, advances and expense categories.</li>
+              <li>Outstanding computed automatically, All-Clear settlement with undo.</li>
+              <li>Worker statement, summary and billing reports in Excel and PDF.</li>
+            </ul>
+          </div>
+          <div class="deep-row deep-row--rev">
+            <div class="deep-copy">
+              <h3>Your data, protected</h3>
+              <p>A backup runs automatically at day-end, with manual and external-folder copies (USB or drive) on top.</p>
+            </div>
+            <ul class="deep-points">
+              <li>Restore any backup in one click.</li>
+              <li>Recover deleted entries from the recycle bin.</li>
+              <li>Move to a new PC with full export/import.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section" id="screens">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Inside Transport Ledger</h2>
+          <p>Real screens from the app — trips, khata, invoicing, workers and reports.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="glass-pane shot-pane">
+            <img src="shots/tl-1.webp" loading="lazy" alt="Transport Ledger dashboard with revenue, profit and order summaries" width="1400" height="875">
+            <figcaption>The business at a glance</figcaption>
+          </figure>
+          <figure class="glass-pane shot-pane">
+            <img src="shots/tl-2.webp" loading="lazy" alt="Orders list in Transport Ledger with trips, freight and status" width="1400" height="875">
+            <figcaption>The day's trips at a glance</figcaption>
+          </figure>
+          <figure class="glass-pane shot-pane">
+            <img src="shots/tl-3.webp" loading="lazy" alt="Party khata statement with running balance in Transport Ledger" width="1400" height="875">
+            <figcaption>Party khata with running balance</figcaption>
+          </figure>
+          <figure class="glass-pane shot-pane">
+            <img src="shots/tl-4.webp" loading="lazy" alt="Rate sheet and invoice builder in Transport Ledger with a client quotation" width="1400" height="875">
+            <figcaption>Rate sheets, quotations and invoices</figcaption>
+          </figure>
+          <figure class="glass-pane shot-pane">
+            <img src="shots/tl-5.webp" loading="lazy" alt="Workers page in Transport Ledger with work entries, wages and outstanding" width="1400" height="875">
+            <figcaption>Workers, wages and outstanding</figcaption>
+          </figure>
+          <figure class="glass-pane shot-pane">
+            <img src="shots/tl-6.webp" loading="lazy" alt="Backup and restore screen in Transport Ledger with rolling, daily and monthly snapshots" width="1400" height="875">
+            <figcaption>Layered automatic backups</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Who it's for</h2>
+          <p>Three kinds of operations run on Transport Ledger every day.</p>
+        </div>
+        <div class="glass-pane values-glass-3">
+          <div class="value-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h12v9H2z"/><path d="M14 10h4l3 3v3h-7"/><circle cx="6.5" cy="18.5" r="1.8"/><circle cx="16.5" cy="18.5" r="1.8"/></svg></div>
+            <h3>Goods transport companies</h3>
+            <p>Fleet trips, party khata and settlements — the whole daily cycle in one place.</p>
+          </div>
+          <div class="value-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></div>
+            <h3>Transport contractors</h3>
+            <p>Per-client rates, quotations and invoices your clients can verify.</p>
+          </div>
+          <div class="value-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M2.8 20a6.2 6.2 0 0 1 12.4 0"/><circle cx="17.5" cy="9.5" r="2.4"/><path d="M16 15.6a5 5 0 0 1 5.5 4.4"/></svg></div>
+            <h3>Manpower suppliers</h3>
+            <p>Attendance, wages vs billing and a clean khata for every worker.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section" id="pricing">
+      <div class="wrap">
+        <div class="section-intro">
+          <div>
+            <span class="zone-tag zone-tag--sw num">PRICING</span>
+            <h2>Simple licensing, no surprises</h2>
+          </div>
+          <p>Pay yearly, or own it for life. Every licence is per PC and includes setup, data import and training.</p>
+        </div>
+        <div class="pricing-glass-grid">
+          <div class="glass-pane plan-pane">
+            <div>
+              <h3>Yearly Licence</h3>
+              <span class="plan-tag">Easy way to start</span>
+            </div>
+            <div class="plan-price"><span class="from">from</span><span class="amt num">$600</span><span class="per">/ year</span></div>
+            <p class="plan-note">The full software with support and updates included, renewed each year.</p>
+            <ul class="plan-feats">
+              <li>Every feature, licensed per PC</li>
+              <li>Support &amp; updates included</li>
+              <li>Setup, data import &amp; training</li>
+              <li>Move to a new PC anytime</li>
+            </ul>
+            <button type="button" class="btn btn-secondary" data-open-modal="demo-modal" data-magnetic data-field-btn>
+              <span class="btn-inner"><span class="btn-label">Get a quote</span></span>
+            </button>
+          </div>
+          <div class="glass-pane plan-pane plan-pane--featured">
+            <span class="plan-badge">Best value</span>
+            <div>
+              <h3>Perpetual Licence</h3>
+              <span class="plan-tag">Own it for life</span>
+            </div>
+            <div class="plan-price"><span class="from">from</span><span class="amt num">$3,999</span><span class="per">one-time</span></div>
+            <p class="plan-note">Pay once and it is yours — no yearly fee. The first year of support and updates is on us.</p>
+            <ul class="plan-feats">
+              <li>Every feature, per PC — no yearly fee</li>
+              <li>First year of support &amp; updates free</li>
+              <li>Optional support after that — $250/year</li>
+              <li>Setup, data import &amp; training</li>
+              <li>Free transfer to a new PC</li>
+            </ul>
+            <button type="button" class="btn btn-primary" data-open-modal="demo-modal" data-magnetic data-field-btn>
+              <span class="btn-inner"><span class="btn-label">Get a quote</span></span>
+            </button>
+          </div>
+        </div>
+        <p class="price-foot">Prices are starting points — the final quote depends on your business size and any custom features. Billed in USD; SAR invoicing available for businesses in Saudi Arabia.</p>
+      </div>
+    </section>
+
+    <section class="inner-section" id="faq">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Frequently asked questions</h2>
+          <p>Straight answers about how Transport Ledger works.</p>
+        </div>
+        <div class="glass-pane faq-glass">
+          <details class="faq-item">
+            <summary>Is my data stored online?</summary>
+            <p>No. Transport Ledger is a Windows desktop app. Your data lives in your own PC, and backups go where you choose — nothing is uploaded anywhere.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What do I need to run it?</summary>
+            <p>A normal Windows 10 or 11 computer. No server, no internet connection and no monthly hosting.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I use it on more than one PC?</summary>
+            <p>Each license is locked to one PC. If you need more seats, contact us and we will set you up.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I move everything to a new computer?</summary>
+            <p>Yes. Full export/import transfer is built in — your complete data moves over, and we issue a license for the new machine.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can features be customised for my business?</summary>
+            <p>Yes. We build and maintain Transport Ledger ourselves, so tailored features and reports are possible — tell us what your operation needs.</p>
+          </details>
+          <details class="faq-item">
+            <summary>How do I get a demo and pricing?</summary>
+            <p>Starting prices are listed above on this page. Email hello@xniperbuilds.com or request a demo, and we will show you the software live and give you a final quote for your business — no commitment.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="glass-pane family-strip">
+          <div class="family-strip-head">
+            <span class="zone-tag zone-tag--sw num">MORE IN BUSINESS &amp; DESKTOP SOFTWARE</span>
+            <a class="link-action" href="/#zone-software"><span class="link-action-text">All Software</span></a>
+          </div>
+          <div class="family-strip-grid">
+            <a class="family-mini-link" href="/custom-software/">
+              <strong>Custom Software</strong>
+              <span>Ledgers, invoicing, dispatch and management tools shaped to your exact office workflow.</span>
+              <span class="mini-go">Commission a build →</span>
+            </a>
+            <a class="family-mini-link" href="/brigata/">
+              <strong>Brigata</strong>
+              <span>Open-source desktop workspace for managing multiple projects side by side.</span>
+              <span class="mini-go">Explore Brigata →</span>
+            </a>
+            <a class="family-mini-link" href="/riplox-desktop/">
+              <strong>Riplox Desktop</strong>
+              <span>Offline-friendly Windows media downloader — GPL-3.0, zero ads.</span>
+              <span class="mini-go">View Riplox Desktop →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="glass-pane cta-glass-band">
+          <h2>See Transport Ledger on your own screen.</h2>
+          <p>A live demo takes 15 minutes — no commitment, no forms.</p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" data-open-modal="demo-modal" data-magnetic data-field-btn>
+              <span class="btn-inner">
+                <span class="btn-label">Contact now for a demo</span>
+                <span class="btn-icon btn-icon--right" aria-hidden="true">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+                </span>
+              </span>
+            </button>
+          </div>
+          <p class="cta-footnote">Need a system built around a different workflow? See <a href="/custom-software/">Custom Software</a>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lc-footer">
+    <div class="wrap">
+      <div class="glass-pane lc-foot-glass">
+        <div class="lc-foot-grid">
+          <div>
+            <a class="brand-link" href="/">
+              <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+                <path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+                <line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="32" cy="72" r="6" fill="currentColor"/>
+                <circle cx="50" cy="76" r="6" fill="currentColor"/>
+                <circle cx="68" cy="72" r="6" fill="currentColor"/>
+              </svg>
+              <span><b>Xniper</b><span>Builds</span></span>
+            </a>
+            <p class="foot-about-text">Independent studio building free web tools, instant browser games, Android apps, and offline desktop software.</p>
+          </div>
+          <div>
+            <h4>Software</h4>
+            <ul>
+              <li><a href="/brigata/">Brigata</a></li>
+              <li><a href="/riplox/">Riplox</a></li>
+              <li><a href="/riplox-desktop/">Riplox Desktop</a></li>
+              <li><a href="/riplox-android/">Riplox for Android</a></li>
+              <li><a href="/riplox-tt/">Riplox TT</a></li>
+              <li><a href="/riplox-ig/">Riplox IG</a></li>
+              <li><a href="/transport-ledger/">Transport Ledger</a></li>
+              <li><a href="/orvia/privacy/">Orvia</a></li>
+              <li><a href="/cipherly/">Cipherly</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Tools &amp; Games</h4>
+            <ul>
+              <li><a href="/xnipertools/">Xnipertools</a></li>
+              <!-- SWAP-SLOT:tools-secondary-product -->
+              <li><a href="/xniper-social-studio/">Xniper Social Studio</a></li>
+              <li><a href="/xniperarcade/">XniperArcade</a></li>
+              <li><a href="/clutch/">Clutch</a></li>
+              <li><a href="/jff/">JFF Stylish Name</a></li>
+              <li><a href="/jff-crosshair/">JFF Crosshair Pro</a></li>
+              <li><a href="https://xnipertools.com" target="_blank" rel="noopener">xnipertools.com ↗</a></li>
+              <li><a href="https://xniperarcade.me" target="_blank" rel="noopener">xniperarcade.me ↗</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Studio</h4>
+            <ul>
+              <li><a href="/custom-software/">Custom Software</a></li>
+              <li><a href="/open-source/">Open Source</a></li>
+              <li><a href="/app-testing/">App Testing</a></li>
+              <li><a href="/app-testing/#report">Report a bug</a></li>
+              <li><a href="/privacy/">Privacy</a></li>
+              <li><a href="/terms/">Terms</a></li>
+              <li><a href="https://github.com/xniperbuilds" target="_blank" rel="noopener">GitHub ↗</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="lc-foot-bottom">
+          <span>© 2026 XniperBuilds. All rights reserved.</span>
+          <span class="mono">Built by XniperBuilds.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<div class="modal-backdrop" id="demo-modal" role="dialog" aria-modal="true" aria-labelledby="dm-title" hidden>
+  <div class="glass-pane modal-glass">
+    <button type="button" class="modal-close" data-close-modal aria-label="Close">✕</button>
     <h3 id="dm-title">Request a live demo</h3>
-    <p class="dm-sub">Tell us a little about your business — we will reach out and show you Transport Ledger live.</p>
-    <label for="dm-name">Your name</label>
-    <input id="dm-name" type="text" autocomplete="name">
-    <label for="dm-email">Email</label>
-    <input id="dm-email" type="email" autocomplete="email">
-    <label for="dm-wa">WhatsApp number (optional)</label>
-    <input id="dm-wa" type="tel" autocomplete="tel" placeholder="+92 300 0000000">
-    <label for="dm-details">Demo details</label>
-    <textarea id="dm-details" placeholder="Tell us about your operation — fleet size, current register or software, what you want to see…"></textarea>
-    <input type="checkbox" id="dm-bot" style="display:none" tabindex="-1" autocomplete="off">
-    <button class="btn btn-primary dm-send" onclick="dmSend()">Send demo request</button>
-    <div class="dm-msg" id="dm-msg"></div>
-    <p class="dm-alt">Prefer email? <a href="mailto:hello@xniperbuilds.com?subject=Transport%20Ledger%20Demo%20Request">hello@xniperbuilds.com</a></p>
+    <p class="modal-sub">Tell us a little about your business — we will reach out and show you Transport Ledger live.</p>
+    <form id="demo-form" novalidate>
+      <label class="field-label" for="dm-name">Your name</label>
+      <input class="field-input" id="dm-name" type="text" autocomplete="name" required>
+      <label class="field-label" for="dm-email">Email</label>
+      <input class="field-input" id="dm-email" type="email" autocomplete="email" required>
+      <label class="field-label" for="dm-wa">WhatsApp number <span class="field-opt">(optional)</span></label>
+      <input class="field-input" id="dm-wa" type="tel" autocomplete="tel" placeholder="+92 300 0000000">
+      <label class="field-label" for="dm-details">Demo details</label>
+      <textarea class="field-textarea" id="dm-details" placeholder="Tell us about your operation — fleet size, current register or software, what you want to see…" required></textarea>
+      <input type="checkbox" id="dm-bot" hidden tabindex="-1" autocomplete="off">
+      <button type="submit" class="btn btn-primary form-submit" id="dm-submit">
+        <span class="btn-inner"><span class="btn-label">Send demo request</span></span>
+      </button>
+      <div class="form-msg" id="dm-msg" role="status" aria-live="polite"></div>
+      <p class="form-alt">Prefer email? <a href="mailto:hello@xniperbuilds.com?subject=Transport%20Ledger%20Demo%20Request">hello@xniperbuilds.com</a></p>
+    </form>
   </div>
 </div>
+
 <script>
-var DM_PRODUCT='Transport Ledger';
-var W3KEY='40acba38-946d-4b86-b378-d6985ee4fbc7';
-function dmOpen(e){if(e)e.preventDefault();document.getElementById('demo-modal').classList.add('open');document.body.style.overflow='hidden';setTimeout(function(){document.getElementById('dm-name').focus();},60);}
-function dmClose(){document.getElementById('demo-modal').classList.remove('open');document.body.style.overflow='';}
-document.querySelectorAll('.js-demo').forEach(function(a){a.addEventListener('click',dmOpen);});
-document.getElementById('demo-modal').addEventListener('click',function(e){if(e.target===this)dmClose();});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')dmClose();});
-function dmSend(){
-  var name=document.getElementById('dm-name').value.trim(),
-      email=document.getElementById('dm-email').value.trim(),
-      wa=document.getElementById('dm-wa').value.trim(),
-      det=document.getElementById('dm-details').value.trim(),
-      msg=document.getElementById('dm-msg'),
-      btn=document.querySelector('.dm-send');
-  if(document.getElementById('dm-bot').checked)return;
-  if(!name||!email||!det){msg.className='dm-msg err';msg.textContent='Please fill in your name, email and demo details.';return;}
-  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){msg.className='dm-msg err';msg.textContent='Please enter a valid email address.';return;}
-  var orig=btn.textContent;btn.disabled=true;btn.textContent='Sending…';msg.className='dm-msg';msg.textContent='';
-  fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({
-    access_key:W3KEY,subject:DM_PRODUCT+' demo request — '+name,from_name:'XniperBuilds Demo Request',
-    product:DM_PRODUCT,name:name,email:email,whatsapp:(wa||'—'),details:det
-  })}).then(function(r){return r.json();}).then(function(d){
-    btn.disabled=false;btn.textContent=orig;
-    if(d&&d.success){msg.className='dm-msg ok';msg.textContent='✅ Thanks, '+name+'! Your request is in — we will contact you shortly.';
-      document.getElementById('dm-name').value='';document.getElementById('dm-email').value='';document.getElementById('dm-wa').value='';document.getElementById('dm-details').value='';}
-    else{msg.className='dm-msg err';msg.textContent='Could not send right now — please email us directly at hello@xniperbuilds.com.';}
-  }).catch(function(){btn.disabled=false;btn.textContent=orig;msg.className='dm-msg err';msg.textContent='Could not send right now — please email us directly at hello@xniperbuilds.com.';});
-}
+(function(){
+  var form = document.getElementById('demo-form');
+  if (!form) return;
+  var W3KEY = '40acba38-946d-4b86-b378-d6985ee4fbc7';
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('dm-name').value.trim(),
+        email = document.getElementById('dm-email').value.trim(),
+        wa = document.getElementById('dm-wa').value.trim(),
+        det = document.getElementById('dm-details').value.trim(),
+        msg = document.getElementById('dm-msg'),
+        btn = document.getElementById('dm-submit'),
+        lbl = btn.querySelector('.btn-label');
+    if (document.getElementById('dm-bot').checked) return;
+    if (!name || !email || !det) { msg.className = 'form-msg is-err'; msg.textContent = 'Please fill in your name, email and demo details.'; return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { msg.className = 'form-msg is-err'; msg.textContent = 'Please enter a valid email address.'; return; }
+    var orig = lbl ? lbl.textContent : 'Send demo request';
+    btn.disabled = true;
+    if (lbl) lbl.textContent = 'Sending…';
+    msg.className = 'form-msg';
+    msg.textContent = '';
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: JSON.stringify({
+        access_key: W3KEY,
+        subject: 'Transport Ledger demo request — ' + name,
+        from_name: 'XniperBuilds Demo Request',
+        product: 'Transport Ledger',
+        name: name,
+        email: email,
+        whatsapp: wa || '—',
+        details: det
+      })
+    }).then(function(r){ return r.json(); }).then(function(d){
+      btn.disabled = false;
+      if (lbl) lbl.textContent = orig;
+      if (d && d.success) {
+        msg.className = 'form-msg is-ok';
+        msg.textContent = 'Thanks, ' + name + '! Your request is in — we will contact you shortly.';
+        form.reset();
+      } else {
+        msg.className = 'form-msg is-err';
+        msg.textContent = 'Could not send right now — please email us directly at hello@xniperbuilds.com.';
+      }
+    }).catch(function(){
+      btn.disabled = false;
+      if (lbl) lbl.textContent = orig;
+      msg.className = 'form-msg is-err';
+      msg.textContent = 'Could not send right now — please email us directly at hello@xniperbuilds.com.';
+    });
+  });
+})();
 </script>
-<script src="/main.js"></script>
+<script type="module" src="../js/canvas.js"></script>
+<script type="module" src="../js/site.js"></script>
 </body>
 </html>

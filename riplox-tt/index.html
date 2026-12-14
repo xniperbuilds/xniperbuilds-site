@@ -7,289 +7,549 @@
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
-
   gtag('config', 'G-XG0JQC6P51');
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Riplox TT — TikTok downloader without watermark, an Android app | XniperBuilds</title>
-<meta name="description" content="A TikTok downloader without watermark that is an app, not a website — no pop-ups, no countdown, no redirect chain. Share a video and it saves straight to your gallery, or pull MP3 audio. Free, open source, no account.">
+<title>Riplox TT — TikTok Downloader No Watermark | XniperBuilds</title>
+<meta name="description" content="Save TikTok videos without watermark or MP3 audio straight to your Android gallery. Free, open source, no account needed. Get Riplox TT on Google Play.">
 <link rel="canonical" href="https://xniperbuilds.com/riplox-tt/">
-<link rel="icon" href="/favicon/favicon.ico" sizes="any">
-<link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg">
-<link rel="apple-touch-icon" href="/favicon/apple-touch-icon.png">
+<link rel="icon" href="../favicon/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon/favicon.svg">
+<link rel="apple-touch-icon" href="../favicon/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#3E33A6">
 <meta property="og:type" content="website">
+<meta property="og:site_name" content="XniperBuilds">
 <meta property="og:url" content="https://xniperbuilds.com/riplox-tt/">
-<meta property="og:title" content="Riplox TT — Clean TikTok video downloader">
-<meta property="og:description" content="Save any TikTok with no watermark, or grab MP3 audio. No account needed, open source.">
-<meta property="og:image" content="/png/og-1200x630.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="/png/og-1200x630.png">
+<meta property="og:title" content="Riplox TT — TikTok Downloader No Watermark | XniperBuilds">
+<meta property="og:description" content="Save TikTok videos without watermark, photo slideshows or MP3 audio straight to your Android gallery. Free, open source, no account needed.">
+<meta property="og:image" content="https://xniperbuilds.com/logos/riplox-tt.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Riplox TT Android app icon">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Riplox TT — TikTok Downloader No Watermark | XniperBuilds">
+<meta name="twitter:description" content="Save TikTok videos without watermark or extract MP3 audio straight to your Android gallery. Free, open source, on Google Play.">
+<meta name="twitter:image" content="https://xniperbuilds.com/logos/riplox-tt.png">
+<meta name="twitter:image:alt" content="Riplox TT Android app icon">
+<script>
+(function(){try{var s=localStorage.getItem('xb-theme')||localStorage.getItem('xb-c5-theme'),v={nebula:1,crystal:1,biolum:1,dusk:1,alabaster:1};document.documentElement.dataset.theme=s&&v[s]?s:'nebula'}catch(e){document.documentElement.dataset.theme='nebula'}})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/styles.css">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
+  "@type": "MobileApplication",
   "name": "Riplox TT",
+  "alternateName": "Riplox TT: Video Downloader",
   "applicationCategory": "MultimediaApplication",
-  "operatingSystem": "Android",
+  "operatingSystem": "Android 8.0+",
   "softwareVersion": "1.3.1",
   "url": "https://xniperbuilds.com/riplox-tt/",
-  "downloadUrl": "https://github.com/xniperbuilds/riplox-tt/releases/latest",
+  "downloadUrl": "https://play.google.com/store/apps/details?id=com.xniperbuilds.riploxtt",
   "installUrl": "https://play.google.com/store/apps/details?id=com.xniperbuilds.riploxtt",
   "codeRepository": "https://github.com/xniperbuilds/riplox-tt",
   "license": "https://www.gnu.org/licenses/gpl-3.0.html",
-  "description": "Riplox TT is a fast, TikTok-only Android downloader — save videos with no watermark, or pull MP3 audio, straight to your gallery. No account needed, no personal data collected, open source.",
+  "image": "https://xniperbuilds.com/logos/riplox-tt.png",
+  "screenshot": [
+    "https://raw.githubusercontent.com/xniperbuilds/riplox-tt/main/docs/screens/home.png",
+    "https://raw.githubusercontent.com/xniperbuilds/riplox-tt/main/docs/screens/downloading.png",
+    "https://raw.githubusercontent.com/xniperbuilds/riplox-tt/main/docs/screens/recent.png",
+    "https://raw.githubusercontent.com/xniperbuilds/riplox-tt/main/docs/screens/failed.png"
+  ],
+  "description": "Riplox TT is a free, open-source Android app that works with TikTok links to save watermark-free videos, photo slideshows, and MP3 audio straight to your gallery. No account required.",
   "offers": {
     "@type": "Offer",
     "price": "0",
     "priceCurrency": "USD"
   },
-  "author": {
+  "publisher": {
     "@type": "Organization",
     "name": "XniperBuilds",
-    "url": "https://xniperbuilds.com"
+    "url": "https://xniperbuilds.com/",
+    "logo": "https://xniperbuilds.com/png/app-icon-512.png"
   }
 }
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does it really remove the TikTok watermark?","acceptedAnswer":{"@type":"Answer","text":"The saved file has no watermark, because the app requests the clean version rather than editing one out. Nothing is cropped, blurred or covered, so the video keeps its full frame and original quality."}},{"@type":"Question","name":"Is it free, and are there ads?","acceptedAnswer":{"@type":"Answer","text":"Free, with no paid tier, no download limit and no account to create. Ads are how it stays free: a banner sits at the bottom of the home screen, one ad sits inside the download sheet when you share a video, a full-screen ad appears occasionally when you open the app from a share, and a short ad can show as the app opens — at most once an hour, never on your first two opens. You can also choose to watch a short ad for two ad-free hours, an early accent colour or your daily check-in. Nothing is ever shown over a video, and no ad interrupts a download in progress. It is open source, so all of this can be read in the code."}},{"@type":"Question","name":"Can it download photo and slideshow posts?","acceptedAnswer":{"@type":"Answer","text":"Yes. A TikTok photo or slideshow post saves every image, not just the cover, and they go to Pictures on your phone."}},{"@type":"Question","name":"Where do saved videos go?","acceptedAnswer":{"@type":"Answer","text":"Into your gallery, alongside your camera roll, so they appear in Photos and can be shared straight on. MP3 audio goes to your music folder. You do not need a file manager to go looking for anything."}},{"@type":"Question","name":"Does the download stop if I close the app?","acceptedAnswer":{"@type":"Answer","text":"No. It carries on with the app closed and the screen off, and tells you as each file lands. Sharing several videos in a row queues them rather than losing them."}},{"@type":"Question","name":"Is it on Google Play?","acceptedAnswer":{"@type":"Answer","text":"Yes. Install it straight from the Google Play listing and it updates itself like any other app. The APK is still on GitHub for anyone who prefers to install it that way, with a SHA-256 checksum published on every release."}},{"@type":"Question","name":"Can it save a private or friends-only video?","acceptedAnswer":{"@type":"Answer","text":"Yes, if your own TikTok account can see it. Tap Connect TikTok and sign in on TikTok's own page; the login stays on your phone. It can never reach anything your account cannot already see, and it will say so rather than failing quietly."}}]}
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Does Riplox TT really remove the TikTok watermark?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The saved file has no watermark because Riplox TT requests the clean source version rather than editing a watermark out. Nothing is cropped, blurred, or covered, so the video keeps its full frame and best available quality."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is Riplox TT free, and does it show ads?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Riplox TT is free with no paid tier, no download cap, and no XniperBuilds account. It is funded by Google AdMob ads shown inside the app, and you can optionally watch a short ad for two ad-free hours. No ad is ever placed over a saved video or interrupts a running download."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Riplox TT download TikTok photo and slideshow posts?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. When you share or paste a TikTok photo or slideshow link, Riplox TT saves every image in the post into Pictures/RiploxTT on your phone, not just the cover slide."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where do saved TikTok videos and MP3 files go on Android?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Saved videos go straight into your Android gallery under Movies/RiploxTT, MP3 audio files go to Music/RiploxTT, and photo posts go to Pictures/RiploxTT. Everything shows up in Photos and your music player without hunting through a file manager."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does a download stop if I close Riplox TT or lock the screen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Downloads run in a background queue with a live progress notification, survive closing the app and screen-off states, and auto-retry if your signal drops. Sharing several links in a row queues all of them."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why did saved TikTok videos used to sound quiet, and is that fixed?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The TikTok player boosts quiet clips during playback while the underlying file can sit much lower. Since version 1.3.1, Riplox TT normalizes quiet videos and MP3s to a normal listening level while leaving the video picture untouched."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can Riplox TT save private or friends-only videos?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Only if your own TikTok account already has access to them. Tap the TikTok account button to sign in on TikTok's own page; the session stays in private storage on your phone and is never sent to XniperBuilds. Public videos require no login at all."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://xniperbuilds.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Riplox",
+      "item": "https://xniperbuilds.com/riplox/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Riplox TT",
+      "item": "https://xniperbuilds.com/riplox-tt/"
+    }
+  ]
+}
 </script>
 </head>
-<body>
+<body data-canvas-mode="inner">
+<a class="skip-link" href="#main">Skip to main content</a>
 
-<header class="site-head">
-  <div class="wrap nav">
-    <a class="brand" href="/">
-      <svg class="mark" viewBox="0 0 100 100" aria-hidden="true"><path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="72" r="6" fill="currentColor"/><circle cx="50" cy="76" r="6" fill="currentColor"/><circle cx="68" cy="72" r="6" fill="currentColor"/></svg>
-      <span><b>Xniper</b><span>Builds</span></span>
-    </a>
-    <nav class="nav-links" id="nav">
-      <a href="/#products">Products</a>
-      <a href="/#about">About</a>
-      <a href="/#contact">Contact</a>
-      <a class="btn btn-primary nav-cta" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.riploxtt" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>Google Play</a>
-    </nav>
-    <button class="menu-btn" aria-label="Menu" aria-controls="nav">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-  </div>
-</header>
+<div class="living-stage-fixed" id="living-stage" aria-hidden="true">
+  <canvas id="living-field-canvas"></canvas>
+  <img class="living-stage-fallback" id="living-field-fallback" src="../assets/field-fallback.svg" alt="" width="1440" height="900" decoding="async">
+</div>
+<div class="glass-cursor-glow" id="glass-cursor-glow" aria-hidden="true"></div>
+<div class="mesh-reveal-layer" id="mesh-reveal-layer" aria-hidden="true">
+  <svg class="mesh-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+    <g stroke-width="1.5">
+      <polygon points="150,115 470,76 385,335"/>
+      <polygon points="865,162 1285,105 1092,368"/>
+      <polygon points="385,335 720,515 442,780"/>
+      <polygon points="720,515 1092,368 1292,742"/>
+      <line x1="120" y1="0" x2="120" y2="900" stroke-dasharray="4 8"/>
+      <line x1="1320" y1="0" x2="1320" y2="900" stroke-dasharray="4 8"/>
+      <circle cx="720" cy="430" r="190" stroke-dasharray="6 6"/>
+    </g>
+    <text x="164" y="102">RIPLOX TT // CLEAN TIKTOK DOWNLOADER</text>
+  </svg>
+</div>
 
-<main>
-  <section class="phero">
-    <div class="hero-orbs"><span class="orb a"></span><span class="orb b"></span></div>
+<div class="glass-shell">
+  <header class="lc-header">
     <div class="wrap">
-      <div>
-        <div class="crumbs"><a href="/">Home</a> / <a href="/#products">Products</a> / <span style="color:var(--indigo)">Riplox TT</span></div>
-        <span class="eyebrow" style="margin-top:14px">Android app · now on Google Play</span>
-        <h1>Save any TikTok,<br>watermark-free.</h1>
-        <p class="lead">Riplox TT does one thing well — grab a clean TikTok video (or its audio) and drop it straight into your gallery. Paste a link, or share from the app and it starts on its own.</p>
-        <div class="phero-cta">
-          <a class="btn btn-primary btn-lg" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.riploxtt" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>Get it on Google Play</a>
-          <a class="btn btn-ghost btn-lg" href="https://github.com/xniperbuilds/riplox-tt/releases/latest/download/RiploxTT.apk" download
-             data-dl="xniperbuilds/riplox-tt" data-dl-file="RiploxTT.apk" data-dl-note="#dl-note">Download APK</a>
-        </div>
-        <p class="muted" style="margin-top:14px;font-size:.92rem">Free · Android 8.0+ · Open source · <a href="https://github.com/xniperbuilds/riplox-tt" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline">GitHub</a> · <a href="/riplox-tt/privacy/" style="color:inherit;text-decoration:underline">Privacy policy</a> <span id="dl-note"></span></p>
-      </div>
-      <div class="pvisual">
-        <div class="big-emblem"><img src="/logos/riplox-tt.png" alt="Riplox TT logo"></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:40px">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2>Built for one job</h2>
-        <p>Everything you need to save a TikTok, and nothing you don't.</p>
-      </div>
-      <div class="feat-grid">
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><path d="M4 4l16 16"/></svg></div>
-          <h4>No watermark</h4>
-          <p>Save the clean video without the TikTok watermark.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
-          <h4>MP3 audio</h4>
-          <p>Pull just the audio as MP3 when you only want the sound.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v14"/></svg></div>
-          <h4>Share to download</h4>
-          <p>Share a video from TikTok and it starts on its own — zero taps.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></div>
-          <h4>Background &amp; retry</h4>
-          <p>A live notification, auto-retry, and Copy-link + Retry if anything fails.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
-          <h4>Straight to gallery</h4>
-          <p>Video in Movies, audio in Music — right where you expect them.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
-          <h4>No account needed</h4>
-          <p>Public videos download straight away. Sign-in is optional, stays on your phone, and nothing you download is tracked.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M7 21h10"/><path d="M7 13l3-3 3 3 4-4"/></svg></div>
-          <h4>Watch it happen</h4>
-          <p>Share a link and a small sheet shows the title, live progress and a Cancel button — no guessing whether it started.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3 6h.01M3 12h.01M3 18h.01"/></svg></div>
-          <h4>Several links at once</h4>
-          <p>Paste a whole batch and they all queue — not just the first one. Search your downloads, or clear them in one tap.</p>
-        </div>
-        <div class="feat reveal">
-          <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="14" height="14" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h12"/><circle cx="11.5" cy="7.5" r="1.5"/><path d="M21 13l-4-4-6 6"/></svg></div>
-          <h4>Photos &amp; slideshows</h4>
-          <p>A photo or slideshow post saves every image, not just the cover — straight into Pictures.</p>
-        </div>
-      </div>
-      <div class="chips reveal">
-        <span class="chip">Android</span><span class="chip">TikTok</span><span class="chip">No watermark</span>
-        <span class="chip">MP3</span><span class="chip">Background queue</span><span class="chip">Photo posts</span><span class="chip">Open source</span>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:0">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2>A TikTok downloader without watermark — as an app, not a website</h2>
-        <p>Why that difference is the whole point.</p>
-      </div>
-      <div class="prose reveal">
-        <p>Most ways to save a TikTok without the watermark are websites. You copy the link, leave the app, find a site, get past the pop-ups, wait for a countdown, tap the button that turns out to be an advert, and eventually a file lands in your Downloads folder — where your gallery cannot see it.</p>
-        <p>Riplox TT is an app, so none of that happens. Tap Share on the video, choose Riplox TT, and the file is in your gallery. No link to copy, no site to visit, no redirect chain, no countdown — and a small sheet shows the download happening, with the title and a Cancel button, so you are never left guessing. The watermark is gone because the app asks TikTok for the clean copy in the first place, not because anything is cropped or blurred afterwards.</p>
-        <h3>Straight to the gallery, not to a Downloads folder</h3>
-        <p>Saved videos go into your gallery where your camera roll lives, so they show up in Photos and can be shared onward immediately. Audio is saved as MP3 in your music folder. Nothing needs a file manager to find it afterwards.</p>
-        <h3>It keeps going when you leave</h3>
-        <p>Share several videos in a row and they queue. The download carries on with the app closed and the screen off — which is where most downloaders quietly stop — and each file notifies you as it lands.</p>
-        <h3>What it does not do</h3>
-        <p>It only handles TikTok. That is deliberate: one site, done properly, rather than a hundred handled badly. It needs no account, tracks nothing you download, and asks for no permission it does not need. It is free because it carries ads — a banner on the home screen, one inside the download sheet, and an occasional full-screen one — never over a video and never mid-download. It cannot reach a private video that your own account cannot see. For Instagram there is a companion app, <a href="/riplox-ig/">Riplox IG</a>, built the same way; and for everything else — YouTube and a thousand other sites — there is <a href="/riplox-desktop/">Riplox Desktop</a> on Windows.</p>
-        <h3>On a PC instead?</h3>
-        <p>If you want a TikTok video downloader for PC rather than a phone app, Riplox Desktop takes TikTok links alongside every other site, and downloads without the watermark in the same way. You can also share a TikTok from your phone to your PC and it downloads there — even if the PC is switched off at the time.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="padding-top:0">
-    <div class="wrap">
-      <div class="section-head reveal">
-        <h2>Questions people ask first</h2>
-      </div>
-      <div class="faq reveal">
-        <details>
-          <summary>Does it really remove the TikTok watermark?</summary>
-          <p>The saved file has no watermark, because the app requests the clean version rather than editing one out. Nothing is cropped, blurred or covered, so the video keeps its full frame and original quality.</p>
-        </details>
-        <details>
-          <summary>Is it free, and are there ads?</summary>
-          <p>Free, with no paid tier, no download limit and no account to create. Ads are how it stays free: a banner sits at the bottom of the home screen, one ad sits inside the download sheet when you share a video, a full-screen ad appears occasionally when you open the app from a share, and a short ad can show as the app opens — at most once an hour, never on your first two opens. You can also choose to watch a short ad for two ad-free hours, an early accent colour or your daily check-in. Nothing is ever shown over a video, and no ad interrupts a download in progress. It is open source, so all of this can be read in the code.</p>
-        </details>
-        <details>
-          <summary>Can it download photo and slideshow posts?</summary>
-          <p>Yes. A photo or slideshow post saves every image, not just the cover, and they land in <code>Pictures</code> on your phone.</p>
-        </details>
-        <details>
-          <summary>Where do saved videos go?</summary>
-          <p>Into your gallery, alongside your camera roll, so they appear in Photos and can be shared straight on. MP3 audio goes to your music folder. You do not need a file manager to go looking for anything.</p>
-        </details>
-        <details>
-          <summary>Does the download stop if I close the app?</summary>
-          <p>No. It carries on with the app closed and the screen off, and tells you as each file lands. Sharing several videos in a row queues them rather than losing them.</p>
-        </details>
-        <details>
-          <summary>Is it on Google Play?</summary>
-          <p>Yes. Install it straight from the Google Play listing and it updates itself like any other app. The APK is still on GitHub for anyone who prefers to install it that way, with a SHA-256 checksum published on every release.</p>
-        </details>
-        <details>
-          <summary>Can it save a private or friends-only video?</summary>
-          <p>Yes, if your own TikTok account can see it. Tap Connect TikTok and sign in on TikTok's own page; the login stays on your phone. It can never reach anything your account cannot already see, and it will say so rather than failing quietly.</p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <section class="cta-band">
-    <div class="wrap">
-      <div class="cta-inner reveal">
-        <h2>Get Riplox TT on your phone</h2>
-        <p>Install it from Google Play in one tap, or take the APK. Free, open source, no account.</p>
-        <a class="btn btn-ondark btn-lg" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.riploxtt" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" style="flex:none"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>Get it on Google Play</a>
-        <a class="btn btn-ondark-ghost btn-lg" href="https://github.com/xniperbuilds/riplox-tt/releases/latest/download/RiploxTT.apk" download
-           data-dl="xniperbuilds/riplox-tt" data-dl-file="RiploxTT.apk" data-dl-note="#dl-note-2">Download APK</a>
-        <p class="muted" style="margin-top:16px;font-size:.85rem;opacity:.8"><span id="dl-note-2"></span> If you take the APK instead, Chrome asks whether to keep it when the download finishes — choose Keep — and Android will ask you to allow installing from this source the first time — every release publishes a SHA-256 checksum so you can confirm the file is ours.</p>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="site-foot">
-  <div class="wrap">
-    <div class="foot-top">
-      <div class="foot-brand">
-        <a class="brand" href="/">
-          <svg class="mark" viewBox="0 0 100 100" aria-hidden="true" style="color:#8B7BF7"><path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/><line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="32" cy="72" r="6" fill="currentColor"/><circle cx="50" cy="76" r="6" fill="currentColor"/><circle cx="68" cy="72" r="6" fill="currentColor"/></svg>
+      <div class="lc-nav-bar">
+        <a class="brand-link" href="/">
+          <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+            <line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="32" cy="72" r="6" fill="currentColor"/>
+            <circle cx="50" cy="76" r="6" fill="currentColor"/>
+            <circle cx="68" cy="72" r="6" fill="currentColor"/>
+          </svg>
           <span><b>Xniper</b><span>Builds</span></span>
         </a>
-        <p>An independent studio building free web tools, browser games, Android apps and business desktop software.</p>
-      </div>
-      <div class="foot-cols">
-        <div class="foot-col">
-          <h5>Products</h5>
-          <a href="/xnipertools/">Xnipertools</a>
-          <a href="/xniperarcade/">XniperArcade</a>
-          <a href="/xniper-social-studio/">Xniper Social Studio</a>
-          <a href="/riplox/">Riplox</a>
-          <a href="/riplox-desktop/">Riplox Desktop</a>
-          <a href="/riplox-android/">Riplox for Android</a>
-          <a href="/riplox-tt/">Riplox TT</a>
-          <a href="/riplox-ig/">Riplox IG</a>
-          <a href="/cipherly/">Cipherly</a>
-          <a href="/jff/">JFF Stylish Name</a>
-          <a href="/jff-crosshair/">JFF Crosshair Pro</a>
-          <a href="/clutch/">Clutch</a>
-          <a href="/transport-ledger/">Transport Ledger</a>
-          <a href="/rent-ledger/">Rent Ledger</a>
-        </div>
-        <div class="foot-col">
-          <h5>Studio</h5>
+        <nav class="lc-links" aria-label="Primary navigation">
+          <a href="/#zone-software" aria-current="page">Software</a>
+          <a href="/#zone-tools">Tools</a>
+          <a href="/#zone-games">Games</a>
           <a href="/custom-software/">Custom Software</a>
           <a href="/open-source/">Open Source</a>
-          <a href="/#about">About</a>
+          <a href="/app-testing/">App Testing</a>
           <a href="/#contact">Contact</a>
-          <a href="/app-testing/">App testing</a>
-          <a href="/app-testing/#report">Report a bug</a>
-          <a href="/privacy/">Privacy</a>
-          <a href="/terms/">Terms</a>
-          <a href="https://github.com/xniperbuilds" target="_blank" rel="noopener">GitHub</a>
-        </div>
-        <div class="foot-col">
-          <h5>Live</h5>
-          <a href="https://xnipertools.com" target="_blank" rel="noopener">xnipertools.com</a>
-          <a href="https://xniperarcade.me" target="_blank" rel="noopener">xniperarcade.me</a>
+        </nav>
+        <div class="lc-header-right">
+          <div class="lc-theme-switcher" role="group" aria-label="Living Canvas theme">
+            <button type="button" class="lc-theme-btn" data-theme-pick="nebula" aria-pressed="true">Nebula</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="crystal" aria-pressed="false">Crystal</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="biolum" aria-pressed="false">Tide</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="dusk" aria-pressed="false">Dusk</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="alabaster" aria-pressed="false">Light</button>
+          </div>
+          <button type="button" class="lc-menu-btn" id="lc-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="lc-mobile-drawer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
         </div>
       </div>
     </div>
-    <div class="foot-bottom">
-      <span>© 2026 XniperBuilds. All rights reserved.</span>
-      <span><a href="/riplox-tt/privacy/" style="color:inherit">Privacy Policy</a></span>
-    </div>
-  </div>
-</footer>
+  </header>
 
-<script src="/main.js"></script>
+  <div class="lc-mobile-drawer" id="lc-mobile-drawer" hidden>
+    <a href="/#zone-software">Software</a>
+    <a href="/#zone-tools">Tools</a>
+    <a href="/#zone-games">Games</a>
+    <a href="/custom-software/">Custom Software</a>
+    <a href="/open-source/">Open Source</a>
+    <a href="/app-testing/">App Testing</a>
+    <a href="/#contact">Contact</a>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="glass-pane page-hero-card">
+          <div class="page-hero-grid">
+            <div>
+              <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="crumb-sep">/</span><a href="/riplox/">Riplox</a><span class="crumb-sep">/</span><span class="crumb-cur">Riplox TT</span></nav>
+              <span class="zone-tag zone-tag--sw num">ANDROID APP · LIVE ON GOOGLE PLAY</span>
+              <h1>TikTok Downloader Without Watermark for Android</h1>
+              <p class="page-lead">Riplox TT works with TikTok links to save watermark-free videos, photo slideshows, and MP3 audio straight to your Android gallery. Share a link or paste it in — no pop-up sites, no countdowns, and no account required.</p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.riploxtt" target="_blank" rel="noopener" data-magnetic data-field-btn>
+                  <span class="btn-inner">
+                    <span class="btn-lead-icon" aria-hidden="true">
+                      <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>
+                    </span>
+                    <span class="btn-label">Get it on Google Play</span>
+                  </span>
+                </a>
+                <a class="btn btn-secondary" href="https://github.com/xniperbuilds/riplox-tt/releases/latest/download/RiploxTT.apk" download data-dl="xniperbuilds/riplox-tt" data-dl-file="RiploxTT.apk" data-dl-note="#dl-note" data-magnetic data-field-btn>
+                  <span class="btn-inner"><span class="btn-label">Download APK</span></span>
+                </a>
+              </div>
+              <p class="hero-meta-row">Free (ad-supported) · Android 8.0+ · <span data-product-version="riplox-tt">v1.3.1</span> · Open source (GPL-3.0) · <a href="https://github.com/xniperbuilds/riplox-tt" target="_blank" rel="noopener">GitHub</a> · <a href="/riplox-tt/privacy/">Privacy policy</a></p>
+              <p class="dl-note-line num"><span id="dl-note"></span></p>
+            </div>
+            <div class="hero-emblem-stage">
+              <div class="hero-emblem-plate">
+                <img src="../logos/riplox-tt.png" alt="Riplox TT Android app icon — TikTok video downloader without watermark" width="154" height="154" fetchpriority="high">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="glass-pane reading-pane reading-pane--wide">
+          <h2>What is Riplox TT?</h2>
+          <div class="callout-glass">
+            <p><strong>Riplox TT</strong> (published on Google Play as <em>Riplox TT: Video Downloader</em> by XniperBuilds) is a free, open-source Android app for Android 8.0 and newer that works with TikTok links to save clean, watermark-free videos, full photo slideshows, and MP3 audio straight to your phone's gallery. It requires no XniperBuilds account, keeps your download history locally on your device, and stays free through Google AdMob ads with no paid tier or download cap.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Key features in Riplox TT</h2>
+          <p>Focused on one job — fast, reliable saves without browser clutter.</p>
+        </div>
+        <div class="glass-pane feat-glass-grid">
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><path d="M4 4l16 16"/></svg></div>
+            <h3>Clean video, no watermark</h3>
+            <p>Requests the watermark-free video in Best quality without cropping or blurring the frame.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+            <h3>MP3 audio &amp; balanced volume</h3>
+            <p>Extract MP3 audio in one tap, with automatic loudness repair for quiet clips without touching the picture.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M16 6l-4-4-4 4"/><path d="M12 2v14"/></svg></div>
+            <h3>Share to download</h3>
+            <p>Share any link straight from the TikTok app — a compact sheet shows live progress and Cancel right away.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="3" width="14" height="14" rx="2"/><path d="M3 7v12a2 2 0 0 0 2 2h12"/><circle cx="11.5" cy="7.5" r="1.5"/><path d="M21 13l-4-4-6 6"/></svg></div>
+            <h3>Photo &amp; slideshow posts</h3>
+            <p>Saves every slide from a photo post directly into Pictures instead of grabbing only the cover image.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 6h13M8 12h13M8 18h13"/><path d="M3 6h.01M3 12h.01M3 18h.01"/></svg></div>
+            <h3>Organized tabs &amp; batch queue</h3>
+            <p>Paste multiple links at once and track everything across Downloading, Downloaded, and Failed tabs with search.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg></div>
+            <h3>Background queue &amp; retry</h3>
+            <p>Downloads continue with the screen off, resume after drops, and offer one-tap Retry or Copy link on failure.</p>
+          </div>
+        </div>
+        <div class="glass-pane section-caliper">
+          <div class="caliper-rail num">
+            <span>Android 8.0+</span>
+            <span>Google Play</span>
+            <span>No watermark</span>
+            <span>MP3</span>
+            <span>Slideshows</span>
+            <span>Background queue</span>
+            <span>GPL-3.0</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>How to install and use Riplox TT</h2>
+          <p>Four steps from Google Play to your gallery.</p>
+        </div>
+        <div class="glass-pane steps-glass-rail">
+          <div class="step-cell">
+            <span class="step-num num">01</span>
+            <h3>Install from Google Play</h3>
+            <p>Open the official Google Play listing for Riplox TT and tap Install for automatic updates, or sideload the verified APK from GitHub.</p>
+          </div>
+          <div class="step-cell">
+            <span class="step-num num">02</span>
+            <h3>Share or paste a link</h3>
+            <p>Tap Share on a TikTok video and pick Riplox TT, or copy the link and open the app — the link box sits right at the top.</p>
+          </div>
+          <div class="step-cell">
+            <span class="step-num num">03</span>
+            <h3>Pick Best video or MP3</h3>
+            <p>Keep Best quality for full watermark-free video, or toggle MP3 when you only need the sound track.</p>
+          </div>
+          <div class="step-cell">
+            <span class="step-num num">04</span>
+            <h3>Open in your gallery</h3>
+            <p>Videos save to Movies/RiploxTT, audio to Music/RiploxTT, and photo slideshows to Pictures/RiploxTT.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>How it works, privacy &amp; Android permissions</h2>
+          <p>Plain technical facts — no hidden tracking, and open-source code you can inspect.</p>
+        </div>
+        <div class="glass-pane reading-pane reading-pane--wide">
+          <h3>Why an Android app beats web downloader sites</h3>
+          <p>Browser-based TikTok downloaders usually force you through pop-ups, countdowns, and redirect chains, then drop files into a generic Downloads folder your gallery misses. Riplox TT works directly from Android's share sheet, saves clean files into standard gallery folders, and normalizes quiet audio tracks in version 1.3.1 so saved clips play at a natural volume without altering the video picture.</p>
+          <h3>Privacy and data handling</h3>
+          <p>XniperBuilds collects no personal information and requires no account. Download history and settings remain only on your phone. To fetch the clean video address, Riplox TT sends only the TikTok link to an XniperBuilds lookup service that logs nothing and keeps no record of who requested it; your phone then downloads the media directly. If you use the optional Connect TikTok login for private posts you can already see, you sign in on TikTok's own page and the session stays in private on-device storage excluded from cloud backup. Because the app is free and carries Google AdMob ads, the Google Play Data Safety section discloses AdMob's device advertising ID and standard ad diagnostics (encrypted in transit). Full details live in the <a href="/riplox-tt/privacy/">Riplox TT privacy policy</a>.</p>
+          <h3>Android permissions explained</h3>
+          <ul>
+            <li><strong>Internet &amp; network state</strong> — needed to look up the link you share, download the media file, keep the download engine updated, and load ads.</li>
+            <li><strong>Notifications</strong> — shows live download progress and completion alerts while the app runs in the background.</li>
+            <li><strong>Storage (Android 9 and older only)</strong> — saves video, MP3, and slideshow files to your gallery folders.</li>
+          </ul>
+          <h3>Need Instagram or Windows too?</h3>
+          <p>Riplox TT intentionally focuses only on TikTok links. For Instagram Reels and carousels on Android, use <a href="/riplox-ig/">Riplox IG</a> (also on Google Play). For 1,000+ sites on Windows with phone-to-PC sending, use <a href="/riplox-desktop/">Riplox Desktop</a>, or browse every edition on the <a href="/riplox/">Riplox hub</a>.</p>
+          <p>Riplox TT is an independent app by XniperBuilds and is not affiliated with, endorsed by, or connected to TikTok or ByteDance Ltd. Download only content you have permission to save.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section" id="faq">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="glass-pane faq-glass">
+          <details class="faq-item">
+            <summary>Does Riplox TT really remove the TikTok watermark?</summary>
+            <p>The saved file has no watermark because Riplox TT requests the clean source version rather than editing a watermark out. Nothing is cropped, blurred, or covered, so the video keeps its full frame and best available quality.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Is Riplox TT free, and does it show ads?</summary>
+            <p>Riplox TT is free with no paid tier, no download cap, and no XniperBuilds account. It is funded by Google AdMob ads shown inside the app, and you can optionally watch a short ad for two ad-free hours. No ad is ever placed over a saved video or interrupts a running download.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can Riplox TT download TikTok photo and slideshow posts?</summary>
+            <p>Yes. When you share or paste a TikTok photo or slideshow link, Riplox TT saves every image in the post into <code>Pictures/RiploxTT</code> on your phone, not just the cover slide.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Where do saved TikTok videos and MP3 files go on Android?</summary>
+            <p>Saved videos go straight into your Android gallery under <code>Movies/RiploxTT</code>, MP3 audio files go to <code>Music/RiploxTT</code>, and photo posts go to <code>Pictures/RiploxTT</code>. Everything shows up in Photos and your music player without hunting through a file manager.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does a download stop if I close Riplox TT or lock the screen?</summary>
+            <p>No. Downloads run in a background queue with a live progress notification, survive closing the app and screen-off states, and auto-retry if your signal drops. Sharing several links in a row queues all of them.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Why did saved TikTok videos used to sound quiet, and is that fixed?</summary>
+            <p>The TikTok player boosts quiet clips during playback while the underlying file can sit much lower. Since version 1.3.1, Riplox TT normalizes quiet videos and MP3s to a normal listening level while leaving the video picture untouched.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can Riplox TT save private or friends-only videos?</summary>
+            <p>Only if your own TikTok account already has access to them. Tap the TikTok account button to sign in on TikTok's own page; the session stays in private storage on your phone and is never sent to XniperBuilds. Public videos require no login at all.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="glass-pane family-strip">
+          <div class="family-strip-head">
+            <span class="zone-tag zone-tag--sw num">MORE IN THE RIPLOX FAMILY</span>
+            <a class="link-action" href="/riplox/"><span class="link-action-text">All Riplox apps</span></a>
+          </div>
+          <div class="family-strip-grid">
+            <a class="family-mini-link" href="/riplox-ig/">
+              <strong>Riplox IG</strong>
+              <span>Instagram-only Android app on Google Play — Reels, video posts, carousels and stories.</span>
+              <span class="mini-go">View Riplox IG →</span>
+            </a>
+            <a class="family-mini-link" href="/riplox-android/">
+              <strong>Riplox for Android</strong>
+              <span>Ad-free, open-source downloader for over a thousand sites on Android (GitHub APK).</span>
+              <span class="mini-go">View Android app →</span>
+            </a>
+            <a class="family-mini-link" href="/riplox-desktop/">
+              <strong>Riplox Desktop</strong>
+              <span>Free Windows yt-dlp GUI up to 8K with encrypted phone-to-PC sending.</span>
+              <span class="mini-go">View Windows app →</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="glass-pane cta-glass-band">
+          <h2>Get Riplox TT on Google Play</h2>
+          <p>Install Riplox TT directly from Google Play for automatic updates, or grab the SHA-256 verified APK from GitHub. Free, open source, no account.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://play.google.com/store/apps/details?id=com.xniperbuilds.riploxtt" target="_blank" rel="noopener" data-magnetic data-field-btn>
+              <span class="btn-inner">
+                <span class="btn-lead-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"/></svg>
+                </span>
+                <span class="btn-label">Get it on Google Play</span>
+              </span>
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/xniperbuilds/riplox-tt/releases/latest/download/RiploxTT.apk" download data-dl="xniperbuilds/riplox-tt" data-dl-file="RiploxTT.apk" data-dl-note="#dl-note-2" data-magnetic data-field-btn>
+              <span class="btn-inner"><span class="btn-label">Download APK</span></span>
+            </a>
+          </div>
+          <p class="cta-footnote"><span id="dl-note-2"></span> Installing from Google Play handles updates automatically. If you sideload the APK from GitHub instead, choose Keep in Chrome and verify the release SHA-256 checksum.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lc-footer">
+    <div class="wrap">
+      <div class="glass-pane lc-foot-glass">
+        <div class="lc-foot-grid">
+          <div>
+            <a class="brand-link" href="/">
+              <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+                <path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+                <line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="32" cy="72" r="6" fill="currentColor"/>
+                <circle cx="50" cy="76" r="6" fill="currentColor"/>
+                <circle cx="68" cy="72" r="6" fill="currentColor"/>
+              </svg>
+              <span><b>Xniper</b><span>Builds</span></span>
+            </a>
+            <p class="foot-about-text">Independent studio building free web tools, instant browser games, Android apps, and offline desktop software.</p>
+          </div>
+          <div>
+            <h4>Software</h4>
+            <ul>
+              <li><a href="/brigata/">Brigata</a></li>
+              <li><a href="/riplox/">Riplox</a></li>
+              <li><a href="/riplox-desktop/">Riplox Desktop</a></li>
+              <li><a href="/riplox-android/">Riplox for Android</a></li>
+              <li><a href="/riplox-tt/">Riplox TT</a></li>
+              <li><a href="/riplox-ig/">Riplox IG</a></li>
+              <li><a href="/transport-ledger/">Transport Ledger</a></li>
+              <li><a href="/orvia/privacy/">Orvia</a></li>
+              <li><a href="/cipherly/">Cipherly</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Tools &amp; Games</h4>
+            <ul>
+              <li><a href="/xnipertools/">Xnipertools</a></li>
+              <!-- SWAP-SLOT:tools-secondary-product -->
+              <li><a href="/xniper-social-studio/">Xniper Social Studio</a></li>
+              <li><a href="/xniperarcade/">XniperArcade</a></li>
+              <li><a href="/clutch/">Clutch</a></li>
+              <li><a href="/jff/">JFF Stylish Name</a></li>
+              <li><a href="/jff-crosshair/">JFF Crosshair Pro</a></li>
+              <li><a href="https://xnipertools.com" target="_blank" rel="noopener">xnipertools.com ↗</a></li>
+              <li><a href="https://xniperarcade.me" target="_blank" rel="noopener">xniperarcade.me ↗</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Studio</h4>
+            <ul>
+              <li><a href="/custom-software/">Custom Software</a></li>
+              <li><a href="/open-source/">Open Source</a></li>
+              <li><a href="/app-testing/">App Testing</a></li>
+              <li><a href="/app-testing/#report">Report a bug</a></li>
+              <li><a href="/privacy/">Privacy</a></li>
+              <li><a href="/terms/">Terms</a></li>
+              <li><a href="https://github.com/xniperbuilds" target="_blank" rel="noopener">GitHub ↗</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="lc-foot-bottom">
+          <span>© 2026 XniperBuilds. All rights reserved.</span>
+          <span class="mono"><a href="/riplox-tt/privacy/">Privacy Policy</a></span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script type="module" src="../js/canvas.js"></script>
+<script type="module" src="../js/site.js"></script>
 </body>
 </html>

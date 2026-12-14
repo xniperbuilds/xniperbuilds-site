@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="900" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="fbSky" cx="50%" cy="34%" r="72%">
+      <stop offset="0%" stop-color="#141B36"/>
+      <stop offset="55%" stop-color="#0A0F22"/>
+      <stop offset="100%" stop-color="#070A16"/>
+    </radialGradient>
+    <radialGradient id="fbBlueGlow" cx="52%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#5ED0FF" stop-opacity="0.48"/>
+      <stop offset="45%" stop-color="#1E6BFF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#1E6BFF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fbRedGlow" cx="48%" cy="46%" r="54%">
+      <stop offset="0%" stop-color="#FF9C38" stop-opacity="0.5"/>
+      <stop offset="45%" stop-color="#E03E0B" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#E03E0B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fbRockL" x1="15%" y1="12%" x2="88%" y2="90%">
+      <stop offset="0%" stop-color="#525B6E"/>
+      <stop offset="48%" stop-color="#282E3B"/>
+      <stop offset="100%" stop-color="#10141D"/>
+    </linearGradient>
+    <linearGradient id="fbRockR" x1="18%" y1="10%" x2="86%" y2="90%">
+      <stop offset="0%" stop-color="#5A5550"/>
+      <stop offset="50%" stop-color="#2E2B2A"/>
+      <stop offset="100%" stop-color="#121114"/>
+    </linearGradient>
+    <linearGradient id="fbBlueFlame" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#E6F8FF" stop-opacity="0.88"/>
+      <stop offset="35%" stop-color="#3FB8FF" stop-opacity="0.65"/>
+      <stop offset="75%" stop-color="#1357E8" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0B2E8A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fbRedFlame" x1="50%" y1="100%" x2="50%" y2="0%">
+      <stop offset="0%" stop-color="#FFF0BC" stop-opacity="0.88"/>
+      <stop offset="35%" stop-color="#FF7F24" stop-opacity="0.66"/>
+      <stop offset="75%" stop-color="#D93208" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7A1204" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="fbBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+  </defs>
+
+  <rect width="1440" height="900" fill="url(#fbSky)"/>
+
+  <!-- Atmospheric particle wave ribbon -->
+  <g fill="#7C8BFF" opacity="0.45">
+    <circle cx="94" cy="312" r="1.8"/><circle cx="152" cy="296" r="1.4"/><circle cx="218" cy="328" r="2"/>
+    <circle cx="290" cy="282" r="1.5"/><circle cx="362" cy="318" r="1.7"/><circle cx="448" cy="292" r="1.6"/>
+    <circle cx="534" cy="336" r="2.1"/><circle cx="614" cy="284" r="1.5"/><circle cx="696" cy="308" r="1.8"/>
+    <circle cx="778" cy="274" r="1.4"/><circle cx="854" cy="318" r="1.9"/><circle cx="942" cy="272" r="1.6"/>
+    <circle cx="1028" cy="298" r="2"/><circle cx="1116" cy="256" r="1.5"/><circle cx="1202" cy="284" r="1.8"/>
+    <circle cx="1286" cy="260" r="1.4"/><circle cx="1364" cy="292" r="1.9"/>
+  </g>
+  <g fill="#38BDF8" opacity="0.4">
+    <circle cx="122" cy="348" r="1.5"/><circle cx="256" cy="356" r="1.8"/><circle cx="408" cy="364" r="1.4"/>
+    <circle cx="574" cy="322" r="1.9"/><circle cx="732" cy="346" r="1.5"/><circle cx="896" cy="294" r="1.7"/>
+    <circle cx="1068" cy="324" r="1.4"/><circle cx="1240" cy="310" r="1.8"/><circle cx="1332" cy="338" r="1.5"/>
+  </g>
+
+  <!-- Subtle distant meteorites -->
+  <path d="M204 246 L236 232 L262 254 L256 286 L224 298 L196 278 Z" fill="#232836" opacity="0.88"/>
+  <path d="M624 256 L666 244 L694 274 L684 316 L644 328 L614 294 Z" fill="#262C3A" opacity="0.92"/>
+  <path d="M774 366 L802 358 L820 388 L806 416 L776 404 Z" fill="#202634" opacity="0.84"/>
+  <path d="M1238 228 L1274 218 L1290 246 L1264 270 L1232 256 Z" fill="#232836" opacity="0.86"/>
+
+  <!-- Left hero meteorite with subtle blue ember glow & flame wisps -->
+  <ellipse cx="406" cy="286" rx="110" ry="86" fill="url(#fbBlueGlow)"/>
+  <g filter="url(#fbBlur)" opacity="0.72">
+    <path d="M398 286 C394 248 416 226 412 198 C428 224 434 252 426 288 Z" fill="url(#fbBlueFlame)"/>
+    <path d="M418 294 C424 264 444 246 446 218 C456 248 452 274 438 302 Z" fill="url(#fbBlueFlame)"/>
+  </g>
+  <path d="M332 308 L354 268 L404 258 L448 278 L462 324 L438 366 L384 378 L338 352 Z" fill="url(#fbRockL)"/>
+  <ellipse cx="378" cy="316" rx="20" ry="15" fill="#151924" opacity="0.76"/>
+  <ellipse cx="422" cy="338" rx="14" ry="11" fill="#121620" opacity="0.72"/>
+  <path d="M412 276 Q430 292 438 318" fill="none" stroke="#62D4FF" stroke-width="2.2" stroke-linecap="round" opacity="0.78"/>
+  <path d="M424 282 Q442 296 446 312" fill="none" stroke="#E8F9FF" stroke-width="1.2" stroke-linecap="round" opacity="0.85"/>
+
+  <!-- Right hero meteorite with subtle red-orange wood flame & ember cracks -->
+  <ellipse cx="1018" cy="272" rx="116" ry="92" fill="url(#fbRedGlow)"/>
+  <g filter="url(#fbBlur)" opacity="0.76">
+    <path d="M1006 274 C998 232 1022 212 1018 182 C1038 210 1044 240 1034 276 Z" fill="url(#fbRedFlame)"/>
+    <path d="M984 282 C982 250 1000 232 996 206 C1012 232 1014 258 1004 286 Z" fill="url(#fbRedFlame)"/>
+  </g>
+  <path d="M948 304 L978 260 L1036 250 L1088 278 L1098 326 L1068 370 L1006 378 L954 348 Z" fill="url(#fbRockR)"/>
+  <ellipse cx="1008" cy="322" rx="22" ry="16" fill="#161418" opacity="0.78"/>
+  <ellipse cx="1056" cy="306" rx="15" ry="12" fill="#141216" opacity="0.72"/>
+  <path d="M986 274 Q1008 288 1024 310" fill="none" stroke="#FF6A1A" stroke-width="2.3" stroke-linecap="round" opacity="0.82"/>
+  <path d="M998 268 Q1016 280 1028 294" fill="none" stroke="#FFE9A8" stroke-width="1.2" stroke-linecap="round" opacity="0.88"/>
+</svg>
