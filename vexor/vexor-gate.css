@@ -1,0 +1,144 @@
+/* Vexor entry page on xniperbuilds.com — uses the site's theme variables, with safe fallbacks. */
+.vg-body {
+  --accent: #2DD4BF;
+  --accent-bright: #5EEAD4;
+  --on-accent: #0B1410;
+  --bg: #0F1213;
+  --ink: #EAECEA;
+  --ink-muted: #A7B0AD;
+  margin: 0;
+  min-height: 100vh;
+  background:
+    radial-gradient(900px 500px at 15% -10%, color-mix(in srgb, var(--accent, #2DD4BF) 28%, transparent), transparent 60%),
+    radial-gradient(700px 420px at 110% 110%, color-mix(in srgb, #14B8A6 14%, transparent), transparent 60%),
+    var(--bg, #070A16);
+  color: var(--ink, #F2F5FF);
+  font-family: Inter, system-ui, sans-serif;
+}
+.vg-main {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 24px 20px 48px;
+  display: grid;
+  gap: 16px;
+}
+.vg-back {
+  color: var(--ink-muted, #B4C0DE);
+  text-decoration: none;
+  font-size: 14px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}
+.vg-back:hover { color: var(--ink, #F2F5FF); }
+.vg-card,
+.vg-connect {
+  background: color-mix(in srgb, var(--ink, #F2F5FF) 5%, transparent);
+  border: 1px solid color-mix(in srgb, var(--ink, #F2F5FF) 12%, transparent);
+  border-radius: 20px;
+  padding: 28px 24px;
+  box-shadow: 0 1px 0 color-mix(in srgb, #fff 8%, transparent) inset, 0 24px 60px -30px rgba(0, 0, 0, .6);
+  backdrop-filter: blur(10px);
+}
+.vg-kicker {
+  margin: 0 0 6px;
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--accent-bright, #5EEAD4);
+}
+.vg-title {
+  margin: 0;
+  font-family: Sora, Inter, sans-serif;
+  font-size: clamp(36px, 8vw, 48px);
+  line-height: 1.05;
+  font-weight: 700;
+}
+.vg-lead {
+  margin: 8px 0 20px;
+  font-size: 17px;
+  color: var(--ink-muted, #B4C0DE);
+}
+.vg-list {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.vg-list li { display: flex; gap: 10px; }
+.vg-dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  margin-top: 8px;
+  border-radius: 50%;
+  background: #2DD4BF;
+}
+.vg-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  border-radius: 12px;
+  background: var(--accent, #2DD4BF);
+  color: var(--on-accent, #0B1410);
+  font-family: Sora, Inter, sans-serif;
+  font-weight: 600;
+  font-size: 17px;
+  text-decoration: none;
+  transition: transform .15s ease, filter .15s ease;
+}
+.vg-btn:hover { filter: brightness(1.08); }
+.vg-btn:active { transform: translateY(1px); }
+.vg-btn:focus-visible,
+.vg-chip:focus-visible,
+.vg-back:focus-visible {
+  outline: 3px solid #2DD4BF;
+  outline-offset: 3px;
+}
+.vg-note {
+  margin: 10px 0 0;
+  text-align: center;
+  font-size: 13px;
+  color: var(--ink-muted, #B4C0DE);
+}
+.vg-connect { padding: 20px 24px; }
+.vg-connect-title {
+  margin: 0;
+  font-family: Sora, Inter, sans-serif;
+  font-size: 18px;
+}
+.vg-connect-text {
+  margin: 4px 0 14px;
+  font-size: 14px;
+  color: var(--ink-muted, #B4C0DE);
+}
+.vg-connect-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.vg-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 46px;
+  border-radius: 10px;
+  font-weight: 600;
+  font-size: 14px;
+  text-decoration: none;
+  color: #0B1410;
+}
+.vg-chip-wa { background: #25D366; }
+.vg-chip-tg { background: #29A9EB; }
+@media (max-width: 360px) {
+  .vg-connect-row { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vg-btn { transition: none; }
+}
