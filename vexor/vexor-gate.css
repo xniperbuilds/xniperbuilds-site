@@ -69,15 +69,8 @@
   font-size: 15px;
   line-height: 1.5;
 }
-.vg-list li { display: flex; gap: 10px; }
-.vg-dot {
-  flex: none;
-  width: 8px;
-  height: 8px;
-  margin-top: 8px;
-  border-radius: 50%;
-  background: #2DD4BF;
-}
+.vg-list li { display: flex; gap: 12px; align-items: center; }
+.vg-list img { flex: none; width: 40px; height: 40px; }
 .vg-btn {
   display: flex;
   align-items: center;
@@ -92,7 +85,7 @@
   text-decoration: none;
   transition: transform .15s ease, filter .15s ease;
 }
-.vg-btn:hover { filter: brightness(1.08); }
+@media (hover: hover) { .vg-btn:hover { filter: brightness(1.08); } .vg-btn-ghost:hover { background: color-mix(in srgb, var(--accent) 10%, transparent); filter: none; } }
 .vg-btn:active { transform: translateY(1px); }
 .vg-btn:focus-visible,
 .vg-chip:focus-visible,
@@ -141,4 +134,45 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .vg-btn { transition: none; }
+}
+
+/* Two-part hero: words on the left, the teal 3-D object on a glowing stage on the right */
+.vg-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+}
+.vg-stage {
+  position: relative;
+  width: 132px;
+  height: 132px;
+  display: grid;
+  place-items: center;
+}
+.vg-stage::before {
+  content: "";
+  position: absolute;
+  inset: 12% 6% 0;
+  border-radius: 50%;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--accent) 38%, transparent), transparent);
+}
+.vg-stage img { position: relative; width: 132px; height: 132px; object-fit: contain; }
+.vg-lead { margin-bottom: 0; }
+.vg-list { margin-top: 20px; }
+
+/* Two buttons: Vexor first, XniperBuilds second */
+.vg-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.vg-btn-ghost {
+  background: transparent;
+  color: var(--accent-bright);
+  border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent);
+}
+@media (max-width: 420px) {
+  .vg-actions { grid-template-columns: 1fr; }
+  .vg-stage, .vg-stage img { width: 96px; height: 96px; }
 }
