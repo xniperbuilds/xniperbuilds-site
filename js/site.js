@@ -40,11 +40,11 @@ export const SITE_PRODUCTS = {
   'riplox-desktop': {
     name: 'Riplox Desktop',
     platform: 'Windows 10 & 11 (64-bit)',
-    version: '1.8.0',
+    version: '1.8.1',
     status: 'live-github',
-    cardTag: 'WIN · v1.8.0',
+    cardTag: 'WIN · v1.8.1',
     cardTagClass: '',
-    heroTag: 'WINDOWS 10 & 11 · v1.8.0 · GPL-3.0',
+    heroTag: 'WINDOWS 10 & 11 · v1.8.1 · GPL-3.0',
     repo: 'xniperbuilds/riplox-desktop',
   },
   'riplox-android': {
