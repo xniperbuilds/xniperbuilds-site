@@ -493,7 +493,7 @@
     voice: {
       taskTitle: "Keep offline voice packs checksum-verified with custom drive folder",
       turns: [
-        { agent: "claude", name: "Claude Code", round: "Round 1", text: "Keep the installer at ~6.8 MB by downloading optional voice packs on demand and verifying SHA-256 before unpack." },
+        { agent: "claude", name: "Claude Code", round: "Round 1", text: "Keep the installer at ~6.1 MB by downloading optional voice packs on demand and verifying SHA-256 before unpack." },
         { agent: "codex", name: "OpenAI Codex", round: "Round 1", text: "Check free disk space (2x pack size + 2 GB) first and allow an optional secondary drive folder like D:\\BrigataVoice." },
         { agent: "gemini", name: "Gemini CLI", round: "Round 2", text: "Fall back cleanly to Windows built-in offline English (Win+H) when no pack is downloaded and delete temp audio clips right away." },
       ],
@@ -702,7 +702,7 @@
     health: {
       title: "14 Themes & Laptop PC Health",
       desc: "Ships with 14 readable themes (Obsidian default) plus VS Code and Obsidian theme import with automatic contrast checks. Monitor free RAM, drive space, Battery Saver caps, and Brigata-only background processes.",
-      facts: ["14 WCAG-checked themes", "VS Code / Obsidian import", "Battery Saver caps", "6.8 MB installer"],
+      facts: ["14 WCAG-checked themes", "VS Code / Obsidian import", "Battery Saver caps", "6.1 MB installer"],
     },
   };
 
@@ -754,135 +754,4 @@
       }
     });
   });
-
-  /* ------------------------------------------------------------------------
-     10. ACT IX — Early Access Request Form (Web3Forms)
-     ------------------------------------------------------------------------ */
-  const W3KEY = "40acba38-946d-4b86-b378-d6985ee4fbc7";
-  const eaForm = document.getElementById("early-access-form");
-  const eaEmail = document.getElementById("ea-email");
-  const eaName = document.getElementById("ea-name");
-  const eaUse = document.getElementById("ea-use");
-  const eaBot = document.getElementById("ea-bot");
-  const eaEmailErr = document.getElementById("ea-email-err");
-  const eaSubmit = document.getElementById("ea-submit");
-  const eaStatus = document.getElementById("ea-status");
-  const eaStatusText = document.getElementById("ea-status-text");
-  const eaRetry = document.getElementById("ea-retry");
-
-  if (eaForm && eaEmail && eaSubmit && eaStatus && eaStatusText) {
-    let eaSending = false;
-    const origSubmitLabel = eaSubmit.textContent.trim() || "Get early access";
-
-    function setEmailError(msg) {
-      if (msg) {
-        eaEmail.setAttribute("aria-invalid", "true");
-        if (eaEmailErr) {
-          eaEmailErr.textContent = msg;
-          eaEmailErr.hidden = false;
-        }
-      } else {
-        eaEmail.removeAttribute("aria-invalid");
-        if (eaEmailErr) {
-          eaEmailErr.textContent = "";
-          eaEmailErr.hidden = true;
-        }
-      }
-    }
-
-    function setFormStatus(kind, msg) {
-      if (!kind) {
-        eaStatus.hidden = true;
-        eaStatus.className = "ea-status";
-        eaStatusText.textContent = "";
-        if (eaRetry) eaRetry.hidden = true;
-        return;
-      }
-      eaStatus.hidden = false;
-      eaStatus.className = `ea-status ${kind === "ok" ? "is-ok" : "is-err"}`;
-      eaStatusText.textContent = msg;
-      if (eaRetry) eaRetry.hidden = kind !== "err";
-    }
-
-    eaEmail.addEventListener("input", () => {
-      if (eaEmail.getAttribute("aria-invalid") === "true") {
-        setEmailError("");
-      }
-    });
-
-    function submitEarlyAccess() {
-      if (eaSending) return;
-      if (eaBot && eaBot.checked) return;
-
-      const email = eaEmail.value.trim();
-      const name = eaName ? eaName.value.trim() : "";
-      const useCase = eaUse ? eaUse.value.trim() : "";
-
-      if (!email) {
-        setEmailError("Please enter your email address.");
-        setFormStatus("", "");
-        eaEmail.focus();
-        return;
-      }
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-        setEmailError("Please enter a valid email address.");
-        setFormStatus("", "");
-        eaEmail.focus();
-        return;
-      }
-
-      setEmailError("");
-      setFormStatus("", "");
-      eaSending = true;
-      eaSubmit.disabled = true;
-      eaSubmit.setAttribute("aria-busy", "true");
-      eaSubmit.textContent = "Sending…";
-
-      fetch("https://api.web3forms.com/submit", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          access_key: W3KEY,
-          subject: "Brigata early access - " + email,
-          from_name: "XniperBuilds Brigata Early Access",
-          email: email,
-          name: name || "—",
-          use_case: useCase || "—",
-        }),
-      })
-        .then((res) => {
-          if (!res.ok) throw new Error("HTTP " + res.status);
-          return res.json();
-        })
-        .then((data) => {
-          if (data && data.success) {
-            eaForm.reset();
-            setEmailError("");
-            setFormStatus("ok", "You're on the list - check your email soon");
-          } else {
-            setFormStatus("err", "Could not send right now — please try again.");
-          }
-        })
-        .catch(() => {
-          setFormStatus("err", "Could not send right now — please try again.");
-        })
-        .finally(() => {
-          eaSending = false;
-          eaSubmit.disabled = false;
-          eaSubmit.setAttribute("aria-busy", "false");
-          eaSubmit.textContent = origSubmitLabel;
-        });
-    }
-
-    eaForm.addEventListener("submit", (e) => {
-      e.preventDefault();
-      submitEarlyAccess();
-    });
-
-    if (eaRetry) {
-      eaRetry.addEventListener("click", () => {
-        submitEarlyAccess();
-      });
-    }
-  }
 })();

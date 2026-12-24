@@ -138,11 +138,11 @@ export const SITE_PRODUCTS = {
   brigata: {
     name: 'Brigata',
     platform: 'Windows 10 & 11 + Android',
-    version: null,
-    status: 'early-access',
-    cardTag: 'WIN + ANDROID · EARLY ACCESS',
-    cardTagClass: '',
-    repo: null,
+    version: '0.2.0',
+    status: 'live-github',
+    cardTag: 'WIN + ANDROID · v0.2.0',
+    cardTagClass: 'cell-tag--open',
+    repo: 'xniperbuilds/brigata',
   },
   clutch: {
     name: 'Clutch',

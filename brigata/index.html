@@ -11,8 +11,8 @@
 </script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brigata — Command your crew | Early Access | XniperBuilds</title>
-<meta name="description" content="Brigata — Command your crew. One deck for every coding agent on your PC. Request early access to the local-first Windows app and E2EE phone companion.">
+<title>Brigata — Command your crew | Free for Windows | XniperBuilds</title>
+<meta name="description" content="Brigata — Command your crew. One deck for every coding agent on your PC. Free, open-source Windows app with an encrypted phone companion. Download v0.2.0.">
 <link rel="canonical" href="https://xniperbuilds.com/brigata/">
 <link rel="icon" href="assets/brand/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
@@ -26,8 +26,8 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="XniperBuilds">
 <meta property="og:url" content="https://xniperbuilds.com/brigata/">
-<meta property="og:title" content="Brigata — Command your crew. | Early Access">
-<meta property="og:description" content="One deck for every coding agent on your PC. Request early access to Brigata — local-first Windows app and E2EE phone companion for Claude Code, Codex, and Gemini CLI.">
+<meta property="og:title" content="Brigata — Command your crew.">
+<meta property="og:description" content="One deck for every coding agent on your PC. Free, open-source Windows app and encrypted phone companion for Claude Code, Codex, and Gemini CLI.">
 <meta property="og:image" content="https://xniperbuilds.com/brigata/assets/brand/og-1200x630.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -35,8 +35,8 @@
 
 <!-- Twitter / X Card -->
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Brigata — Command your crew. | Early Access">
-<meta name="twitter:description" content="One deck for every coding agent on your PC. Request early access to Brigata — plan-first gates, isolated git copies, and E2EE phone control for your local CLIs.">
+<meta name="twitter:title" content="Brigata — Command your crew.">
+<meta name="twitter:description" content="One deck for every coding agent on your PC. Free and open source — plan-first gates, isolated git copies, and encrypted phone control for your local CLIs.">
 <meta name="twitter:image" content="https://xniperbuilds.com/brigata/assets/brand/og-1200x630.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -53,11 +53,15 @@
       "name": "Brigata",
       "alternateName": "Brigata Command Deck",
       "slogan": "Command your crew.",
-      "description": "Brigata — Command your crew. One deck for every coding agent on your PC. Early access local-first Windows desktop command deck and end-to-end encrypted Android/web phone companion for locally installed coding agents including Claude Code, OpenAI Codex, Gemini CLI, Cursor CLI, and custom CLIs. Open source coming soon.",
+      "description": "Brigata — Command your crew. One deck for every coding agent on your PC. Free, open-source, local-first Windows desktop command deck and end-to-end encrypted Android/web phone companion for locally installed coding agents including Claude Code, OpenAI Codex, Gemini CLI, Cursor CLI, and custom CLIs.",
       "url": "https://xniperbuilds.com/brigata/",
       "image": "https://xniperbuilds.com/brigata/assets/brand/og-1200x630.png",
       "operatingSystem": "Windows 10, Windows 11, Android",
       "applicationCategory": "DeveloperApplication",
+      "softwareVersion": "0.2.0",
+      "downloadUrl": "https://github.com/xniperbuilds/brigata/releases/download/v0.2.0/Brigata_0.2.0_x64-setup.exe",
+      "license": "https://github.com/xniperbuilds/brigata/blob/main/LICENSE",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
       "author": {
         "@type": "Organization",
         "name": "XniperBuilds",
@@ -86,7 +90,7 @@
         },
         {
           "@type": "Question",
-          "name": "Why is the Windows app only around 6.8 MB?",
+          "name": "Why is the Windows app only around 6.1 MB?",
           "acceptedAnswer": {
             "@type": "Answer",
             "text": "Brigata is built with Rust and Tauri v2 using Windows WebView2 instead of bundling Chromium or gigabytes of speech weights. Optional offline voice packs download on demand with SHA-256 verification."
@@ -97,7 +101,7 @@
           "name": "Why does Windows SmartScreen show an Unknown publisher warning?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Early access builds are unsigned while code signing is being set up. Click More info and Run anyway, and verify the SHA-256 checksum included with your private early access download link."
+            "text": "This release is unsigned while code signing is being set up. Click More info and Run anyway, and check the file against SHA256SUMS.txt on the GitHub release page."
           }
         },
         {
@@ -129,7 +133,7 @@
           "name": "Is macOS or Linux supported?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Early access targets Windows 10 and 11 (including WSL agents) plus an Android phone companion and cross-platform web PWA. Community interest guides future macOS and Linux ports."
+            "text": "Version 0.2.0 targets Windows 10 and 11 (including WSL agents) plus an Android phone companion and cross-platform web PWA. Community interest guides future macOS and Linux ports."
           }
         }
       ]
@@ -208,8 +212,8 @@
         <span class="theme-hint">Same themes as the app</span>
         <span class="sr-only" id="theme-live" aria-live="polite"></span>
       </div>
-      <a class="btn btn-primary btn-compact" href="#early-access">
-        Get early access
+      <a class="btn btn-primary btn-compact" href="#download">
+        Download
       </a>
       <button type="button" class="nav-menu-btn" id="nav-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
@@ -229,8 +233,8 @@
   <a href="#privacy">Local-first privacy</a>
   <a href="#faq">FAQ</a>
   <div class="drawer-ctas">
-    <a class="btn btn-primary" href="#early-access">Get early access</a>
-    <span class="early-status-pill mono"><span class="status-dot-subtle" aria-hidden="true"></span>Open source — coming soon</span>
+    <a class="btn btn-primary" href="#download">Download</a>
+    <a class="btn btn-secondary" href="https://github.com/xniperbuilds/brigata">View source on GitHub</a>
   </div>
 </div>
 
@@ -243,9 +247,9 @@
       <div class="hero-telemetry-top mono">
         <span class="telemetry-live">
           <span class="pulse-dot" aria-hidden="true"></span>
-          BRIGATA · EARLY ACCESS · OPEN SOURCE COMING SOON
+          BRIGATA V0.2.0 · FREE · OPEN SOURCE
         </span>
-        <span>WINDOWS 10/11 (~6.8 MB) · ANDROID (~305 KB) · LOCAL-FIRST</span>
+        <span>WINDOWS 10/11 (~6.1 MB) · ANDROID (~326 KB) · LOCAL-FIRST</span>
       </div>
 
       <!-- Real WebGL2 3D Chorus B Mark + Orbiting Agent Formation -->
@@ -281,16 +285,13 @@
         </h1>
         <p class="hero-pitch">One deck for every coding agent on your PC.</p>
         <div class="hero-ctas">
-          <a class="btn btn-primary" data-magnetic href="#early-access">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
-            Get early access
+          <a class="btn btn-primary" data-magnetic href="https://github.com/xniperbuilds/brigata/releases/download/v0.2.0/Brigata_0.2.0_x64-setup.exe">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"/></svg>
+            Download for Windows
           </a>
-          <span class="early-status-pill mono">
-            <span class="status-dot-subtle" aria-hidden="true"></span>
-            Open source — coming soon
-          </span>
+          <a class="btn btn-secondary" href="https://github.com/xniperbuilds/brigata">View source on GitHub</a>
         </div>
-        <p class="hero-meta-line mono">Rust + Tauri v2 · Private Early Access · Works with Claude Code, Codex, Gemini CLI &amp; more · Zero telemetry</p>
+        <p class="hero-meta-line mono">v0.2.0 · MIT license · Works with Claude Code, Codex, Gemini CLI &amp; more · Zero telemetry</p>
       </div>
     </div>
   </section>
@@ -854,7 +855,7 @@
 
           <div class="phone-specs">
             <div class="phone-spec-cell">
-              <span class="phone-spec-val num">~305 KB</span>
+              <span class="phone-spec-val num">~326 KB</span>
               <span class="phone-spec-lbl">Android companion APK + web PWA</span>
             </div>
             <div class="phone-spec-cell">
@@ -889,7 +890,7 @@
           <span class="coord-tag">06 / PRIVACY &amp; ARCHITECTURE</span>
           <h2>Local-first down to the database and credential store.</h2>
         </div>
-        <p>No Brigata account, no cloud database, and zero telemetry. Built to be audited — open-source repo coming soon.</p>
+        <p>No Brigata account, no cloud database, and zero telemetry. Built to be audited: the full source is on GitHub.</p>
       </div>
 
       <div class="privacy-matrix reveal-up">
@@ -919,14 +920,14 @@
 
         <div class="privacy-cell">
           <span class="cell-idx">05 / LAPTOP ENGINEERING</span>
-          <h3>~6.8 MB Rust + Tauri v2 footprint</h3>
+          <h3>~6.1 MB Rust + Tauri v2 footprint</h3>
           <p>Zero Electron bloat. Includes Battery Saver parallel caps, free-memory pause guards, and Brigata-only process cleanup.</p>
         </div>
 
         <div class="privacy-cell">
-          <span class="cell-idx">06 / EARLY ACCESS NOTE</span>
-          <h3>Windows SmartScreen on Early Access builds</h3>
-          <p>Early access builds are unsigned while code signing lands. Click More info → Run anyway and verify the SHA-256 checksum sent with your private link.</p>
+          <span class="cell-idx">06 / FIRST INSTALL</span>
+          <h3>Windows SmartScreen may ask first</h3>
+          <p>This release is unsigned while code signing is being set up. Click More info → Run anyway, and check the file against SHA256SUMS.txt on GitHub.</p>
         </div>
       </div>
     </div>
@@ -954,12 +955,12 @@
             <p>No. Brigata runs the CLIs already installed on your PC (Claude Code, Codex, Gemini CLI, Cursor, Ollama, or custom CLIs).</p>
           </details>
           <details class="faq-item">
-            <summary>Why is the Windows app only ~6.8 MB?</summary>
+            <summary>Why is the Windows app only ~6.1 MB?</summary>
             <p>Built with Rust, Tauri v2, and WebView2 instead of bundling Chromium. Optional offline voice packs download on demand.</p>
           </details>
           <details class="faq-item">
             <summary>Why does Windows SmartScreen show "Unknown publisher"?</summary>
-            <p>Early access builds are unsigned while code signing is set up. Click More info → Run anyway, and verify the SHA-256 checksum included with your private download link.</p>
+            <p>This release is unsigned while code signing is being set up. Click More info → Run anyway, and check the file against SHA256SUMS.txt on GitHub.</p>
           </details>
           <details class="faq-item">
             <summary>How does the phone companion work if Brigata is local-first?</summary>
@@ -975,7 +976,7 @@
           </details>
           <details class="faq-item">
             <summary>Is macOS or Linux supported?</summary>
-            <p>Early access targets Windows 10/11 (with WSL agents) plus the Android companion and web PWA. Community interest guides macOS and Linux ports.</p>
+            <p>Version 0.2.0 targets Windows 10/11 (with WSL agents) plus the Android companion and web PWA. Community interest guides macOS and Linux ports.</p>
           </details>
         </div>
       </div>
@@ -983,60 +984,23 @@
   </section>
 
   <!-- ======================================================================
-       ACT IX — EARLY ACCESS FORM & CREDITS FOOTER
+       ACT IX — DOWNLOAD & CREDITS FOOTER
        ====================================================================== -->
-  <section class="closing-band" id="early-access" aria-labelledby="early-access-heading">
+  <section class="closing-band" id="download" aria-labelledby="download-heading">
     <div class="wrap">
       <div class="closing-inner reveal-up">
-        <span class="coord-tag">08 / EARLY ACCESS · PRIVATE BUILD</span>
-        <h2 id="early-access-heading">Get early access to Brigata.</h2>
-        <p class="early-lead">We will email you a private download link.</p>
-
-        <div class="early-card">
-          <div class="ea-bar mono">
-            <span class="ea-bar-left">EARLY ACCESS REQUEST</span>
-            <span class="ea-bar-right">WINDOWS 10/11 · ANDROID</span>
-          </div>
-          <form class="ea-form" id="early-access-form" novalidate>
-            <div class="ea-row">
-              <div class="ea-field">
-                <label class="ea-label" for="ea-email">Email <span class="ea-req" aria-hidden="true">*</span><span class="sr-only"> (required)</span></label>
-                <input class="ea-input" id="ea-email" name="email" type="email" required autocomplete="email" inputmode="email" placeholder="you@domain.com" aria-describedby="ea-email-err">
-                <span class="ea-field-err" id="ea-email-err" role="alert" hidden></span>
-              </div>
-              <div class="ea-field">
-                <label class="ea-label" for="ea-name">Name <span class="ea-opt">optional</span></label>
-                <input class="ea-input" id="ea-name" name="name" type="text" autocomplete="name" maxlength="100" placeholder="Your name">
-              </div>
-            </div>
-
-            <div class="ea-field">
-              <label class="ea-label" for="ea-use">What will you use it for? <span class="ea-opt">optional</span></label>
-              <textarea class="ea-input ea-textarea" id="ea-use" name="use_case" rows="2" maxlength="280" placeholder="e.g. Running coding CLIs in parallel worktrees, or approving tasks from phone"></textarea>
-            </div>
-
-            <input type="checkbox" id="ea-bot" name="botcheck" class="ea-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
-
-            <div class="ea-actions">
-              <button type="submit" class="btn btn-primary ea-submit" id="ea-submit">
-                Get early access
-              </button>
-              <span class="ea-note mono">Private invite · No spam</span>
-            </div>
-
-            <div class="ea-status" id="ea-status" role="status" aria-live="polite" hidden>
-              <span class="ea-status-text" id="ea-status-text"></span>
-              <button type="button" class="mini-btn ea-retry" id="ea-retry" hidden>Try again</button>
-            </div>
-          </form>
+        <span class="coord-tag">08 / DOWNLOAD V0.2.0</span>
+        <h2 id="download-heading">Get Brigata. It is free.</h2>
+        <p class="early-lead">Windows 10 or 11, 64-bit. No account and no admin rights needed.</p>
+        <div class="closing-actions">
+          <a class="btn btn-primary" href="https://github.com/xniperbuilds/brigata/releases/download/v0.2.0/Brigata_0.2.0_x64-setup.exe">Download for Windows</a>
+          <a class="btn btn-secondary" href="https://github.com/xniperbuilds/brigata/releases/download/v0.2.0/Brigata-v0.2.0.apk">Android app (APK)</a>
+          <a class="btn btn-secondary" href="https://github.com/xniperbuilds/brigata">Source on GitHub</a>
         </div>
-
-        <div class="issue-links ea-footer-meta">
-          <span class="early-status-pill mono">
-            <span class="status-dot-subtle" aria-hidden="true"></span>
-            Open source — coming soon
-          </span>
-          <span class="ea-feedback-note">Have a feature idea or feedback? Include it in the form above.</span>
+        <div class="issue-links">
+          <a class="issue-link" href="https://github.com/xniperbuilds/brigata/releases/tag/v0.2.0">Release notes and checksums</a>
+          <a class="issue-link" href="https://github.com/xniperbuilds/brigata/issues/new?template=bug_report.yml">Report a bug</a>
+          <a class="issue-link" href="https://github.com/xniperbuilds/brigata/issues/new?template=feature_request.yml">Suggest a feature</a>
         </div>
       </div>
 
