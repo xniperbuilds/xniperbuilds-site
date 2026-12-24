@@ -4,14 +4,16 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Vexor: Free resources community, partner of XniperBuilds</title>
-<meta name="description" content="Vexor is a free resources community and a partner of XniperBuilds: verified free offers, step-by-step methods, tools, guides and member giveaways.">
+<meta name="description" content="Vexor is a free resources community and a partner of XniperBuilds: checked free offers, tools, apps, cursor packs, courses and member giveaways.">
 <link rel="canonical" href="https://xniperbuilds.com/vexor/">
 <link rel="icon" type="image/svg+xml" href="img/vexor-mark.svg">
-<meta name="theme-color" content="#12B5A2">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://xniperbuilds.com/vexor/">
 <meta property="og:title" content="Vexor: Free resources community, partner of XniperBuilds">
-<meta property="og:description" content="Verified free offers, methods, tools, guides and member giveaways.">
+<meta property="og:description" content="Checked free offers, tools, apps, cursor packs, courses and member giveaways.">
+<script>
+(function(){var t;try{t=localStorage.getItem("vexor-entry-theme")}catch(e){}if(t!=="dark"&&t!=="light")t=window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";document.documentElement.dataset.theme=t})();
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Syne:wght@800&display=swap" rel="stylesheet">
@@ -21,97 +23,119 @@
 </script>
 </head>
 <body>
-<header class="top">
-  <a class="back" href="https://xniperbuilds.com/"><span aria-hidden="true">←</span> XniperBuilds</a>
-  <a class="btn btn-small js-open" id="top-open" href="https://vexor.matchtick.com/enter?next=%2F">Open Vexor</a>
+<header class="head">
+  <div class="wrap head-in">
+    <a class="brand js-open" href="https://vexor.matchtick.com/enter?next=%2F" data-keep="1" aria-label="Open Vexor"><img src="img/vexor-mark.svg" alt="" width="30" height="30">VEXOR</a>
+    <nav aria-label="On this page"><a href="#inside">What's inside</a><a href="#software">Software</a><a href="#cursors">Cursors</a><a href="#tools">Tools</a><a href="#how">How we check</a></nav>
+    <button type="button" class="theme" id="theme" aria-label="Switch between dark and light">
+      <svg class="sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M6.300 17.700l-1.400 1.400M19.100 4.900l-1.400 1.400"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.800A9 9 0 1 1 11.200 3 7 7 0 0 0 21 12.800z"/></svg>
+    </button>
+    <a class="btn btn-sm js-open" href="https://vexor.matchtick.com/enter?next=%2F">Open Vexor</a>
+  </div>
 </header>
 
-<main id="track" class="track" tabindex="0" aria-label="What is inside Vexor. Scroll sideways.">
-  <section class="room room-door" data-room="Welcome">
-    <div class="door-copy">
-      <h1><img src="img/vexor-mark-ink.svg" alt="" width="96" height="96">Vexor</h1>
-      <p class="lead">Free offers, tools and apps. Checked first, then shared.</p>
-      <div class="acts">
-        <a class="btn js-open" id="vg-open" href="https://vexor.matchtick.com/enter?next=%2F">Open Vexor</a>
-        <button type="button" class="btn btn-line" id="look">Look inside</button>
+<main>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <h1>Good free things, already checked.</h1>
+        <p class="lead">Vexor finds offers, tools, apps and courses, reads the small print, then shares the ones that work.</p>
+        <div class="acts"><a class="btn js-open" id="vg-open" href="https://vexor.matchtick.com/enter?next=%2F">Open Vexor</a><a class="btn btn-line" href="#inside">See what's inside</a></div>
+        <p class="note" id="vg-note">Free to browse. Joining is free too.</p>
       </div>
-      <p class="note" id="vg-note">Free to browse. Joining is free too.</p>
+      <a class="shots js-open" data-keep="1" href="https://vexor.matchtick.com/enter?next=%2F" aria-label="Open Vexor">
+        <span class="win"><i aria-hidden="true"></i><img class="on-light" src="img/site-light.webp" alt="The Vexor home page with its categories and latest offers" width="1400" height="941" loading="lazy"><img class="on-dark" src="img/site-dark.webp" alt="The Vexor home page with its categories and latest offers" width="1400" height="941" loading="lazy"></span>
+        <span class="phone" aria-hidden="true"><img class="on-light" src="img/phone-light.webp" alt="" width="480" height="960" loading="lazy"><img class="on-dark" src="img/phone-dark.webp" alt="" width="480" height="960" loading="lazy"></span>
+      </a>
     </div>
   </section>
 
-  <section class="room wall-deep" data-room="Offers">
-    <img class="obj" src="img/room-offers.webp" alt="" width="720" height="689">
-    <h2>Offers</h2>
-    <p>Student deals, trials and vouchers. The catch is written before you claim.</p>
-    <a class="go" href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Doffer">See the offers</a>
-  </section>
-
-  <section class="room wall-mint" data-room="Tools">
-    <img class="obj" src="img/room-tools.webp" alt="" width="720" height="634" loading="lazy">
-    <h2>Tools</h2>
-    <p>Join a PDF, shrink a photo, plan your attendance. Your files stay on your device.</p>
-    <a class="go" href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Dtool">Use the tools</a>
-  </section>
-
-  <section class="room wall-teal" data-room="Apps">
-    <img class="obj" src="img/room-apps.webp" alt="" width="720" height="693" loading="lazy">
-    <h2>Apps</h2>
-    <p>Software for Windows and Android, made by XniperBuilds.</p>
-    <a class="go" href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Dsoftware">Get the apps</a>
-  </section>
-
-  <section class="room wall-paper" data-room="Cursors">
-    <div class="obj cursors" aria-hidden="true">
-      <img src="img/cursor-ronin-blade.webp" alt="" width="260" height="260" loading="lazy">
-      <img src="img/cursor-star-wand.webp" alt="" width="260" height="260" loading="lazy">
-      <img src="img/cursor-neko-paw.webp" alt="" width="260" height="260" loading="lazy">
-      <img src="img/cursor-space-pilot.webp" alt="" width="260" height="260" loading="lazy">
+  <section id="inside" class="wrap sec">
+    <h2>What's inside</h2>
+    <div class="cats">
+      <a href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Doffer"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v3a2 2 0 0 0 0 4v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a2 2 0 0 0 0-4z"/><path d="M9 15l6-6"/><path d="M9.5 9.5h.01M14.5 14.5h.01"/></svg></span><span><b>Offers</b><small>Trials, student deals, vouchers</small></span></a>
+      <a href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Dsoftware"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4M12 7v5M9.500 9.700 12 12l2.500-2.300"/></svg></span><span><b>Software</b><small>Windows and Android apps</small></span></a>
+      <a href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Dtool"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 10h3V7L6.5 3.5a6 6 0 0 1 8 8l6 6a2 2 0 0 1-3 3l-6-6a6 6 0 0 1-8-8z"/></svg></span><span><b>Tools</b><small>Use them in your browser</small></span></a>
+      <a href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Dsite"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3.500 6 3.500 9s-.5 6-3.500 9c-3-3-3.500-6-3.500-9S9 6 12 3z"/></svg></span><span><b>Websites</b><small>Over 100 good ones, sorted</small></span></a>
+      <a href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Dcursor"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3l14 8.500-6.300 1.700L9.500 19z"/><path d="M13.500 14.500 18 20"/></svg></span><span><b>Cursors</b><small>Anime and gaming packs</small></span></a>
+      <a href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Dextension"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h3a1 1 0 0 0 1-1V5a2 2 0 0 1 4 0v1a1 1 0 0 0 1 1h3a1 1 0 0 1 1 1v3a1 1 0 0 0 1 1h1a2 2 0 0 1 0 4h-1a1 1 0 0 0-1 1v3a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1v-1a2 2 0 0 0-4 0v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h1a2 2 0 0 0 0-4H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1"/></svg></span><span><b>Extensions</b><small>For Chrome, Edge and Brave</small></span></a>
+      <a href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Dcourse"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 9 12 4 2 9l10 5 10-5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/><path d="M22 9v6"/></svg></span><span><b>Courses</b><small>Free classes, good teachers</small></span></a>
+      <a href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Dgiveaway"><span class="ic"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18v4H3z"/><path d="M5 12v8h14v-8"/><path d="M12 8v12"/><path d="M12 8c-2.5 0-4-1.2-4-2.6 0-1.5 1.6-2.1 2.7-1L12 8l1.3-3.6c1.1-1.1 2.7-.5 2.7 1C16 6.8 14.5 8 12 8z"/></svg></span><span><b>Giveaways</b><small>For members, with a timer</small></span></a>
     </div>
-    <h2>Cursors</h2>
-    <p>Anime and gaming packs for your Windows mouse. Try them on the page first.</p>
-    <a class="go" href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Dcursor">Pick a cursor</a>
   </section>
 
-  <section class="room wall-deep" data-room="Websites">
-    <img class="obj" src="img/room-websites.webp" alt="" width="720" height="691" loading="lazy">
-    <h2>Websites</h2>
-    <p>Good sites for study, design, coding and work, sorted so you find them fast.</p>
-    <a class="go" href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Dsite">Browse the sites</a>
+  <section id="software" class="band">
+    <div class="wrap sec">
+      <div class="sec-top"><div><h2>Software</h2><p>Made by our partner XniperBuilds.</p></div><a class="btn btn-line btn-sm" href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Dsoftware">See all apps</a></div>
+      <div class="cards">
+        <a class="card" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Fsw-pxq635cmcs"><img src="img/app-riplox-desktop.webp" alt="" width="48" height="48" loading="lazy"><span><b>Riplox Desktop</b><small>Videos and music from about a thousand sites, up to 8K.</small></span></a>
+        <a class="card" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Fsw-2vqrxdya7q"><img src="img/app-sortwyn.webp" alt="" width="48" height="48" loading="lazy"><span><b>Sortwyn</b><small>Find any file on your PC in a moment and keep it tidy.</small></span></a>
+        <a class="card" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Fsw-54hhqym5vz"><img src="img/app-beamcopy.webp" alt="" width="48" height="48" loading="lazy"><span><b>BeamCopy</b><small>Put big shared folders straight into your own Google Drive.</small></span></a>
+        <a class="card" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Fsw-8ppeq79jpd"><img src="img/app-profilevault.webp" alt="" width="48" height="48" loading="lazy"><span><b>ProfileVault</b><small>Separate Chrome profiles, plus a locked vault for logins.</small></span></a>
+        <a class="card" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Fsw-8fwa3k2cgr"><img src="img/app-brigata.webp" alt="" width="48" height="48" loading="lazy"><span><b>Brigata</b><small>One desk for your notes and tasks, with a phone app.</small></span></a>
+        <a class="card" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Fsw-tpekkvg4t5"><img src="img/app-jff-crosshair.webp" alt="" width="48" height="48" loading="lazy"><span><b>JFF Crosshair Pro</b><small>Your own crosshair on top of any shooting game.</small></span></a>
+      </div>
+    </div>
   </section>
 
-  <section class="room wall-mint" data-room="Courses">
-    <img class="obj" src="img/room-courses.webp" alt="" width="720" height="710" loading="lazy">
-    <h2>Courses</h2>
-    <p>Free classes from good teachers, with a note on which certificates cost money.</p>
-    <a class="go" href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Dcourse">Start learning</a>
+  <section id="cursors" class="wrap sec">
+    <div class="sec-top"><div><h2>Cursor packs</h2><p>For your Windows mouse.<span class="can-hover"> Point at one to try it here.</span></p></div><a class="btn btn-line btn-sm" href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Dcursor">See all packs</a></div>
+    <div class="curs">
+      <a class="c-ronin-blade" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Fcu-3fxecmgqa3"><img src="img/cursor-ronin-blade.webp" alt="" width="100" height="100" loading="lazy"><b>Ronin Blade</b></a>
+      <a class="c-neko-paw" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Fcu-xhrm82yd9s"><img src="img/cursor-neko-paw.webp" alt="" width="100" height="100" loading="lazy"><b>Neko Paw</b></a>
+      <a class="c-star-wand" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Fcu-vfhatnd5d6"><img src="img/cursor-star-wand.webp" alt="" width="100" height="100" loading="lazy"><b>Star Wand</b></a>
+      <a class="c-space-pilot" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Fcu-5xjqzd6j9v"><img src="img/cursor-space-pilot.webp" alt="" width="100" height="100" loading="lazy"><b>Space Pilot</b></a>
+      <a class="c-moon-scythe" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Fcu-vy9a6ka97a"><img src="img/cursor-moon-scythe.webp" alt="" width="100" height="100" loading="lazy"><b>Moon Scythe</b></a>
+      <a class="c-thunder-spear" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Fcu-tetjhstatd"><img src="img/cursor-thunder-spear.webp" alt="" width="100" height="100" loading="lazy"><b>Thunder Spear</b></a>
+      <a class="c-ramen-time" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Fcu-qntpypa5ym"><img src="img/cursor-ramen-time.webp" alt="" width="100" height="100" loading="lazy"><b>Ramen Time</b></a>
+      <a class="c-frost-bow" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Fcu-5fv2h94tyj"><img src="img/cursor-frost-bow.webp" alt="" width="100" height="100" loading="lazy"><b>Frost Bow</b></a>
+    </div>
   </section>
 
-  <section class="room wall-teal" data-room="Giveaways">
-    <img class="obj" src="img/room-giveaways.webp" alt="" width="720" height="560" loading="lazy">
-    <h2>Giveaways</h2>
-    <p>For members. Join free, verify once, then claim before the timer ends.</p>
-    <a class="go" href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Dgiveaway">See giveaways</a>
+  <section id="tools" class="band">
+    <div class="wrap sec">
+      <div class="sec-top"><div><h2>Tools you can use right away</h2><p>They open in your browser. Your files stay on your device.</p></div><a class="btn btn-line btn-sm" href="https://vexor.matchtick.com/enter?next=%2F%3Ftype%3Dtool">See all tools</a></div>
+      <div class="cards">
+        <a class="card" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Ftl-ydbc9332z5"><img src="img/tool-attendance.svg" alt="" width="48" height="48" loading="lazy"><span><b>Attendance Planner</b><small>See how many classes you can miss.</small></span></a>
+        <a class="card" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Ftl-vq6tr7hsrr"><img src="img/tool-pdf-desk.svg" alt="" width="48" height="48" loading="lazy"><span><b>PDF Desk</b><small>Join PDFs, keep some pages, or turn photos into a PDF.</small></span></a>
+        <a class="card" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Ftl-p45jyffh9c"><img src="img/tool-photo-size.webp" alt="" width="48" height="48" loading="lazy"><span><b>Photo Size Reducer</b><small>Fit the exact KB limit of a form.</small></span></a>
+        <a class="card" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Ftl-5gh7enc2vj"><img src="img/tool-merit-cgpa.webp" alt="" width="48" height="48" loading="lazy"><span><b>Merit and CGPA Calculator</b><small>MDCAT, NET, ECAT, FAST and COMSATS.</small></span></a>
+        <a class="card" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Ftl-6tdykpkyrz"><img src="img/tool-mind-map.webp" alt="" width="48" height="48" loading="lazy"><span><b>Mind Map Maker</b><small>Type a list and it becomes a map.</small></span></a>
+        <a class="card" href="https://vexor.matchtick.com/enter?next=%2Fitem%2Ftl-dbq7zvgxtv"><img src="img/tool-qr-maker.webp" alt="" width="48" height="48" loading="lazy"><span><b>QR Code Maker</b><small>For links, Wi-Fi, WhatsApp or a contact card.</small></span></a>
+      </div>
+    </div>
   </section>
 
-  <section class="room room-last wall-paper" data-room="Partners">
-    <div class="pair" aria-hidden="true"><img src="../favicon/favicon.svg" alt="" width="100" height="100"><span>×</span><img src="img/vexor-mark.svg" alt="" width="100" height="100"></div>
-    <h2>XniperBuilds × Vexor</h2>
-    <p>One makes the apps, the other finds the offers.</p>
-    <a class="go" href="https://vexor.matchtick.com/enter?next=%2Fpartner">See the partnership</a>
-    <div class="connect">
-      <h3>Connect With Us</h3>
-      <a href="https://whatsapp.com/channel/0029VaCwtj965yDBAu7ws320" target="_blank" rel="noopener noreferrer">WhatsApp Channel</a>
-      <a href="https://t.me/vexorbuilds" target="_blank" rel="noopener noreferrer">Telegram</a>
+  <section id="how" class="wrap sec">
+    <h2>How we check an offer</h2>
+    <ol class="steps">
+      <li><h3>We open the official page</h3><p>No reposted claims. If the source does not say it, we do not share it.</p></li>
+      <li><h3>We write down the catch</h3><p>Card needed, students only, not in your country: you read it before you claim.</p></li>
+      <li><h3>We show the end date</h3><p>When an offer ends, you can see it. No dead links dressed up as deals.</p></li>
+    </ol>
+  </section>
+
+  <section class="band">
+    <div class="wrap sec join">
+      <div>
+        <h2>XniperBuilds × Vexor</h2>
+        <p>XniperBuilds makes the apps and tools. Vexor finds the offers. You get both in one place.</p>
+        <a class="text" href="https://vexor.matchtick.com/enter?next=%2Fpartner">See the partnership</a>
+      </div>
+      <div>
+        <h2>Connect With Us</h2>
+        <p>New drops and giveaway alerts, first on WhatsApp and Telegram.</p>
+        <div class="acts"><a class="btn wa" href="https://whatsapp.com/channel/0029VaCwtj965yDBAu7ws320" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm5.82 14.01c-.25.7-1.44 1.34-1.99 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.98-1.29-4.92-4.3-5.07-4.5-.15-.2-1.21-1.61-1.21-3.07s.76-2.18 1.03-2.48c.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.84 2.06.91 2.21.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.4-.44.54-.15.15-.3.31-.13.61.17.3.76 1.26 1.63 2.04 1.12 1 2.07 1.31 2.37 1.46.3.15.47.12.64-.07.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.03.96.3.15.49.22.56.35.07.12.07.72-.18 1.42z"/></svg>WhatsApp</a><a class="btn tg" href="https://t.me/vexorbuilds" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M21.94 4.66c.24-.97-.36-1.35-1.29-1L2.63 10.62c-1.23.49-1.21 1.18-.22 1.49l4.62 1.44 10.71-6.76c.5-.31.96-.14.59.19l-8.68 7.83-.34 4.82c.49 0 .7-.22.97-.49l2.33-2.26 4.85 3.58c.89.49 1.53.24 1.75-.82l3.73-14.98z"/></svg>Telegram</a></div>
+      </div>
     </div>
   </section>
 </main>
 
-<div class="rail">
-  <button type="button" id="prev" aria-label="Previous room"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
-  <div class="line" aria-hidden="true"><i id="bar"></i></div>
-  <span id="where">Welcome</span>
-  <button type="button" id="next" aria-label="Next room"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
-</div>
+<footer class="wrap foot">
+  <span>Vexor, a free resources community. Partner: <a href="https://xniperbuilds.com/">XniperBuilds</a></span>
+  <span><a href="https://vexor.matchtick.com/enter?next=%2Fterms">Terms</a><a href="https://vexor.matchtick.com/enter?next=%2Fprivacy">Privacy</a><a href="https://vexor.matchtick.com/enter?next=%2Fdisclaimer">Disclaimer</a></span>
+</footer>
 
 <script>
 (function () {
@@ -125,70 +149,14 @@
   document.querySelectorAll(".js-open").forEach(function (a) {
     a.href = "https://vexor.matchtick.com/enter?next=" + encodeURIComponent(next);
     // came from a shared link: say so on the button
-    if (next !== "/") a.textContent = "Open this on Vexor";
+    if (next !== "/" && !a.dataset.keep) a.textContent = "Open this page";
   });
   if (next !== "/") document.getElementById("vg-note").textContent = "The page you were sent opens on Vexor. Free to browse.";
-
-  var track = document.getElementById("track");
-  var rooms = [].slice.call(document.querySelectorAll(".room"));
-  var bar = document.getElementById("bar"), where = document.getElementById("where");
-  var prev = document.getElementById("prev"), nextBtn = document.getElementById("next"), topOpen = document.getElementById("top-open");
-  var still = window.matchMedia("(prefers-reduced-motion: reduce)");
-  var now = 0, queued = false;
-
-  function paint() {
-    queued = false;
-    var max = track.scrollWidth - track.clientWidth, x = track.scrollLeft, mid = x + track.clientWidth / 2;
-    bar.style.transform = "scaleX(" + (max > 0 ? Math.max(0.04, x / max) : 1) + ")";
-    if (x <= 4) now = 0;
-    else if (x >= max - 4) now = rooms.length - 1;
-    else now = rooms.reduce(function (best, r, i) {
-      var d = Math.abs(r.offsetLeft + r.offsetWidth / 2 - mid);
-      return d < best[1] ? [i, d] : best;
-    }, [0, Infinity])[0];
-    where.textContent = rooms[now].dataset.room;
-    prev.disabled = x <= 4;
-    nextBtn.disabled = x >= max - 4;
-    topOpen.classList.toggle("show", x > rooms[0].offsetWidth * 0.6);
-    if (!still.matches) rooms.forEach(function (r) {
-      r.style.setProperty("--p", Math.max(-1, Math.min(1, (r.offsetLeft + r.offsetWidth / 2 - mid) / track.clientWidth)).toFixed(3));
-    });
-  }
-  function ask() { if (!queued) { queued = true; requestAnimationFrame(paint); } }
-  function step(dir) {
-    // one press moves by about a screen, but never skips a room that was not seen yet
-    var by = Math.max(rooms[1].offsetWidth, Math.floor(track.clientWidth * 0.7 / rooms[1].offsetWidth) * rooms[1].offsetWidth);
-    track.scrollBy({ left: dir * by, behavior: still.matches ? "auto" : "smooth" });
-  }
-  track.addEventListener("scroll", ask, { passive: true });
-  window.addEventListener("resize", ask);
-  prev.addEventListener("click", function () { step(-1); });
-  nextBtn.addEventListener("click", function () { step(1); });
-  document.getElementById("look").addEventListener("click", function () { step(1); });
-  track.addEventListener("keydown", function (ev) {
-    if (ev.target !== track) return;
-    if (ev.key === "ArrowRight" || ev.key === "ArrowLeft") { ev.preventDefault(); step(ev.key === "ArrowRight" ? 1 : -1); }
+  document.getElementById("theme").addEventListener("click", function () {
+    var t = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    document.documentElement.dataset.theme = t;
+    try { localStorage.setItem("vexor-entry-theme", t); } catch (e) {}
   });
-  // a mouse wheel moves the rooms sideways; at either end the page gets the wheel back
-  track.addEventListener("wheel", function (ev) {
-    if (ev.ctrlKey || Math.abs(ev.deltaX) > Math.abs(ev.deltaY)) return;
-    var max = track.scrollWidth - track.clientWidth, dy = ev.deltaMode === 1 ? ev.deltaY * 32 : ev.deltaY;
-    if ((dy > 0 && track.scrollLeft >= max - 1) || (dy < 0 && track.scrollLeft <= 0)) return;
-    ev.preventDefault();
-    track.scrollLeft += dy;
-  }, { passive: false });
-  // drag with the mouse; a drag must not open the link under it
-  var from = null, moved = false;
-  track.addEventListener("pointerdown", function (ev) { if (ev.pointerType === "mouse" && ev.button === 0) { from = { x: ev.clientX, left: track.scrollLeft }; moved = false; } });
-  window.addEventListener("pointermove", function (ev) {
-    if (!from) return;
-    if (Math.abs(ev.clientX - from.x) > 6) { moved = true; track.classList.add("drag"); }
-    if (moved) track.scrollLeft = from.left - (ev.clientX - from.x);
-  });
-  window.addEventListener("pointerup", function () { from = null; track.classList.remove("drag"); });
-  track.addEventListener("click", function (ev) { if (moved) { ev.preventDefault(); ev.stopPropagation(); moved = false; } }, true);
-  track.addEventListener("dragstart", function (ev) { ev.preventDefault(); });
-  paint();
 })();
 </script>
 </body>
