@@ -47,6 +47,16 @@ export const SITE_PRODUCTS = {
     heroTag: 'WINDOWS 10 & 11 · v1.8.1 · GPL-3.0',
     repo: 'xniperbuilds/riplox-desktop',
   },
+  sortwyn: {
+    name: 'Sortwyn',
+    platform: 'Windows 10 & 11 (64-bit)',
+    version: '0.1.0',
+    status: 'live-github',
+    cardTag: 'WIN · v0.1.0 · FREE',
+    cardTagClass: '',
+    heroTag: 'WINDOWS 10 & 11 · v0.1.0 · GPL-3.0',
+    repo: 'xniperbuilds/sortwyn',
+  },
   'riplox-android': {
     name: 'Riplox for Android',
     platform: 'Android 8.0+',

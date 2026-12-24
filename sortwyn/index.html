@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XG0JQC6P51"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XG0JQC6P51');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sortwyn — Free File Organizer &amp; Instant File Search for Windows | XniperBuilds</title>
+<meta name="description" content="Free, open-source file organizer and instant file search for Windows 10 &amp; 11. Tidy Downloads and Desktop with Undo on every move, search inside PDFs. Get Sortwyn v0.1.0.">
+<link rel="canonical" href="https://xniperbuilds.com/sortwyn/">
+<link rel="icon" href="../favicon/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon/favicon.svg">
+<link rel="apple-touch-icon" href="../favicon/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0B3B3C">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="XniperBuilds">
+<meta property="og:url" content="https://xniperbuilds.com/sortwyn/">
+<meta property="og:title" content="Sortwyn — Free File Organizer &amp; Instant File Search for Windows">
+<meta property="og:description" content="Find any file in an instant and keep Downloads, Desktop and USB drives tidy, with Undo on every move. Free and open source for Windows 10 and 11.">
+<meta property="og:image" content="https://xniperbuilds.com/sortwyn/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Sortwyn: find any file, tidy every folder — app screens on a dark teal background">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Sortwyn — Free File Organizer &amp; Instant File Search for Windows">
+<meta name="twitter:description" content="Find any file in an instant and keep Downloads, Desktop and USB drives tidy, with Undo on every move. Free and open source.">
+<meta name="twitter:image" content="https://xniperbuilds.com/sortwyn/og.png">
+<meta name="twitter:image:alt" content="Sortwyn: find any file, tidy every folder">
+<script>
+(function(){try{var s=localStorage.getItem('xb-theme')||localStorage.getItem('xb-c5-theme'),v={nebula:1,crystal:1,biolum:1,dusk:1,alabaster:1};document.documentElement.dataset.theme=s&&v[s]?s:'nebula'}catch(e){document.documentElement.dataset.theme='nebula'}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "Sortwyn",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows 10, Windows 11",
+  "softwareVersion": "0.1.0",
+  "url": "https://xniperbuilds.com/sortwyn/",
+  "downloadUrl": "https://github.com/xniperbuilds/sortwyn/releases/latest/download/Sortwyn-Setup.exe",
+  "installUrl": "https://github.com/xniperbuilds/sortwyn/releases/latest",
+  "codeRepository": "https://github.com/xniperbuilds/sortwyn",
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "image": "https://xniperbuilds.com/logos/sortwyn.png",
+  "screenshot": [
+    "https://xniperbuilds.com/sortwyn/shots/search.webp",
+    "https://xniperbuilds.com/sortwyn/shots/organize.webp",
+    "https://xniperbuilds.com/sortwyn/shots/drive.webp",
+    "https://xniperbuilds.com/sortwyn/shots/dupes.webp"
+  ],
+  "description": "Sortwyn is a free, open-source (GPL-3.0) file organizer and instant file search for 64-bit Windows 10 and 11. It searches whole drives and the words inside documents, keeps Downloads, Desktop and USB drives tidy with Undo on every move, and finds duplicate files. Everything stays on your PC.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "XniperBuilds",
+    "url": "https://xniperbuilds.com/",
+    "logo": "https://xniperbuilds.com/png/app-icon-512.png"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is Sortwyn free?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Yes. Sortwyn is free, with no paid tier, no trial and no account. The source code is published on GitHub under the GPL-3.0 licence." }
+    },
+    {
+      "@type": "Question",
+      "name": "Will Sortwyn move my files without asking?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Only if you turn on Auto organize. Otherwise Sortwyn shows a suggestion for each file and nothing moves until you press Apply. Every move is listed in the Timeline with Undo, and a file you put back is never moved again." }
+    },
+    {
+      "@type": "Question",
+      "name": "Which files does Sortwyn never touch?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Windows and program folders, hidden and system files, shortcuts, files open in another program, files changed in the last 10 minutes, online-only cloud files, project, app and website folders, and any folder you add to the Never touch list." }
+    },
+    {
+      "@type": "Question",
+      "name": "Does Sortwyn send my files or file names anywhere?",
+      "acceptedAnswer": { "@type": "Answer", "text": "No. Sortwyn makes no network requests. The search index, the text read from your documents, your notes and the move history all stay on your PC." }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does the installer ask for administrator rights?",
+      "acceptedAnswer": { "@type": "Answer", "text": "To install the optional Sortwyn Index service, which reads the NTFS file table so whole drives are searchable in seconds. The service only reads; it never changes files, and each user only sees results for folders they can open. Without it, Sortwyn searches your own folders." }
+    },
+    {
+      "@type": "Question",
+      "name": "Windows SmartScreen warned me about Sortwyn-Setup.exe. Why?",
+      "acceptedAnswer": { "@type": "Answer", "text": "The installer is new and is not signed with a paid code-signing certificate yet, so SmartScreen shows a warning. Choose More info, then Run anyway. Each GitHub release publishes a SHA256SUMS.txt file so you can check the exact installer." }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://xniperbuilds.com/" },
+    { "@type": "ListItem", "position": 2, "name": "Sortwyn", "item": "https://xniperbuilds.com/sortwyn/" }
+  ]
+}
+</script>
+</head>
+<body data-canvas-mode="inner">
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="living-stage-fixed" id="living-stage" aria-hidden="true">
+  <canvas id="living-field-canvas"></canvas>
+  <img class="living-stage-fallback" id="living-field-fallback" src="../assets/field-fallback.svg" alt="" width="1440" height="900" decoding="async">
+</div>
+<div class="glass-cursor-glow" id="glass-cursor-glow" aria-hidden="true"></div>
+<div class="mesh-reveal-layer" id="mesh-reveal-layer" aria-hidden="true">
+  <svg class="mesh-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+    <g stroke-width="1.5">
+      <polygon points="150,115 470,76 385,335"/>
+      <polygon points="865,162 1285,105 1092,368"/>
+      <polygon points="385,335 720,515 442,780"/>
+      <polygon points="720,515 1092,368 1292,742"/>
+      <line x1="120" y1="0" x2="120" y2="900" stroke-dasharray="4 8"/>
+      <line x1="1320" y1="0" x2="1320" y2="900" stroke-dasharray="4 8"/>
+      <circle cx="720" cy="430" r="190" stroke-dasharray="6 6"/>
+    </g>
+    <text x="164" y="102">SORTWYN // WINDOWS FILE ORGANIZER + SEARCH</text>
+  </svg>
+</div>
+
+<div class="glass-shell">
+  <header class="lc-header">
+    <div class="wrap">
+      <div class="lc-nav-bar">
+        <a class="brand-link" href="/">
+          <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+            <line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="32" cy="72" r="6" fill="currentColor"/>
+            <circle cx="50" cy="76" r="6" fill="currentColor"/>
+            <circle cx="68" cy="72" r="6" fill="currentColor"/>
+          </svg>
+          <span><b>Xniper</b><span>Builds</span></span>
+        </a>
+        <nav class="lc-links" aria-label="Primary navigation">
+          <a href="/#zone-software" aria-current="page">Software</a>
+          <a href="/#zone-tools">Tools</a>
+          <a href="/#zone-games">Games</a>
+          <a href="/custom-software/">Custom Software</a>
+          <a href="/open-source/">Open Source</a>
+          <a href="/app-testing/">App Testing</a>
+          <a href="/#contact">Contact</a>
+        </nav>
+        <div class="lc-header-right">
+          <div class="lc-theme-switcher" role="group" aria-label="Living Canvas theme">
+            <button type="button" class="lc-theme-btn" data-theme-pick="nebula" aria-pressed="true">Nebula</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="crystal" aria-pressed="false">Crystal</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="biolum" aria-pressed="false">Tide</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="dusk" aria-pressed="false">Dusk</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="alabaster" aria-pressed="false">Light</button>
+          </div>
+          <button type="button" class="lc-menu-btn" id="lc-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="lc-mobile-drawer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="lc-mobile-drawer" id="lc-mobile-drawer" hidden>
+    <a href="/#zone-software">Software</a>
+    <a href="/#zone-tools">Tools</a>
+    <a href="/#zone-games">Games</a>
+    <a href="/custom-software/">Custom Software</a>
+    <a href="/open-source/">Open Source</a>
+    <a href="/app-testing/">App Testing</a>
+    <a href="/#contact">Contact</a>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="glass-pane page-hero-card">
+          <div class="page-hero-grid">
+            <div>
+              <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="crumb-sep">/</span><span class="crumb-cur">Sortwyn</span></nav>
+              <span class="zone-tag zone-tag--sw num" data-product-tag="sortwyn" data-product-tag-mode="hero">WINDOWS 10 &amp; 11 · v0.1.0 · GPL-3.0</span>
+              <h1>Free File Organizer and Instant File Search for Windows</h1>
+              <p class="page-lead">Sortwyn finds any file on your PC as you type, even by the words inside a PDF, and keeps Downloads, your Desktop and USB drives tidy. It suggests a folder for every file, moves nothing until you say so, and every move has an Undo.</p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="https://github.com/xniperbuilds/sortwyn/releases/latest/download/Sortwyn-Setup.exe" download data-dl="xniperbuilds/sortwyn" data-dl-file="Sortwyn-Setup.exe" data-dl-note="#dl-note" data-magnetic data-field-btn>
+                  <span class="btn-inner">
+                    <span class="btn-label">Download for Windows</span>
+                    <span class="btn-icon btn-icon--down" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+                    </span>
+                  </span>
+                </a>
+                <a class="btn btn-secondary" href="https://github.com/xniperbuilds/sortwyn" target="_blank" rel="noopener" data-magnetic data-field-btn>
+                  <span class="btn-inner"><span class="btn-label">View on GitHub</span></span>
+                </a>
+              </div>
+              <p class="hero-meta-row">Free · No ads · No account · Windows 10 &amp; 11 (64-bit) · <span data-product-version="sortwyn">v0.1.0</span> · Open source (GPL-3.0) · <a href="https://github.com/xniperbuilds/sortwyn/releases" target="_blank" rel="noopener">Releases</a></p>
+              <p class="dl-note-line num"><span id="dl-note"></span></p>
+            </div>
+            <div class="hero-emblem-stage">
+              <div class="hero-emblem-plate">
+                <img src="../logos/sortwyn.png" alt="Sortwyn app icon — free file organizer and file search for Windows" width="154" height="154" fetchpriority="high">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="glass-pane reading-pane reading-pane--wide">
+          <h2>What is Sortwyn?</h2>
+          <div class="callout-glass">
+            <p><strong>Sortwyn</strong> (<span data-product-version="sortwyn">v0.1.0</span>) is a free, open-source (GPL-3.0) file organizer and instant file search for 64-bit Windows 10 and 11, built by XniperBuilds. It reads the NTFS file table directly, so a whole drive is searchable in seconds (1.4 million files were indexed in 15.1 seconds on our test PC), and it can search the words inside PDFs, scanned documents and Office files. It sorts Downloads, the Desktop and USB drives into folders with a journal and Undo for every move, finds duplicate files and look-alike photos, and keeps everything on your PC.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Key features in Sortwyn <span data-product-version="sortwyn">v0.1.0</span></h2>
+          <p>Search, sorting and clean-up in one small app, all of it free.</p>
+        </div>
+        <div class="glass-pane feat-glass-grid">
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+            <h3>Instant search of whole drives</h3>
+            <p>Results as you type, with filters like <code>ext:pdf</code>, <code>size:&gt;1gb</code> and <code>dm:lastweek</code>. The index stays current as files change.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></svg></div>
+            <h3>Search inside documents</h3>
+            <p>Finds the words inside PDFs (scanned ones too, using Windows' own OCR), Word, Excel, PowerPoint and text files.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 13l2 2 4-4"/></svg></div>
+            <h3>Organize with Undo</h3>
+            <p>Invoices, screenshots, WhatsApp media, movies, music and installers each get a folder. Nothing moves until you press Apply.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/><path d="M12 8v4l3 2"/></svg></div>
+            <h3>Auto organize</h3>
+            <p>Keeps Downloads and Desktop tidy on its own, after a wait you choose. Projects, apps and folders you pick are left alone.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="9" rx="1.5"/><path d="M9 11v4a3 3 0 0 0 6 0v-4"/><path d="M12 18v4"/></svg></div>
+            <h3>USB and external drives</h3>
+            <p>Plug in a drive and Sortwyn asks how to sort it: the way your PC is laid out, or its own layout. The drive keeps its own Undo.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg></div>
+            <h3>Duplicates and free space</h3>
+            <p>Exact copies and look-alike photos, a disk map of what fills a drive, and a safe clean-up. Extra copies go to the Recycle Bin.</p>
+          </div>
+        </div>
+        <div class="glass-pane section-caliper">
+          <div class="caliper-rail num">
+            <span>Windows 10 &amp; 11</span>
+            <span>Instant search</span>
+            <span>Undo on every move</span>
+            <span>Quick Search hotkey</span>
+            <span>Stays on your PC</span>
+            <span>GPL-3.0</span>
+          </div>
+        </div>
+        <p class="section-footnote">Also inside: a Library of every HTML page, PDF, video and font on your PC; Notes for logins, Wi-Fi and licences, locked with your Windows account; folder views for Explorer; and Organize, Search here and Find duplicates on the right-click menu.</p>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Screenshots</h2>
+          <p>The real app, shown with example files.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="glass-pane shot-pane">
+            <img src="shots/search.webp" loading="lazy" alt="Sortwyn search results for invoice, including PDFs found by the words inside them" width="1400" height="875">
+            <figcaption>Search, including words inside files</figcaption>
+          </figure>
+          <figure class="glass-pane shot-pane">
+            <img src="shots/organize.webp" loading="lazy" alt="Sortwyn Organize page suggesting folders for files in Downloads" width="1400" height="875">
+            <figcaption>Organize: a folder for every file</figcaption>
+          </figure>
+          <figure class="glass-pane shot-pane">
+            <img src="shots/drive.webp" loading="lazy" alt="Sortwyn asking how to sort a USB drive that was just plugged in" width="1400" height="875">
+            <figcaption>A drive plugged in: you choose how</figcaption>
+          </figure>
+          <figure class="glass-pane shot-pane">
+            <img src="shots/dupes.webp" loading="lazy" alt="Sortwyn Duplicates page listing exact copies across two drives" width="1400" height="875">
+            <figcaption>Duplicates across drives</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>How to get started</h2>
+          <p>Four steps, and you can undo all of it.</p>
+        </div>
+        <div class="glass-pane steps-glass-rail">
+          <div class="step-cell">
+            <span class="step-num num">01</span>
+            <h3>Install</h3>
+            <p>Run Sortwyn-Setup.exe. Keep "Instant search of whole drives" ticked to add the read-only Sortwyn Index service.</p>
+          </div>
+          <div class="step-cell">
+            <span class="step-num num">02</span>
+            <h3>Take the short tour</h3>
+            <p>The first start shows a quick tour, then asks once whether Downloads and Desktop should be organized automatically.</p>
+          </div>
+          <div class="step-cell">
+            <span class="step-num num">03</span>
+            <h3>Pick what to leave alone</h3>
+            <p>Sortwyn lists your folders and ticks project folders for you. Anything ticked is never touched.</p>
+          </div>
+          <div class="step-cell">
+            <span class="step-num num">04</span>
+            <h3>Search from anywhere</h3>
+            <p>Press the Quick Search hotkey in any app. Set your own keys in Settings.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Safety and privacy</h2>
+          <p>Built so that sorting can never cost you a file.</p>
+        </div>
+        <div class="glass-pane reading-pane reading-pane--wide">
+          <h3>Moves that never overwrite</h3>
+          <p>A name that is already taken becomes <code>name (2).ext</code>. On the same drive a move is a rename. To another drive, Sortwyn copies the file, compares both copies byte for byte, and only then removes the original. Every move is written to a journal before it happens, so a move cut short by a crash is settled on the next start.</p>
+          <h3>What Sortwyn leaves alone</h3>
+          <p>Windows and program folders, hidden and system files, shortcuts, files open in another program, files changed in the last 10 minutes, online-only cloud files (they are never downloaded), project, app and website folders, and anything on your Never touch list.</p>
+          <h3>Nothing leaves your PC</h3>
+          <p>Sortwyn makes no network requests. The search index, the text read from your documents, your notes and the move history stay on your computer. The Sortwyn Index service runs only to read file tables; it never changes a file, and each user only sees results for folders they can open.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section" id="faq">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="glass-pane faq-glass">
+          <details class="faq-item">
+            <summary>Is Sortwyn free?</summary>
+            <p>Yes. Sortwyn is free, with no paid tier, no trial and no account. The source code is published on GitHub under the GPL-3.0 licence.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Will Sortwyn move my files without asking?</summary>
+            <p>Only if you turn on Auto organize. Otherwise Sortwyn shows a suggestion for each file and nothing moves until you press Apply. Every move is listed in the Timeline with Undo, and a file you put back is never moved again.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Which files does Sortwyn never touch?</summary>
+            <p>Windows and program folders, hidden and system files, shortcuts, files open in another program, files changed in the last 10 minutes, online-only cloud files, project, app and website folders, and any folder you add to the Never touch list.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does Sortwyn send my files or file names anywhere?</summary>
+            <p>No. Sortwyn makes no network requests. The search index, the text read from your documents, your notes and the move history all stay on your PC.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Why does the installer ask for administrator rights?</summary>
+            <p>To install the optional Sortwyn Index service, which reads the NTFS file table so whole drives are searchable in seconds. The service only reads; it never changes files, and each user only sees results for folders they can open. Without it, Sortwyn searches your own folders.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Windows SmartScreen warned me about Sortwyn-Setup.exe. Why?</summary>
+            <p>The installer is new and is not signed with a paid code-signing certificate yet, so SmartScreen shows a warning. Choose <strong>More info</strong>, then <strong>Run anyway</strong>. Each GitHub release publishes a <code>SHA256SUMS.txt</code> file so you can check the exact installer.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="glass-pane cta-glass-band">
+          <h2>Download Sortwyn <span data-product-version="sortwyn">v0.1.0</span></h2>
+          <p>Free, open-source file organizer and instant file search for Windows 10 &amp; 11. No ads, no account, nothing leaves your PC.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/xniperbuilds/sortwyn/releases/latest/download/Sortwyn-Setup.exe" download data-dl="xniperbuilds/sortwyn" data-dl-file="Sortwyn-Setup.exe" data-dl-note="#dl-note-2" data-magnetic data-field-btn>
+              <span class="btn-inner"><span class="btn-label">Download for Windows</span></span>
+            </a>
+            <a class="btn btn-secondary" href="https://github.com/xniperbuilds/sortwyn" target="_blank" rel="noopener" data-magnetic data-field-btn>
+              <span class="btn-inner"><span class="btn-label">View on GitHub</span></span>
+            </a>
+          </div>
+          <p class="cta-footnote"><span id="dl-note-2"></span> Compare the downloaded file against SHA256SUMS.txt on GitHub Releases.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lc-footer">
+    <div class="wrap">
+      <div class="glass-pane lc-foot-glass">
+        <div class="lc-foot-grid">
+          <div>
+            <a class="brand-link" href="/">
+              <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+                <path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+                <line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="32" cy="72" r="6" fill="currentColor"/>
+                <circle cx="50" cy="76" r="6" fill="currentColor"/>
+                <circle cx="68" cy="72" r="6" fill="currentColor"/>
+              </svg>
+              <span><b>Xniper</b><span>Builds</span></span>
+            </a>
+            <p class="foot-about-text">Independent studio building free web tools, instant browser games, Android apps, and offline desktop software.</p>
+          </div>
+          <div>
+            <h4>Software</h4>
+            <ul>
+              <li><a href="/brigata/">Brigata</a></li>
+              <li><a href="/riplox/">Riplox</a></li>
+              <li><a href="/riplox-desktop/">Riplox Desktop</a></li>
+              <li><a href="/sortwyn/">Sortwyn</a></li>
+              <li><a href="/riplox-android/">Riplox for Android</a></li>
+              <li><a href="/riplox-tt/">Riplox TT</a></li>
+              <li><a href="/riplox-ig/">Riplox IG</a></li>
+              <li><a href="/transport-ledger/">Transport Ledger</a></li>
+              <li><a href="/orvia/privacy/">Orvia</a></li>
+              <li><a href="/cipherly/">Cipherly</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Tools &amp; Games</h4>
+            <ul>
+              <li><a href="/xnipertools/">Xnipertools</a></li>
+              <!-- SWAP-SLOT:tools-secondary-product -->
+              <li><a href="/xniper-social-studio/">Xniper Social Studio</a></li>
+              <li><a href="/xniperarcade/">XniperArcade</a></li>
+              <li><a href="/clutch/">Clutch</a></li>
+              <li><a href="/jff/">JFF Stylish Name</a></li>
+              <li><a href="/jff-crosshair/">JFF Crosshair Pro</a></li>
+              <li><a href="https://xnipertools.com" target="_blank" rel="noopener">xnipertools.com ↗</a></li>
+              <li><a href="https://xniperarcade.me" target="_blank" rel="noopener">xniperarcade.me ↗</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Studio</h4>
+            <ul>
+              <li><a href="/custom-software/">Custom Software</a></li>
+              <li><a href="/open-source/">Open Source</a></li>
+              <li><a href="/app-testing/">App Testing</a></li>
+              <li><a href="/app-testing/#report">Report a bug</a></li>
+              <li><a href="/privacy/">Privacy</a></li>
+              <li><a href="/terms/">Terms</a></li>
+              <li><a href="https://github.com/xniperbuilds" target="_blank" rel="noopener">GitHub ↗</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="lc-foot-bottom">
+          <span>© 2026 XniperBuilds. All rights reserved.</span>
+          <span class="mono"><a href="/privacy/">Privacy Policy</a> · Built in-house.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script type="module" src="../js/canvas.js"></script>
+<script type="module" src="../js/site.js"></script>
+</body>
+</html>
