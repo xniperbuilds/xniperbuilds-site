@@ -213,3 +213,8 @@ h1 { font-size: clamp(40px, 5.1vw, 66px); line-height: 1.03; letter-spacing: -.0
   .curs b { font-size: 13px; line-height: 1.25; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn, .cats a, .card, .curs a { transition: none; } }
+
+/* the way to the store */
+.note + .note { margin-top: 4px; }
+@media (max-width: 640px) { .head .to-store { width: 44px; padding: 0; } .head .to-store span { display: none; } }
+@media (max-width: 385px) { .head .to-store { display: none; } }
