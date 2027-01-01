@@ -3896,6 +3896,12 @@ table.legal-table tbody tr:last-child td { border-bottom: 0; }
   .phase-hairline-rail { display: none; }
 }
 
+/* Links, logo and theme buttons do not fit on one row below this width. */
+@media (max-width: 1100px) {
+  .lc-links { display: none; }
+  .lc-menu-btn { display: inline-flex; }
+}
+
 @media (max-width: 1080px) {
   .family-bus-5 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -4064,6 +4070,10 @@ table.legal-table tbody tr:last-child td { border-bottom: 0; }
     width: 100%;
   }
   .lc-foot-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 350px) {
+  .lc-theme-btn { padding: 0 2px; font-size: 9.5px; }
 }
 
 @media (pointer: coarse) {
