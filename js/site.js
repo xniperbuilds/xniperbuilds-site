@@ -57,6 +57,16 @@ export const SITE_PRODUCTS = {
     heroTag: 'WINDOWS 10 & 11 · v0.1.0 · GPL-3.0',
     repo: 'xniperbuilds/sortwyn',
   },
+  zoneshot: {
+    name: 'ZoneShot',
+    platform: 'Windows 10 & 11 (64-bit)',
+    version: '0.6.0',
+    status: 'live-github',
+    cardTag: 'WIN · v0.6.0 · FREE',
+    cardTagClass: '',
+    heroTag: 'WINDOWS 10 & 11 · v0.6.0 · GPL-3.0',
+    repo: 'xniperbuilds/zoneshot',
+  },
   'riplox-android': {
     name: 'Riplox for Android',
     platform: 'Android 8.0+',

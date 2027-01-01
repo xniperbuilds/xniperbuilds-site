@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XG0JQC6P51"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XG0JQC6P51');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZoneShot: Lightweight Screenshot Tool for Windows | XniperBuilds</title>
+<meta name="description" content="Free, open-source screenshot tool for Windows 10 &amp; 11. Press a hotkey, drag an area and paste it. One 318 KB program, no account, no network. Get ZoneShot v0.6.0.">
+<link rel="canonical" href="https://xniperbuilds.com/zoneshot/">
+<link rel="icon" href="../favicon/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="../favicon/favicon.svg">
+<link rel="apple-touch-icon" href="../favicon/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#101A1A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="XniperBuilds">
+<meta property="og:url" content="https://xniperbuilds.com/zoneshot/">
+<meta property="og:title" content="ZoneShot: Lightweight Screenshot Tool for Windows">
+<meta property="og:description" content="Press a hotkey, pick an area or a window, and it is on your clipboard. One 318 KB program, free and open source for Windows 10 and 11.">
+<meta property="og:image" content="https://xniperbuilds.com/zoneshot/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="ZoneShot selecting a chart on a dimmed screen">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ZoneShot: Lightweight Screenshot Tool for Windows">
+<meta name="twitter:description" content="Press a hotkey, pick an area or a window, and it is on your clipboard. One 318 KB program, free and open source for Windows 10 and 11.">
+<meta name="twitter:image" content="https://xniperbuilds.com/zoneshot/og.png">
+<meta name="twitter:image:alt" content="ZoneShot selecting a chart on a dimmed screen">
+<script>
+(function(){try{var s=localStorage.getItem('xb-theme')||localStorage.getItem('xb-c5-theme'),v={nebula:1,crystal:1,biolum:1,dusk:1,alabaster:1};document.documentElement.dataset.theme=s&&v[s]?s:'nebula'}catch(e){document.documentElement.dataset.theme='nebula'}})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "ZoneShot",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Windows 10, Windows 11",
+  "softwareVersion": "0.6.0",
+  "fileSize": "318 KB",
+  "url": "https://xniperbuilds.com/zoneshot/",
+  "downloadUrl": "https://github.com/xniperbuilds/zoneshot/releases/latest/download/ZoneShotSetup.exe",
+  "installUrl": "https://github.com/xniperbuilds/zoneshot/releases/latest",
+  "codeRepository": "https://github.com/xniperbuilds/zoneshot",
+  "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+  "image": "https://xniperbuilds.com/logos/zoneshot.png",
+  "screenshot": [
+    "https://xniperbuilds.com/zoneshot/shots/capture.webp",
+    "https://xniperbuilds.com/zoneshot/shots/box.webp",
+    "https://xniperbuilds.com/zoneshot/shots/draw.webp",
+    "https://xniperbuilds.com/zoneshot/shots/settings.webp"
+  ],
+  "description": "ZoneShot is a free, open-source (GPL-3.0) region screenshot tool for 64-bit Windows 10 and 11. Press a hotkey, drag an area or click a window, and it is on the clipboard. The program is one 318 KB file with no extra runtime and no network connections.",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "XniperBuilds",
+    "url": "https://xniperbuilds.com/",
+    "logo": "https://xniperbuilds.com/png/app-icon-512.png"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Is ZoneShot free?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. ZoneShot is free, with no paid tier, no trial and no account. The source code is published on GitHub under the GPL-3.0 licence."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where do my screenshots go?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "To the clipboard, ready to paste. ZoneShot writes a PNG file only if you tick \"Also save each screenshot to\" in its settings and choose a folder."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does ZoneShot send anything over the internet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. ZoneShot makes no network connections. It keeps its settings and a small step log on your PC. The log holds times, sizes and file names, never pictures."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I change the hotkeys?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Click the tray icon, click a hotkey field and press the keys you want. If another program already holds that combination, ZoneShot tells you so you can pick another."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the difference between capture and box capture?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Capture takes an area you drag, or the window or control you click. Box capture also finds the buttons, cards and panels inside web pages and apps, and the mouse wheel steps out to the bigger box."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Windows SmartScreen warned me about ZoneShotSetup.exe. Why?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "The files are new and are not signed with a paid code-signing certificate yet, so SmartScreen shows a warning. Choose More info, then Run anyway. Each GitHub release publishes a SHA256SUMS.txt file so you can check the exact download."
+      }
+    }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://xniperbuilds.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "ZoneShot",
+      "item": "https://xniperbuilds.com/zoneshot/"
+    }
+  ]
+}
+</script>
+</head>
+<body data-canvas-mode="inner">
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<div class="living-stage-fixed" id="living-stage" aria-hidden="true">
+  <canvas id="living-field-canvas"></canvas>
+  <img class="living-stage-fallback" id="living-field-fallback" src="../assets/field-fallback.svg" alt="" width="1440" height="900" decoding="async">
+</div>
+<div class="glass-cursor-glow" id="glass-cursor-glow" aria-hidden="true"></div>
+<div class="mesh-reveal-layer" id="mesh-reveal-layer" aria-hidden="true">
+  <svg class="mesh-svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+    <g stroke-width="1.5">
+      <polygon points="150,115 470,76 385,335"/>
+      <polygon points="865,162 1285,105 1092,368"/>
+      <polygon points="385,335 720,515 442,780"/>
+      <polygon points="720,515 1092,368 1292,742"/>
+      <line x1="120" y1="0" x2="120" y2="900" stroke-dasharray="4 8"/>
+      <line x1="1320" y1="0" x2="1320" y2="900" stroke-dasharray="4 8"/>
+      <circle cx="720" cy="430" r="190" stroke-dasharray="6 6"/>
+    </g>
+    <text x="164" y="102">ZONESHOT // WINDOWS SCREENSHOT TOOL</text>
+  </svg>
+</div>
+
+<div class="glass-shell">
+  <header class="lc-header">
+    <div class="wrap">
+      <div class="lc-nav-bar">
+        <a class="brand-link" href="/">
+          <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+            <path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+            <line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+            <circle cx="32" cy="72" r="6" fill="currentColor"/>
+            <circle cx="50" cy="76" r="6" fill="currentColor"/>
+            <circle cx="68" cy="72" r="6" fill="currentColor"/>
+          </svg>
+          <span><b>Xniper</b><span>Builds</span></span>
+        </a>
+        <nav class="lc-links" aria-label="Primary navigation">
+          <a href="/#zone-software" aria-current="page">Software</a>
+          <a href="/#zone-tools">Tools</a>
+          <a href="/#zone-games">Games</a>
+          <a href="/custom-software/">Custom Software</a>
+          <a href="/open-source/">Open Source</a>
+          <a href="/app-testing/">App Testing</a>
+          <a href="/#contact">Contact</a>
+        </nav>
+        <div class="lc-header-right">
+          <div class="lc-theme-switcher" role="group" aria-label="Living Canvas theme">
+            <button type="button" class="lc-theme-btn" data-theme-pick="nebula" aria-pressed="true">Nebula</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="crystal" aria-pressed="false">Crystal</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="biolum" aria-pressed="false">Tide</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="dusk" aria-pressed="false">Dusk</button>
+            <button type="button" class="lc-theme-btn" data-theme-pick="alabaster" aria-pressed="false">Light</button>
+          </div>
+          <button type="button" class="lc-menu-btn" id="lc-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="lc-mobile-drawer">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="lc-mobile-drawer" id="lc-mobile-drawer" hidden>
+    <a href="/#zone-software">Software</a>
+    <a href="/#zone-tools">Tools</a>
+    <a href="/#zone-games">Games</a>
+    <a href="/custom-software/">Custom Software</a>
+    <a href="/open-source/">Open Source</a>
+    <a href="/app-testing/">App Testing</a>
+    <a href="/#contact">Contact</a>
+  </div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="glass-pane page-hero-card">
+          <div class="page-hero-grid">
+            <div>
+              <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span class="crumb-sep">/</span><span class="crumb-cur">ZoneShot</span></nav>
+              <span class="zone-tag zone-tag--sw num" data-product-tag="zoneshot" data-product-tag-mode="hero">WINDOWS 10 &amp; 11 · v0.6.0 · GPL-3.0</span>
+              <h1>Lightweight Screenshot Tool for Windows</h1>
+              <p class="page-lead">Press a hotkey, drag over part of the screen, and paste it anywhere. ZoneShot can also pick out a single window, button or card for you, and the whole program is one 318 KB file.</p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="https://github.com/xniperbuilds/zoneshot/releases/latest/download/ZoneShotSetup.exe" download data-dl="xniperbuilds/zoneshot" data-dl-file="ZoneShotSetup.exe" data-dl-note="#dl-note" data-magnetic data-field-btn>
+                  <span class="btn-inner">
+                    <span class="btn-label">Download for Windows</span>
+                    <span class="btn-icon btn-icon--down" aria-hidden="true">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg>
+                    </span>
+                  </span>
+                </a>
+                <a class="btn btn-secondary" href="https://github.com/xniperbuilds/zoneshot" target="_blank" rel="noopener" data-magnetic data-field-btn>
+                  <span class="btn-inner"><span class="btn-label">View on GitHub</span></span>
+                </a>
+              </div>
+              <p class="hero-meta-row">Free · No ads · No account · Windows 10 &amp; 11 (64-bit) · <span data-product-version="zoneshot">v0.6.0</span> · Open source (GPL-3.0) · <a href="https://github.com/xniperbuilds/zoneshot/releases" target="_blank" rel="noopener">Releases</a></p>
+              <p class="dl-note-line num"><span id="dl-note"></span></p>
+            </div>
+            <div class="hero-emblem-stage">
+              <div class="hero-emblem-plate">
+                <img src="../logos/zoneshot.png" alt="ZoneShot app icon: a crosshair with one area picked out" width="154" height="154" fetchpriority="high">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="glass-pane reading-pane reading-pane--wide">
+          <h2>What is ZoneShot?</h2>
+          <div class="callout-glass">
+            <p><strong>ZoneShot</strong> (<span data-product-version="zoneshot">v0.6.0</span>) is a free, open-source (GPL-3.0) region screenshot tool for 64-bit Windows 10 and 11, built by XniperBuilds. A hotkey freezes the screen, you drag an area or click a highlighted window, and the picture is on your clipboard. It is written against Windows itself, with no framework, no extra runtime to install and no third-party libraries, and it makes no network connections.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>What ZoneShot <span data-product-version="zoneshot">v0.6.0</span> does</h2>
+          <p>One job, done quickly.</p>
+        </div>
+        <div class="glass-pane feat-glass-grid">
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v20M2 9h20"/><path d="M13 13h8v8h-8z"/></svg></div>
+            <h3>Drag any area</h3>
+            <p>Press <code>Alt+Shift+S</code>. The screen freezes and dims, you drag, and the area is copied the moment you let go.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg></div>
+            <h3>Click a window or control</h3>
+            <p>The window or control under the pointer lights up. Click it to copy it edge to edge, without its shadow.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18"/><rect x="8" y="8" width="8" height="8"/></svg></div>
+            <h3>Box capture</h3>
+            <p><code>Alt+Shift+D</code> also finds buttons, cards and panels inside web pages and apps. The mouse wheel steps out to the bigger box.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l4-1L19 8l-3-3L5 16z"/><path d="M14 7l3 3"/></svg></div>
+            <h3>Draw before you copy</h3>
+            <p>Circle or underline something on the frozen screen. ZoneShot remembers your colour and brush size.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="3" width="8" height="4" rx="1"/><path d="M16 5h3v16H5V5h3"/></svg></div>
+            <h3>Clipboard first</h3>
+            <p>Paste straight into a chat, email or document. Saving a PNG to a folder is optional and starts switched off.</p>
+          </div>
+          <div class="feat-cell glass-cell-hover">
+            <div class="feat-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg></div>
+            <h3>Small on purpose</h3>
+            <p>One 318 KB program that uses only what Windows already has, and about 3 MB of private memory while it waits in the tray.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Screenshots</h2>
+          <p>The real app over an example page.</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="glass-pane shot-pane">
+            <img src="shots/capture.webp" loading="lazy" alt="ZoneShot with a chart selected on a dimmed screen and the toolbar at the top" width="1400" height="875">
+            <figcaption>Drag an area</figcaption>
+          </figure>
+          <figure class="glass-pane shot-pane">
+            <img src="shots/box.webp" loading="lazy" alt="ZoneShot box capture highlighting a single card inside a page" width="1400" height="875">
+            <figcaption>Box capture picks out one card</figcaption>
+          </figure>
+          <figure class="glass-pane shot-pane">
+            <img src="shots/draw.webp" loading="lazy" alt="ZoneShot with a red circle drawn around one bar of a chart" width="1400" height="875">
+            <figcaption>Draw on the frozen screen</figcaption>
+          </figure>
+          <figure class="glass-pane shot-pane">
+            <img src="shots/settings.webp" loading="lazy" alt="ZoneShot settings window with two hotkeys, a save folder and three switches" width="1400" height="875">
+            <figcaption>All of the settings</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>How to take a screenshot with ZoneShot</h2>
+          <p>Both hotkeys can be changed in the settings.</p>
+        </div>
+        <div class="glass-pane steps-glass-rail">
+          <div class="step-cell">
+            <span class="step-num num">01</span>
+            <h3>Install</h3>
+            <p>Run ZoneShotSetup.exe. It installs for your user only and needs no admin rights. There is also a ZoneShot.exe that needs no installer.</p>
+          </div>
+          <div class="step-cell">
+            <span class="step-num num">02</span>
+            <h3>Press the hotkey</h3>
+            <p>Alt+Shift+S in any app. The screen freezes, so menus and video frames hold still.</p>
+          </div>
+          <div class="step-cell">
+            <span class="step-num num">03</span>
+            <h3>Pick an area</h3>
+            <p>Drag, or click what is highlighted. Esc or right-click cancels.</p>
+          </div>
+          <div class="step-cell">
+            <span class="step-num num">04</span>
+            <h3>Paste</h3>
+            <p>Ctrl+V anywhere. A small note shows the size that was copied.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section" id="faq">
+      <div class="wrap">
+        <div class="section-intro">
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="glass-pane faq-glass">
+          <details class="faq-item">
+            <summary>Is ZoneShot free?</summary>
+            <p>Yes. ZoneShot is free, with no paid tier, no trial and no account. The source code is published on GitHub under the GPL-3.0 licence.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Where do my screenshots go?</summary>
+            <p>To the clipboard, ready to paste. ZoneShot writes a PNG file only if you tick "Also save each screenshot to" in its settings and choose a folder.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Does ZoneShot send anything over the internet?</summary>
+            <p>No. ZoneShot makes no network connections. It keeps its settings and a small step log on your PC. The log holds times, sizes and file names, never pictures.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Can I change the hotkeys?</summary>
+            <p>Yes. Click the tray icon, click a hotkey field and press the keys you want. If another program already holds that combination, ZoneShot tells you so you can pick another.</p>
+          </details>
+          <details class="faq-item">
+            <summary>What is the difference between capture and box capture?</summary>
+            <p>Capture takes an area you drag, or the window or control you click. Box capture also finds the buttons, cards and panels inside web pages and apps, and the mouse wheel steps out to the bigger box.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Windows SmartScreen warned me about ZoneShotSetup.exe. Why?</summary>
+            <p>The files are new and are not signed with a paid code-signing certificate yet, so SmartScreen shows a warning. Choose More info, then Run anyway. Each GitHub release publishes a SHA256SUMS.txt file so you can check the exact download.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="inner-section">
+      <div class="wrap">
+        <div class="glass-pane cta-glass-band">
+          <h2>Download ZoneShot <span data-product-version="zoneshot">v0.6.0</span></h2>
+          <p>Free, open-source screenshot tool for Windows 10 &amp; 11. No ads, no account, nothing leaves your PC.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://github.com/xniperbuilds/zoneshot/releases/latest/download/ZoneShotSetup.exe" download data-dl="xniperbuilds/zoneshot" data-dl-file="ZoneShotSetup.exe" data-dl-note="#dl-note-2" data-magnetic data-field-btn>
+                  <span class="btn-inner">
+                    <span class="btn-label">Download for Windows</span>
+                  </span>
+                </a>
+                <a class="btn btn-secondary" href="https://github.com/xniperbuilds/zoneshot" target="_blank" rel="noopener" data-magnetic data-field-btn>
+                  <span class="btn-inner"><span class="btn-label">View on GitHub</span></span>
+                </a>
+          </div>
+          <p class="cta-footnote"><span id="dl-note-2"></span> Compare the downloaded file against SHA256SUMS.txt on GitHub Releases.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="lc-footer">
+    <div class="wrap">
+      <div class="glass-pane lc-foot-glass">
+        <div class="lc-foot-grid">
+          <div>
+            <a class="brand-link" href="/">
+              <svg class="brand-mark" viewBox="0 0 100 100" aria-hidden="true">
+                <path d="M16 56 Q50 18 84 56" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round"/>
+                <line x1="50" y1="38" x2="50" y2="25" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+                <circle cx="32" cy="72" r="6" fill="currentColor"/>
+                <circle cx="50" cy="76" r="6" fill="currentColor"/>
+                <circle cx="68" cy="72" r="6" fill="currentColor"/>
+              </svg>
+              <span><b>Xniper</b><span>Builds</span></span>
+            </a>
+            <p class="foot-about-text">Independent studio building free web tools, instant browser games, Android apps, and offline desktop software.</p>
+          </div>
+          <div>
+            <h4>Software</h4>
+            <ul>
+              <li><a href="/brigata/">Brigata</a></li>
+              <li><a href="/riplox/">Riplox</a></li>
+              <li><a href="/riplox-desktop/">Riplox Desktop</a></li>
+              <li><a href="/sortwyn/">Sortwyn</a></li>
+              <li><a href="/zoneshot/">ZoneShot</a></li>
+              <li><a href="/riplox-android/">Riplox for Android</a></li>
+              <li><a href="/riplox-tt/">Riplox TT</a></li>
+              <li><a href="/riplox-ig/">Riplox IG</a></li>
+              <li><a href="/transport-ledger/">Transport Ledger</a></li>
+              <li><a href="/orvia/privacy/">Orvia</a></li>
+              <li><a href="/cipherly/">Cipherly</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Tools &amp; Games</h4>
+            <ul>
+              <li><a href="/xnipertools/">Xnipertools</a></li>
+              <!-- SWAP-SLOT:tools-secondary-product -->
+              <li><a href="/xniper-social-studio/">Xniper Social Studio</a></li>
+              <li><a href="/xniperarcade/">XniperArcade</a></li>
+              <li><a href="/clutch/">Clutch</a></li>
+              <li><a href="/jff/">JFF Stylish Name</a></li>
+              <li><a href="/jff-crosshair/">JFF Crosshair Pro</a></li>
+              <li><a href="https://xnipertools.com" target="_blank" rel="noopener">xnipertools.com ↗</a></li>
+              <li><a href="https://xniperarcade.me" target="_blank" rel="noopener">xniperarcade.me ↗</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>Studio</h4>
+            <ul>
+              <li><a href="/custom-software/">Custom Software</a></li>
+              <li><a href="/open-source/">Open Source</a></li>
+              <li><a href="/app-testing/">App Testing</a></li>
+              <li><a href="/app-testing/#report">Report a bug</a></li>
+              <li><a href="/privacy/">Privacy</a></li>
+              <li><a href="/terms/">Terms</a></li>
+              <li><a href="https://github.com/xniperbuilds" target="_blank" rel="noopener">GitHub ↗</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="lc-foot-bottom">
+          <span>© 2026 XniperBuilds. All rights reserved.</span>
+          <span class="mono"><a href="/privacy/">Privacy Policy</a> · Built in-house.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script type="module" src="../js/canvas.js"></script>
+<script type="module" src="../js/site.js"></script>
+</body>
+</html>
